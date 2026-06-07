@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minister's Complete Handbook | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#B8860B;--gold-light:#DAA520;--gold-pale:#F5EDD0;
+  --crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;
+  --parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;
+  --sage:#1E3A2E;--teal:#0A3040;--deep:#050510;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+
+/* COVER */
+.cover{min-height:100vh;background:linear-gradient(160deg,#020208 0%,#0A0A20 45%,#080412 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 45% at 50% 30%,rgba(184,134,11,.2) 0%,transparent 65%),radial-gradient(ellipse 30% 30% at 85% 70%,rgba(123,21,32,.2) 0%,transparent 50%);}
+.c-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.c-rule{width:160px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.c-icon{font-size:60px;position:relative;z-index:1;margin-bottom:18px;opacity:.88;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(38px,5vw,66px);color:#fff;font-weight:900;line-height:1.1;position:relative;z-index:1;max-width:780px;margin-bottom:8px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.c-sub{font-family:'Playfair Display',serif;font-size:19px;color:rgba(255,255,255,.5);font-style:italic;position:relative;z-index:1;margin-bottom:18px;}
+.c-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.45);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.c-footer{position:absolute;bottom:38px;left:0;right:0;text-align:center;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);z-index:1;}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(5,5,16,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.nav-brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 16px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.nav a{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 13px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+
+/* WRAP */
+.wrap{max-width:900px;margin:0 auto;padding:0 44px;}
+
+/* SECTION */
+.sec-head{padding:64px 0 8px;}
+.sec-label{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:7px;}
+.sec-head h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,42px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:5px;}
+.sec-rule{width:52px;height:3px;background:var(--crimson);margin:15px 0 22px;}
+.sec-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;max-width:720px;margin-bottom:28px;}
+
+/* HEADINGS */
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:36px 0 12px;padding-bottom:6px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:14px;font-size:17px;color:#2C2416;line-height:1.9;}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:3px;}
+ul li::marker{color:var(--gold);}
+
+/* SCRIPTURE */
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:20px 28px;margin:22px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:14px;font-family:'Playfair Display',serif;font-size:66px;color:var(--gold-light);opacity:.2;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:5px;}
+
+/* CALLOUT */
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:26px 34px;margin:24px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:22px;top:14px;font-size:42px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18px;color:white;font-style:italic;line-height:1.7;margin:0;}
+
+/* BOXES */
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:18px 24px;margin:20px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:4px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warn-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:18px 24px;margin:20px 0;border-radius:0 5px 5px 0;}
+.warn-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:5px;}
+.warn-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+.gold-box{background:linear-gradient(135deg,#2A1A00,#180E00);color:white;padding:24px 32px;margin:22px 0;border-radius:4px;}
+.gold-box .label{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:7px;}
+.gold-box p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.88);line-height:1.8;margin:0;}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin:20px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+
+/* TWO-COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 6px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+
+/* JOURNAL */
+.journal-page{background:white;border:1px solid #D4C4A0;border-radius:6px;padding:36px 44px;margin:24px 0;position:relative;}
+.jp-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--gold);}
+.jp-title{font-family:'Playfair Display',serif;font-size:18px;color:var(--navy);font-weight:700;}
+.jp-date{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);}
+.jp-section{margin-bottom:22px;}
+.jp-section-label{font-family:'Crimson Pro',serif;font-size:11.5px;letter-spacing:3px;text-transform:uppercase;color:var(--mid);margin-bottom:6px;font-weight:600;}
+.jp-line{border-bottom:1px solid #C9A84C44;min-height:32px;margin-bottom:4px;}
+.jp-prompt{font-family:'Crimson Pro',serif;font-size:15px;color:var(--mid);font-style:italic;margin-bottom:8px;}
+
+/* ORDINATION */
+.ordination-section{background:var(--parchment);border:1px solid #D4C4A0;border-radius:6px;padding:36px 44px;margin:24px 0;}
+.os-header{text-align:center;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--gold);}
+.os-icon{font-size:44px;margin-bottom:10px;}
+.os-title{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);font-weight:800;}
+.os-sub{font-family:'Crimson Pro',serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-top:4px;}
+.liturgy-step{background:white;border:1px solid #D4C4A0;border-radius:5px;padding:20px 24px;margin-bottom:14px;display:flex;gap:16px;}
+.ls-num{min-width:38px;height:38px;background:var(--navy);color:var(--gold-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;font-weight:700;flex-shrink:0;}
+.ls-body h5{margin:0 0 5px;font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.ls-body p{font-size:15.5px;color:#2C2416;margin:0;}
+.ls-body .instr{font-family:'Crimson Pro',serif;font-size:14px;color:var(--mid);font-style:italic;margin-top:5px;}
+
+/* DAILY GUIDE */
+.daily-card{background:white;border:1px solid #D4C4A0;border-radius:6px;overflow:hidden;margin-bottom:16px;}
+.dc-head{background:linear-gradient(135deg,var(--navy),#0D1526);padding:16px 22px;display:flex;justify-content:space-between;align-items:center;}
+.dc-title{font-family:'Playfair Display',serif;font-size:17px;color:white;font-weight:700;}
+.dc-time{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-light);}
+.dc-body{padding:18px 22px;}
+.dc-body p{font-size:15.5px;margin:0 0 8px;}
+.dc-body ul{margin:0;}
+.dc-body li{font-size:15.5px;}
+
+/* FOOTER */
+.site-footer{background:linear-gradient(135deg,var(--navy),#0D1526);padding:50px 60px;text-align:center;margin-top:60px;}
+.sf-title{font-family:'Playfair Display',serif;font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:10px;}
+.sf-verse{font-family:'Libre Baskerville',serif;font-size:18px;font-style:italic;color:rgba(255,255,255,.65);margin-bottom:8px;}
+.sf-rule{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:16px auto;}
+.sf-meta{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(184,134,11,.55);}
+
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}.journal-page,.ordination-section{padding:24px 22px;}}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ COVER ══════════════ -->
+<div class="cover">
+  <p class="c-label">Boyon Leadership Academy University — Final Volume</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">📖</div>
+  <h1>The Minister's<br><em>Complete Handbook</em></h1>
+  <p class="c-sub">Daily Ministry Reference · Ordination Manual · Spiritual Formation Journal</p>
+  <p class="c-desc">Everything the ordained minister needs for daily spiritual life, practical ministry, formal liturgical acts, and ongoing personal formation — in one comprehensive reference volume.</p>
+  <div class="c-rule"></div>
+  <div class="c-footer">Église CIEL Sénégal · Red Carpet Emissions · Boyon Leadership Academy University</div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <span class="nav-brand">Minister's Handbook</span>
+  <a href="#daily">Daily Guide</a>
+  <a href="#prayer">Prayer Manual</a>
+  <a href="#preaching">Preaching</a>
+  <a href="#pastoral">Pastoral Acts</a>
+  <a href="#ordination">Ordination Liturgy</a>
+  <a href="#journal">Formation Journal</a>
+  <a href="#warfare">Warfare Prayers</a>
+  <a href="#annual">Annual Review</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════ PART 1: DAILY GUIDE ══════════════ -->
+<div class="sec-head" id="daily">
+  <p class="sec-label">Part One</p>
+  <h2>The Minister's Daily Guide</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">Ministry is not sustained by great moments of inspiration — it is built on faithful, disciplined daily rhythms. This guide provides a complete structure for the minister's day, week, month, and year in the Spirit.</p>
+</div>
+
+<h3>The Daily Rhythm of a Spirit-Filled Minister</h3>
+<p>John Wesley's rule for his Methodist preachers was: "You have nothing to do but save souls. Therefore spend and be spent in this work." But Wesley himself was famous for rising at 4 AM to pray for two hours before any other activity. The minister's output is only as rich as their input. The following is a proven daily structure — adapt the specific times to your context, but protect the non-negotiable elements.</p>
+
+<div class="daily-card">
+  <div class="dc-head">
+    <div class="dc-title">Early Morning — The Secret Place</div>
+    <div class="dc-time">5:00 – 7:00 AM</div>
+  </div>
+  <div class="dc-body">
+    <p><strong>This hour belongs to God alone.</strong> Before email, before conversation, before news — you belong entirely to the Audience of One. This is not preparation for ministry; it is ministry in its most essential form.</p>
+    <ul>
+      <li><strong>5:00 — Awakening prayer:</strong> "Lord, this day belongs to You. Order it. Speak to me. I am Yours." Begin the day in surrender before a single task is undertaken.</li>
+      <li><strong>5:10 — Scripture reading:</strong> Read according to a systematic plan. Do not rush. Read slowly enough to encounter God, not merely accumulate information. Minimum 2–3 chapters.</li>
+      <li><strong>5:40 — Meditation and journaling:</strong> Select one verse or passage that arrested you. Write what the Spirit is saying. Listen before speaking. This is your prophetic journal.</li>
+      <li><strong>6:00 — Intercession:</strong> Pray systematically — your family first, then key leaders in your church, then specific congregation members (rotate the full list weekly), then your city and nation, then the unreached peoples you are praying for.</li>
+      <li><strong>6:30 — Worship and tongues:</strong> Sing to the Lord. Pray in the Spirit. Allow the inner man to be built up before the outer man steps into the demands of the day (1 Corinthians 14:4; Jude 20).</li>
+      <li><strong>6:50 — Declaration:</strong> Declare the Word over your day, your family, and your ministry. Resist the enemy. Put on the full armor (Ephesians 6:13–18). Step into the day armed and anointed.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="daily-card">
+  <div class="dc-head">
+    <div class="dc-title">Morning — Study & Preparation</div>
+    <div class="dc-time">7:00 – 12:00 PM</div>
+  </div>
+  <div class="dc-body">
+    <p><strong>The sharpened mind serves best in the morning.</strong> Reserve your highest cognitive energy for the work that requires it most — sermon preparation, theological study, strategic planning, and written ministry.</p>
+    <ul>
+      <li><strong>7:00 — Theological study:</strong> One hour minimum of reading in theology, church history, biblical studies, or ministry development. The minister who stops studying stops growing — and a minister who stops growing will stop effectively leading.</li>
+      <li><strong>8:00 — Sermon/teaching preparation:</strong> Exegetical work and sermon building on your current preaching text. This is non-negotiable. Guard this time fiercely against administrative interruptions.</li>
+      <li><strong>10:00 — Administrative and correspondence:</strong> Email, communication, scheduling. Set boundaries — email is not checked until this block. You are not a slave to the inbox.</li>
+      <li><strong>11:00 — Strategic leadership work:</strong> Vision planning, leadership development, financial oversight, programme evaluation, and institutional decisions.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="daily-card">
+  <div class="dc-head">
+    <div class="dc-title">Afternoon — People & Pastoral Work</div>
+    <div class="dc-time">2:00 – 6:00 PM</div>
+  </div>
+  <div class="dc-body">
+    <p><strong>Ministry is relational before it is programmatic.</strong> The afternoon belongs to the people God has entrusted to your care — counselling, discipleship meetings, leadership development, hospital visits, home visits, and evangelism.</p>
+    <ul>
+      <li><strong>2:00 — Pastoral appointments:</strong> Counselling, discipleship meetings, and pastoral conversations. Maximum 3–4 substantive pastoral meetings per day to maintain genuine quality of presence.</li>
+      <li><strong>4:00 — Hospital, home, or community visits:</strong> The shepherd who only sees the flock at Sunday services is not truly shepherding. Regular visitation communicates pastoral love and commitment beyond the pulpit.</li>
+      <li><strong>5:00 — Leadership development meeting or mentoring:</strong> Intentional investment in the next generation of leaders. At least 2–3 substantive development conversations per week.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="daily-card">
+  <div class="dc-head">
+    <div class="dc-title">Evening — Family & Rest</div>
+    <div class="dc-time">6:00 PM – Bedtime</div>
+  </div>
+  <div class="dc-body">
+    <p><strong>Your family is your first congregation.</strong> The minister who gives the best of themselves to their congregation and the leftovers to their family has got the order profoundly wrong. Evening belongs to the people God placed in your home before He placed anyone in your church.</p>
+    <ul>
+      <li><strong>6:00 — Family dinner:</strong> Unhurried, phone-free, conversational family time. Pray together. Listen to each member. Be genuinely present — not physically there but mentally still at the office.</li>
+      <li><strong>7:00 — Family devotion:</strong> Lead your household in brief Scripture reading, prayer, and conversation about God's word. Model what you preach about spiritual leadership in the home.</li>
+      <li><strong>8:00 — Marriage investment:</strong> Deliberate time with your spouse — conversation, recreation, intimacy. Your marriage needs planned investment, not just whatever remains after everything else.</li>
+      <li><strong>9:30 — Wind-down reading:</strong> Light reading — biography, history, literature. Avoid screens and email in the final hour before sleep. Protect cognitive and emotional rest.</li>
+      <li><strong>10:30 — Evening prayer:</strong> Brief evening prayer — gratitude, review of the day with God, intercession for tomorrow's work. Surrender the day and its unfinished work to God before sleep.</li>
+    </ul>
+  </div>
+</div>
+
+<h3>The Weekly Rhythm</h3>
+<table>
+<thead><tr><th>Day</th><th>Primary Focus</th><th>Key Activities</th></tr></thead>
+<tbody>
+<tr><td><strong>Sunday</strong></td><td>Gathered Worship & Proclamation</td><td>Corporate worship, preaching, pastoral presence, post-service availability, brief pastoral notes from the morning</td></tr>
+<tr><td><strong>Monday</strong></td><td>Sabbath & Family Rest</td><td>Complete rest from ministry responsibilities. Family time. Recreation. No ministry calls unless genuine emergency. This is obedience, not laziness.</td></tr>
+<tr><td><strong>Tuesday</strong></td><td>Study & Sermon Work</td><td>Extended exegetical work on the upcoming sermon text. Theological reading. No pastoral appointments — a full study day.</td></tr>
+<tr><td><strong>Wednesday</strong></td><td>Leadership & Prayer</td><td>Leadership team meeting or elder council. Corporate prayer gathering. Staff development. Strategic planning.</td></tr>
+<tr><td><strong>Thursday</strong></td><td>Pastoral Care</td><td>Hospital and home visits. Counselling appointments. Community engagement. Discipleship meetings with key leaders.</td></tr>
+<tr><td><strong>Friday</strong></td><td>Sermon Completion & Outreach</td><td>Completing and refining the sermon. Evangelistic outreach or community engagement. Personal evangelism practice.</td></tr>
+<tr><td><strong>Saturday</strong></td><td>Family & Final Preparation</td><td>Family activities. Brief final review and prayer over Sunday's message. Early bedtime to be fully rested for the Lord's Day.</td></tr>
+</tbody>
+</table>
+
+<!-- ══════════════ PRAYER MANUAL ══════════════ -->
+<div class="sec-head" id="prayer">
+  <p class="sec-label">Part Two</p>
+  <h2>The Minister's Prayer Manual</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">These are not formulas to be recited mechanically — they are frameworks to be inhabited with your whole soul. Adapt them, expand them, and let the Spirit pray through them in ways that exceed any printed guide.</p>
+</div>
+
+<h3>Morning Prayer of Consecration</h3>
+<div class="ordination-section" style="background:white;">
+<p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16.5px; color:var(--navy); line-height:2; margin-bottom:0;">
+  Heavenly Father, I come to You at the beginning of this day — not as a minister with an agenda, but as Your child with an open heart. Before I serve You today, let me know You today. Before I speak for You, let me hear from You. Before I give to others, let me receive from You the fullness that only Your presence can provide.<br><br>
+  Lord Jesus, You are the Lord of this day. Every appointment is in Your hands. Every conversation is an opportunity You have prepared. Every challenge You have already seen and made provision for. I trust You with what I cannot see and what I cannot control. Let Your Kingdom come through everything I touch today.<br><br>
+  Holy Spirit, I yield to You completely. Search me and know my heart. Try me and know my anxious thoughts. See if there is any offensive way in me, and lead me in the way everlasting (Psalm 139:23–24). Fill me afresh. Anoint my words. Direct my steps. Guard my heart. Use me as You see fit — not as I have planned, but as You have purposed.<br><br>
+  I put on the full armor of God. I take the belt of truth — I choose integrity today in every word and act. I put on the breastplate of righteousness — I rely on Christ's righteousness, not my own. I lace on the shoes of the Gospel of peace — I go ready to bring good news wherever I am sent. I lift the shield of faith against every flaming arrow the enemy fires today. I put on the helmet of salvation — my identity is secure in Christ and nothing can change it. I take the sword of the Spirit, which is the Word of God — it is my weapon and my food.<br><br>
+  Father, this day is Yours. I am Yours. Use me for Your glory and for the good of the people You have placed in my life. In Jesus' name. Amen.
+</p>
+</div>
+
+<h3>Intercessory Prayer Guide — Weekly Rotation</h3>
+<p>The minister who prays for their congregation systematically — by name, with specific knowledge of their needs — will lead a community of people who are genuinely covered. The following weekly rotation ensures that every member is prayed for every week:</p>
+
+<table>
+<thead><tr><th>Day</th><th>Intercession Focus</th><th>Prayer Emphasis</th></tr></thead>
+<tbody>
+<tr><td><strong>Sunday</strong></td><td>The Gathered Congregation</td><td>Pray over the service before it begins. Pray for open hearts, the Spirit's movement, genuine encounter, and lasting fruit from the proclamation.</td></tr>
+<tr><td><strong>Tuesday</strong></td><td>Leadership Team</td><td>Pray by name for each elder, deacon, ministry leader, and small group leader. Intercede for their marriages, families, financial stability, spiritual growth, and ministry effectiveness.</td></tr>
+<tr><td><strong>Wednesday</strong></td><td>Members A–M (alphabetically)</td><td>Pray specifically — by name, calling to mind their specific circumstances, needs, and growth areas. This requires knowing your congregation personally.</td></tr>
+<tr><td><strong>Thursday</strong></td><td>Members N–Z</td><td>Continue the systematic member intercession. Include recent visitors and those in the process of connecting.</td></tr>
+<tr><td><strong>Friday</strong></td><td>City, Nation & the Unreached</td><td>Pray for your city's leaders, community needs, and spiritual darkness. Pray for your nation's government, church, and social challenges. Pray for specific unreached peoples you are carrying in intercession.</td></tr>
+<tr><td><strong>Saturday</strong></td><td>The Sick, Grieving & Troubled</td><td>Pray specifically for those you know who are in medical crisis, grief, marital difficulty, financial distress, or spiritual struggle. The pastor who knows the vulnerable condition of their flock and prays for them specifically is exercising the highest form of pastoral care.</td></tr>
+</tbody>
+</table>
+
+<h3>Prayers for Specific Ministry Situations</h3>
+
+<div class="ordination-section" style="background:white; margin-bottom:14px;">
+  <h4 style="margin-top:0; color:var(--crimson);">Before Preaching</h4>
+  <p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16px; color:var(--navy); line-height:1.9; margin:0;">Lord, I am Your vessel but I am not worthy of this task. The Word I am about to preach is Yours — it originated in Your heart and was written by Your Spirit. Let it return to You with fruit. I ask You to anoint my mouth, my mind, and my heart. Remove everything of my ego, my performance, my ambition from this moment. Let the people see Jesus and not James/your name. Give me the words You want them to hear, not the words I have prepared. And when I am finished speaking, let Your Word continue working in their hearts long after they leave this building. In Jesus' name. Amen.</p>
+</div>
+
+<div class="ordination-section" style="background:white; margin-bottom:14px;">
+  <h4 style="margin-top:0; color:var(--crimson);">Before a Difficult Pastoral Conversation</h4>
+  <p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16px; color:var(--navy); line-height:1.9; margin:0;">Father, I am about to enter a conversation that requires Your wisdom, not mine. I do not know all that is in this person's heart. I do not know the full story. I do not know what words they most need to hear. Give me ears that hear not just what is spoken but what is meant. Give me eyes that see not just the surface but the soul. Give me a tongue that speaks truth in love — neither softening Your word to the point of dishonesty nor delivering it with harshness that wounds rather than heals. Let Your Spirit govern this conversation. Whatever You want to accomplish in it today — do it, Lord. I surrender the outcome to You. Amen.</p>
+</div>
+
+<div class="ordination-section" style="background:white; margin-bottom:14px;">
+  <h4 style="margin-top:0; color:var(--crimson);">In Seasons of Discouragement</h4>
+  <p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16px; color:var(--navy); line-height:1.9; margin:0;">Lord, I am tired. The work feels overwhelming and the fruit seems small. I have poured myself out and I am not sure I have anything left. I confess that I am struggling to see Your hand in this season. Help me to trust what I cannot see. Help me to believe Your promises when the evidence around me seems to contradict them. Remind me that You are building what I cannot build — that the Church is Yours, not mine — that You are working in ways I am not witnessing and cannot measure. Renew my strength like the eagles. Restore the joy of my salvation. Let me finish this race not because I am naturally strong but because You are supernaturally faithful. I hold on to You. Do not let me go. In Jesus' name. Amen.</p>
+</div>
+
+<!-- ══════════════ PREACHING GUIDE ══════════════ -->
+<div class="sec-head" id="preaching">
+  <p class="sec-label">Part Three</p>
+  <h2>The Preaching Preparation System</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">Great sermons are not produced in the hour before the service. They are the culmination of a week of prayer, study, and Spirit-attentive preparation. This system gives the minister a structured weekly process for producing consistently excellent expository messages.</p>
+</div>
+
+<h3>The Weekly Sermon Preparation Calendar</h3>
+
+<div class="daily-card">
+  <div class="dc-head"><div class="dc-title">Tuesday — Exegetical Deep Dive</div><div class="dc-time">Full Study Day</div></div>
+  <div class="dc-body">
+    <p><strong>Goal: Understand exactly what the text says and means.</strong></p>
+    <ul>
+      <li>Read the passage 10 times in at least 3 different translations</li>
+      <li>Write all observations — every word, structure, repeated phrase, and grammatical feature of interest</li>
+      <li>Look up key words in the original language (BibleHub, Strong's, Vine's)</li>
+      <li>Research the historical-cultural background of the passage</li>
+      <li>Identify the genre and apply its interpretive principles</li>
+      <li>Ask: What did this mean to the original audience?</li>
+      <li>Write a preliminary Big Idea sentence — revise as you go deeper</li>
+    </ul>
+  </div>
+</div>
+
+<div class="daily-card">
+  <div class="dc-head"><div class="dc-title">Wednesday — Theological Synthesis & Structure</div><div class="dc-time">2–3 Hours</div></div>
+  <div class="dc-body">
+    <p><strong>Goal: Understand what the text means in the full canonical context.</strong></p>
+    <ul>
+      <li>How does this text connect to the whole of Scripture? What other passages illuminate it?</li>
+      <li>What doctrines does it touch? How does it point to Christ?</li>
+      <li>Consult 1–2 commentaries. What did they add, correct, or confirm?</li>
+      <li>Write the final Big Idea sentence — precise, complete, memorable</li>
+      <li>Identify the natural structural movements of the text — these become your main points</li>
+      <li>Draft a preliminary sermon outline: Introduction → Points → Applications → Conclusion</li>
+    </ul>
+  </div>
+</div>
+
+<div class="daily-card">
+  <div class="dc-head"><div class="dc-title">Thursday — Application & Illustration</div><div class="dc-time">2 Hours</div></div>
+  <div class="dc-body">
+    <p><strong>Goal: Make the truth land in the lives of your specific congregation.</strong></p>
+    <ul>
+      <li>For each main point, ask: "So what? What does this demand of my congregation specifically?"</li>
+      <li>Identify 2–3 concrete, specific applications per point — not general principles but actionable responses</li>
+      <li>Find illustrations — stories, historical examples, current events, personal experience — that illuminate each truth. Write them in full.</li>
+      <li>Draft the introduction — what hook will create genuine felt need for this text?</li>
+      <li>Draft the conclusion — what is the decisive call to action? How will you invite response?</li>
+    </ul>
+  </div>
+</div>
+
+<div class="daily-card">
+  <div class="dc-head"><div class="dc-title">Friday — Writing, Praying, Internalizing</div><div class="dc-time">2–3 Hours</div></div>
+  <div class="dc-body">
+    <p><strong>Goal: Complete the sermon and allow it to inhabit you.</strong></p>
+    <ul>
+      <li>Write the full sermon manuscript (or detailed outline) from beginning to end</li>
+      <li>Read it aloud at least twice — listening for awkward transitions, unclear points, and sections that need tightening</li>
+      <li>Pray through every section — asking the Spirit to anoint each point specifically</li>
+      <li>Internalize the structure so thoroughly that you could preach it without notes if necessary</li>
+      <li>Identify the moments where you will invite the Spirit to move — and hold your outline loosely enough to respond when He does</li>
+    </ul>
+  </div>
+</div>
+
+<h3>The Sermon Self-Evaluation Form</h3>
+<p>Complete this within 24 hours of preaching, while the experience is fresh. Honest self-evaluation is one of the most powerful tools of growth available to the preacher.</p>
+<div class="journal-page">
+  <div class="jp-header">
+    <div class="jp-title">Post-Sermon Evaluation</div>
+    <div class="jp-date">Date: _______________ · Text: _______________</div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Exegetical Accuracy — Was the sermon faithful to what the text actually says?</div>
+    <div class="jp-prompt">What was the Big Idea of the sermon? Did the points arise from the text or were they imposed on it?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Clarity — Was the message easy to follow and remember?</div>
+    <div class="jp-prompt">Could a first-time visitor have summarized the main point in one sentence? Were the transitions clear?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Application — Did the message make specific, concrete demands?</div>
+    <div class="jp-prompt">What specific action were people called to take? Was the application sufficiently specific for your congregation?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Spirit's Movement — Was there a sense of divine anointing?</div>
+    <div class="jp-prompt">At what moments did you sense the Spirit's presence most powerfully? What inhibited the anointing?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Delivery — Voice, pace, presence, eye contact, passion</div>
+    <div class="jp-prompt">What delivery elements were strong? What needs deliberate work?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Fruit — What response was observed?</div>
+    <div class="jp-prompt">Note specific responses — tears, conviction, joy, decisions, conversations after the service.</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">One thing I will do differently next time:</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+</div>
+
+<!-- ══════════════ PASTORAL ACTS ══════════════ -->
+<div class="sec-head" id="pastoral">
+  <p class="sec-label">Part Four</p>
+  <h2>Pastoral Acts — Liturgical Guides</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">The following guides provide complete liturgical frameworks for every major pastoral act. These are frameworks, not rigid scripts — adapt them to your congregation's culture and the Spirit's leading in each specific service.</p>
+</div>
+
+<h3>Water Baptism Service</h3>
+<div class="ordination-section" style="background:white;">
+  <div class="os-header">
+    <div class="os-icon">💧</div>
+    <div class="os-title">The Service of Water Baptism</div>
+    <div class="os-sub">A Complete Liturgical Guide for the Officiating Minister</div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">1</div>
+    <div class="ls-body"><h5>Gather and Explain (5 minutes)</h5>
+    <p>Gather the congregation around the baptismal pool or site. Explain briefly what baptism is and is not — a public declaration of faith, an enacted proclamation of the Gospel (death, burial, resurrection), and incorporation into the Body of Christ. Read Romans 6:3–5 or Colossians 2:12.</p>
+    <p class="instr">Words: "We are gathered to celebrate one of the most beautiful acts in the life of the Church — water baptism. Baptism does not save — faith in Jesus Christ saves. But baptism is the first act of public obedience by the believer, a visible declaration that says to the world: 'I belong to Jesus Christ.'"</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">2</div>
+    <div class="ls-body"><h5>The Candidate's Testimony (2–3 minutes per candidate)</h5>
+    <p>Each candidate briefly shares their testimony — how they came to faith in Christ. This is often the most powerful evangelistic moment of the service, as family members and friends who are not yet believers hear genuine first-hand accounts of transformation.</p>
+    <p class="instr">Ask the candidate: "Briefly share how you came to faith in Jesus Christ."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">3</div>
+    <div class="ls-body"><h5>The Examination (1 minute per candidate)</h5>
+    <p>Ask the candidate the following questions, to which they respond publicly:</p>
+    <p class="instr">"Do you believe that Jesus Christ is the Son of God, that He died for your sins and rose from the dead?" (Answer: "I do.")<br>
+    "Have you repented of your sins and placed your personal faith and trust in Jesus Christ alone for your salvation?" (Answer: "I have.")<br>
+    "Do you commit your life to following Jesus Christ as your Lord and Savior?" (Answer: "I do.")</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">4</div>
+    <div class="ls-body"><h5>The Act of Baptism</h5>
+    <p>The minister descends into the water with the candidate. Place one hand on the candidate's back and one on their clasped hands over their nose and mouth.</p>
+    <p class="instr">Declaration: "[Name], in obedience to the command of our Lord and Savior Jesus Christ, and upon the profession of your faith in Him, I baptize you in the name of the Father, and of the Son, and of the Holy Spirit. Buried with Christ in baptism — raised to walk in newness of life!" Then immerse fully backward and raise up.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">5</div>
+    <div class="ls-body"><h5>Prayer and Celebration</h5>
+    <p>After each baptism, lay hands on the candidate and pray a brief but specific prayer of blessing — for the filling of the Spirit, for fruitfulness in their new life, and for God's protection over their journey of faith. Invite the congregation to celebrate with worship.</p>
+    <p class="instr">Words: "Let us celebrate this new member of God's family! Heaven is rejoicing right now (Luke 15:7). Let us join heaven!"</p></div>
+  </div>
+</div>
+
+<h3>The Lord's Supper (Holy Communion)</h3>
+<div class="ordination-section" style="background:white;">
+  <div class="os-header">
+    <div class="os-icon">🍞</div>
+    <div class="os-title">The Service of Holy Communion</div>
+    <div class="os-sub">Complete Liturgical Framework</div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">1</div>
+    <div class="ls-body"><h5>The Call to Remembrance</h5>
+    <p>Begin by reading 1 Corinthians 11:23–26 in full. Explain the meaning of the elements: the bread represents Christ's body, broken for us; the cup represents His blood, poured out for the forgiveness of our sins. This is a memorial — we are proclaiming the Lord's death until He comes.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">2</div>
+    <div class="ls-body"><h5>The Invitation to Examination</h5>
+    <p>Lead the congregation in a moment of silent self-examination before taking the elements. Read 1 Corinthians 11:27–29. Invite each person to confess any known sin, any unresolved conflict, any area of hardness of heart — and to receive the fresh cleansing of Christ's blood.</p>
+    <p class="instr">Words: "We come to this table not because we are worthy but because Christ is worthy. Let us examine ourselves honestly before God, confessing anything that stands between us and Him, and receiving His forgiveness freshly and completely."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">3</div>
+    <div class="ls-body"><h5>The Breaking of Bread</h5>
+    <p class="instr">Words: "The Lord Jesus, on the night He was betrayed, took bread, and when He had given thanks, He broke it and said, 'This is my body, which is for you; do this in remembrance of me.' [Break the bread.] Take and eat — this is His body, broken for you."</p>
+    <p>Distribute the bread. Allow a moment of silence as people receive it in faith.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">4</div>
+    <div class="ls-body"><h5>The Cup</h5>
+    <p class="instr">Words: "In the same way, after supper He took the cup, saying, 'This cup is the new covenant in my blood; do this, whenever you drink it, in remembrance of me.' Take and drink — this cup is the new covenant in His blood, shed for the forgiveness of your sins."</p>
+    <p>Distribute the cup. Allow another moment of reverent, grateful silence.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">5</div>
+    <div class="ls-body"><h5>Prayer of Thanksgiving and Declaration</h5>
+    <p class="instr">Words: "For as often as we eat this bread and drink this cup, we proclaim the Lord's death until He comes. Lord Jesus — thank You for Your body broken for us. Thank You for Your blood shed for our sins. We remember You. We proclaim Your death. We await Your coming. Maranatha — come, Lord Jesus. Amen."</p>
+    <p>Close with a worship song of gratitude centered on the cross and resurrection.</p></div>
+  </div>
+</div>
+
+<h3>The Wedding Ceremony</h3>
+<div class="ordination-section" style="background:white;">
+  <div class="os-header">
+    <div class="os-icon">💍</div>
+    <div class="os-title">The Christian Wedding Service</div>
+    <div class="os-sub">A Complete Framework for the Officiating Minister</div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">1</div>
+    <div class="ls-body"><h5>The Opening Address (5 minutes)</h5>
+    <p>Welcome all present. State the purpose of the gathering — not merely the celebration of human love, but the establishment of a sacred covenant before God and witnesses.</p>
+    <p class="instr">Words: "We are gathered here in the sight of God and before these witnesses to join [Name] and [Name] in holy matrimony. Marriage is a covenant — not merely a contract of mutual benefit, but a sacred and binding covenant before God, established in Scripture as an image of the covenant between Christ and His Church."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">2</div>
+    <div class="ls-body"><h5>Scripture Reading and Brief Address (10 minutes)</h5>
+    <p>Read Genesis 2:18–24 and Ephesians 5:25–33. Give a brief (8–10 minute) address on the nature and calling of Christian marriage — covenant commitment, sacrificial love, the Gospel parable that every Christian marriage is called to embody.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">3</div>
+    <div class="ls-body"><h5>The Vows</h5>
+    <p class="instr">To the groom: "[Name], do you take [Name] to be your wife — to love her with the love of Christ for His Church; to serve her sacrificially; to honor and cherish her; to be faithful to her in body, mind, and heart; in joy and in sorrow, in health and in sickness, in abundance and in need — as long as you both shall live?" (Answer: "I do.")</p>
+    <p class="instr">To the bride: "[Name], do you take [Name] to be your husband — to love and respect him; to stand with him in his calling; to be a faithful covenant partner; to honor and cherish him; in joy and in sorrow, in health and in sickness, in abundance and in need — as long as you both shall live?" (Answer: "I do.")</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">4</div>
+    <div class="ls-body"><h5>The Rings</h5>
+    <p class="instr">Words: "The ring is a circle — without beginning or end — a symbol of the covenant you are making today. As you give and receive this ring, you are saying: my love for you has no end; my commitment to you knows no expiration."</p>
+    <p>Each partner places the ring on the other's finger and repeats: "With this ring, I thee wed — a sign of my covenant love for you, in the name of the Father, the Son, and the Holy Spirit."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">5</div>
+    <div class="ls-body"><h5>The Pronouncement and Prayer</h5>
+    <p class="instr">Words: "By the authority vested in me as a minister of the Gospel of Jesus Christ, and in the presence of these witnesses, I now pronounce you husband and wife. What God has joined together, let no one separate (Matthew 19:6)."</p>
+    <p>Lay hands on the couple and pray a specific, Spirit-led blessing over their marriage — for their spiritual life together, their fruitfulness, their faithfulness, and God's purpose for their home.</p></div>
+  </div>
+</div>
+
+<!-- ══════════════ ORDINATION LITURGY ══════════════ -->
+<div class="sec-head" id="ordination">
+  <p class="sec-label">Part Five</p>
+  <h2>The Ordination Service — Complete Liturgy</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">Ordination is among the most sacred acts the Church performs. It is not graduation — it is consecration. It is the community of faith saying publicly what the Spirit has already declared privately. Every element of the ordination service must be conducted with gravity, joy, and the full weight of eternity.</p>
+</div>
+
+<div class="ordination-section">
+  <div class="os-header">
+    <div class="os-icon">✦</div>
+    <div class="os-title">The Ordination Service</div>
+    <div class="os-sub">A Complete Order of Service for Ministerial Ordination</div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">1</div>
+    <div class="ls-body"><h5>Gathering and Opening Worship (20–30 minutes)</h5>
+    <p>The service opens with extended corporate worship — declaring the lordship of Christ over all ministry and the sufficiency of His grace for every ministerial calling. The atmosphere should be one of reverent celebration, not performative ceremony.</p>
+    <p class="instr">Suggested songs: "Holy, Holy, Holy" (addressing the God before whom this ordination is conducted); a worship set building in intensity toward the Spirit's presence; a moment of corporate prayer and waiting on the Lord.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">2</div>
+    <div class="ls-body"><h5>The Presentation of the Candidate (5 minutes)</h5>
+    <p>The candidate's spiritual father or apostolic covering presents them to the congregation and the ordaining council.</p>
+    <p class="instr">Words: "We present before God and this congregation [Name] — called by the Spirit of God, tested by the community of faith, trained in the Word of truth, and found worthy of the ministerial office of [Apostle / Prophet / Evangelist / Pastor / Teacher] in the Body of Jesus Christ. It is our honor and privilege to set them apart this day."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">3</div>
+    <div class="ls-body"><h5>The Examination of Doctrine (10–15 minutes)</h5>
+    <p>The ordaining council publicly examines the candidate on key doctrinal positions — not to embarrass but to publicly affirm their theological soundness. Questions cover: the nature of Scripture, the Trinity, Christ's person and work, the Holy Spirit, salvation, the Church, and eschatology.</p>
+    <p class="instr">This is conducted as a dialogue — questions and clear, confident answers — before the gathered community. The congregation witnesses that this minister knows what they believe and why.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">4</div>
+    <div class="ls-body"><h5>The Charge Sermon (25–30 minutes)</h5>
+    <p>The senior apostolic leader preaches the charge — a sermon addressed specifically to the ordinand, calling them to faithful ministry with full awareness of its weight, its joy, and its eternal significance.</p>
+    <p class="instr">Classic charge texts: 2 Timothy 4:1–5 ("I charge you before God and the Lord Jesus Christ..."); Acts 20:28–31 (Paul's charge to the Ephesian elders); 1 Peter 5:1–4 (the elder's calling); Ezekiel 3:17–21 (the watchman's responsibility).</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">5</div>
+    <div class="ls-body"><h5>The Minister's Covenant Declaration</h5>
+    <p>The ordinand publicly reads and signs the Minister's Covenant — the solemn ethical and spiritual commitments that govern their entire ministry. This is done standing, before God and the gathered witnesses.</p>
+    <p class="instr">The candidate reads each clause aloud, to which the congregation responds: "By God's grace, so be it."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">6</div>
+    <div class="ls-body"><h5>The Laying on of Hands and Prayer of Ordination</h5>
+    <p>The candidate kneels. The ordaining council — apostles, elders, and senior ministers — gather and lay hands on the candidate. The senior apostolic leader leads the prayer of ordination.</p>
+    <p class="instr">Prayer of Ordination: "Almighty God, Father of our Lord Jesus Christ — we acknowledge that this servant of Yours has been chosen and called by Your sovereign grace. We lay our hands upon them in obedience to the pattern of Scripture and the practice of Your Church throughout the ages. We ask that You impart to them a fresh measure of Your Holy Spirit for the ministry to which You have called them. Confirm their calling with signs and wonders. Protect them from the enemy and from their own weaknesses. Give them wisdom for every situation, courage for every challenge, and love for every soul in their care. Let their ministry be marked by fruit that remains, leaders that are raised, and churches that are planted — all for Your glory alone. In the name of the Father, and of the Son, and of the Holy Spirit. Amen."</p>
+    <p class="instr">Each elder and apostle present may add a brief prophetic prayer or declaration over the candidate. Allow the Spirit space to move in this moment.</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">7</div>
+    <div class="ls-body"><h5>The Presentation of the Bible and Certificate</h5>
+    <p>The ordaining apostle presents the ordinand with a Bible and the Certificate of Ordination.</p>
+    <p class="instr">Words: "We present you with the Word of God — your primary tool, your supreme authority, and your daily bread. Preach it. Teach it. Live it. Guard it. And this certificate — not as a symbol of your achievement but as a witness to the Church's recognition of what God has already done in you and for you."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">8</div>
+    <div class="ls-body"><h5>The Commissioning and Sending</h5>
+    <p class="instr">Words: "By the authority of the Word of God and this community of faith, we commission you, [Name], to the office of [Office] in the Body of Jesus Christ. Go in the authority of Christ. Go in the power of the Spirit. Go with the blessing of this community. Go and make disciples. Go and plant churches. Go and raise leaders. Go and proclaim the Gospel — until every tribe and tongue and people and nation has heard His name. The Lord bless you and keep you. The Lord make His face shine upon you and be gracious to you. The Lord lift up His countenance upon you and give you peace. Numbers 6:24–26."</p></div>
+  </div>
+
+  <div class="liturgy-step">
+    <div class="ls-num">9</div>
+    <div class="ls-body"><h5>Corporate Celebration and Benediction</h5>
+    <p>The service closes with joyful corporate worship, celebrating what God has done and what He will do through this newly ordained minister. The newly ordained minister gives their first official benediction over the gathered congregation.</p>
+    <p class="instr">First Benediction — spoken by the newly ordained minister: "The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with you all. Amen." (2 Corinthians 13:14)</p></div>
+  </div>
+</div>
+
+<!-- ══════════════ FORMATION JOURNAL ══════════════ -->
+<div class="sec-head" id="journal">
+  <p class="sec-label">Part Six</p>
+  <h2>The Spiritual Formation Journal</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">The journal is the minister's most honest companion — the space where they can be completely truthful with God about what is happening in their inner life. These templates guide a rich, multi-dimensional encounter with God in the secret place.</p>
+</div>
+
+<h3>Daily Encounter Journal Template</h3>
+<div class="journal-page">
+  <div class="jp-header">
+    <div class="jp-title">Daily Encounter with God</div>
+    <div class="jp-date">Date: _______________ · Day _____ of my year with God</div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Scripture — What I Read Today</div>
+    <div class="jp-line"></div>
+    <div class="jp-section-label">One Verse That Arrested Me</div>
+    <div class="jp-line"></div>
+    <div class="jp-section-label">What the Spirit Said to Me Through It</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Adoration — What I Praise God for Today (specific to who He IS)</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Confession — What I Need to Bring Into the Light</div>
+    <div class="jp-prompt">Nothing is hidden from Him. Complete honesty here produces complete freedom.</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Thanksgiving — Specific Things I Am Grateful for Today</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Intercession — Who I Prayed for Today and What I Prayed</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Direction — What God Is Calling Me to Do or Become</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Surrender — My Specific Act of Yielding Today</div>
+    <div class="jp-prompt">What specific thing am I releasing from my control into His hands today?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+</div>
+
+<h3>Monthly Ministry Review Journal</h3>
+<div class="journal-page">
+  <div class="jp-header">
+    <div class="jp-title">Monthly Ministry Review</div>
+    <div class="jp-date">Month of: _______________ · Year: _______________</div>
+  </div>
+
+  <div class="jp-section">
+    <div class="jp-section-label">Three Greatest Victories This Month</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Three Greatest Challenges or Failures</div>
+    <div class="jp-prompt">Be specific and honest. What went wrong? What did I learn?</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">My Inner Life This Month (Honest Assessment)</div>
+    <div class="jp-prompt">Was my prayer life consistent? Was I genuinely growing or merely performing? Was there any area of compromise or drift?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">My Marriage and Family This Month</div>
+    <div class="jp-prompt">How is my spouse doing? Have I been fully present? What investment did I make in my family this month?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Leaders I Invested In This Month</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Souls Won or Significantly Touched</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">What God Is Saying for Next Month</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+</div>
+
+<!-- ══════════════ SPIRITUAL WARFARE PRAYERS ══════════════ -->
+<div class="sec-head" id="warfare">
+  <p class="sec-label">Part Seven</p>
+  <h2>Spiritual Warfare — Prayers & Declarations</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">The minister who is not engaged in intentional spiritual warfare is either unaware of the battle or has already been neutralized. These prayers are not magic formulas — they are Spirit-empowered declarations of the victory already won by Christ, applied in faith to specific situations.</p>
+</div>
+
+<h3>The Daily Armor Prayer (Ephesians 6:13–18)</h3>
+<div class="ordination-section" style="background:white;">
+  <p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16px; color:var(--navy); line-height:2; margin:0;">
+    <strong>Belt of Truth:</strong> Lord, I gird myself with truth today. I choose integrity in every word, every act, every hidden place of my heart. I refuse deception — both the enemy's lies about me and my own self-deception. I stand on the truth of Your Word against every lie that attempts to define my reality.<br><br>
+    <strong>Breastplate of Righteousness:</strong> I cover my heart with the righteousness of Jesus Christ. I do not stand before the enemy in my own goodness — I stand in the perfect righteousness that Christ has imputed to me. My heart is protected by His record, not my performance.<br><br>
+    <strong>Shoes of the Gospel of Peace:</strong> I go out today ready to bring the Good News wherever I am sent. I am not anxious about where I will go or what I will face — I go in the peace of Christ that passes understanding, armed with the most powerful message in human history.<br><br>
+    <strong>Shield of Faith:</strong> I lift the shield of faith today against every flaming arrow of doubt, fear, accusation, and temptation that the enemy fires in my direction. I choose to believe God's Word over my feelings, His promises over my circumstances, His character over my assessment of the situation.<br><br>
+    <strong>Helmet of Salvation:</strong> I protect my mind with the knowledge of my salvation. I am a child of God — adopted, justified, sealed by the Spirit, and eternally secure in Christ. No accusation of the enemy can change my standing before God. My identity is settled.<br><br>
+    <strong>Sword of the Spirit:</strong> I take up the Word of God as my offensive weapon today. I will speak Scripture into situations that need the Word's power. I will use the Word against temptation, against fear, against doubt, and against the enemy's schemes. Your Word will not return to You void.<br><br>
+    <strong>Prayer:</strong> And I pray in the Spirit on all occasions — with all kinds of prayers and requests — for myself, for my family, for my congregation, for the leaders of Your Church, and for all the saints. Keep me alert and persevering. In Jesus' name. Amen.
+  </p>
+</div>
+
+<h3>Territorial Intercession Prayer</h3>
+<div class="ordination-section" style="background:white;">
+  <p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16px; color:var(--navy); line-height:2; margin:0;">
+    Father of all nations, I stand before You on behalf of [Name of City/Region]. I acknowledge that this territory belongs to You — the earth is the Lord's and the fullness thereof (Psalm 24:1). I repent on behalf of this community for every act of sin, idolatry, injustice, bloodshed, and rebellion against You that has been committed in this place across generations.<br><br>
+    Lord Jesus, by the authority You have given me over all the power of the enemy (Luke 10:19), and on the basis of Your finished work on the cross (Colossians 2:14–15), I come against every territorial spirit that has established itself in this region. I bind every spirit of poverty, witchcraft, sexual immorality, violence, religious deception, division, and fear that has operated over this city. I command them to yield to the authority of the name of Jesus Christ.<br><br>
+    Holy Spirit, I invite Your presence to fill this territory. Let the knowledge of the glory of God cover [Name of City] as the waters cover the sea (Habakkuk 2:14). Let Your Church in this city rise in unity, in power, and in love. Let revival come — beginning with the churches, spreading to the streets, reaching to the government, and touching every family.<br><br>
+    Lord, raise up righteous leaders in this city — in government, in business, in education, in the arts, and in the Church. Let Your Kingdom come and Your will be done in [Name of City] as it is in heaven. In Jesus' name, and for His glory alone. Amen.
+  </p>
+</div>
+
+<!-- ══════════════ ANNUAL REVIEW ══════════════ -->
+<div class="sec-head" id="annual">
+  <p class="sec-label">Part Eight — Final Section</p>
+  <h2>The Annual Ministry Review</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">Once each year — preferably in the final week of December or the first week of January — every minister should withdraw for a full day of review, reflection, and prophetic preparation for the year ahead. This is not planning; it is discernment. Planning happens after you have heard from God.</p>
+</div>
+
+<div class="journal-page">
+  <div class="jp-header">
+    <div class="jp-title">Annual Ministry Review & Year-Ahead Discernment</div>
+    <div class="jp-date">Year Reviewed: _______________ · Year Ahead: _______________</div>
+  </div>
+
+  <h4 style="margin:20px 0 12px; color:var(--crimson); font-size:17px;">Section A — Looking Back</h4>
+  <div class="jp-section">
+    <div class="jp-section-label">The Three Most Significant Things God Did in My Ministry This Year</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">The Three Greatest Failures or Missed Opportunities</div>
+    <div class="jp-prompt">What would I do differently? What did I learn that I did not know at the start of this year?</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">My Spiritual Life This Year (Completely Honest)</div>
+    <div class="jp-prompt">Was I genuinely growing? What seasons were dry? What broke through? What disciplines served me and what ones I neglected?</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">My Marriage and Family This Year</div>
+    <div class="jp-prompt">How is my marriage, honestly? Did I invest adequately in my children? What does my family need from me that I have not been giving?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Leaders Raised and Released This Year</div>
+    <div class="jp-prompt">Name the leaders who grew most significantly under your investment. Who was released into greater responsibility or a new assignment?</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">The State of My Church/Ministry at Year's End</div>
+    <div class="jp-prompt">Numerically, spiritually, financially, relationally — honest assessment.</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <h4 style="margin:24px 0 12px; color:var(--crimson); font-size:17px;">Section B — Looking Forward</h4>
+  <div class="jp-section">
+    <div class="jp-section-label">What God Is Saying for the Year Ahead</div>
+    <div class="jp-prompt">Prophetic word, Scripture, impression, burden — what is on God's heart for this season of your ministry? Take time in prayer before writing this.</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Three Strategic Priorities for This Year</div>
+    <div class="jp-prompt">Not twenty things — three. What three things, if done well, will make everything else better?</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Personal Formation Goal for This Year</div>
+    <div class="jp-prompt">One character area to develop. One theological area to study. One spiritual discipline to strengthen.</div>
+    <div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">Specific Leadership Investments for This Year</div>
+    <div class="jp-prompt">Name three to five people and exactly how you will invest in each one.</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">My One-Sentence Ministry Statement for This Year</div>
+    <div class="jp-prompt">A single sentence that captures what this year is about — your word from God for this season.</div>
+    <div class="jp-line"></div>
+  </div>
+  <div class="jp-section">
+    <div class="jp-section-label">My Commitment to God for This Year</div>
+    <div class="jp-prompt">Write a prayer of consecration for the year ahead — specific, earnest, and submitted.</div>
+    <div class="jp-line"></div><div class="jp-line"></div><div class="jp-line"></div>
+  </div>
+
+  <div style="margin-top:28px; padding-top:18px; border-top:1px solid var(--gold); text-align:center;">
+    <p style="font-family:'Playfair Display',serif; font-size:16px; font-style:italic; color:var(--navy); margin-bottom:16px;">"Now to him who is able to do far more abundantly than all that we ask or think, according to the power at work within us — to him be glory in the church and in Christ Jesus throughout all generations, forever and ever. Amen." — Ephesians 3:20–21</p>
+    <div style="display:flex; justify-content:space-around; gap:24px; flex-wrap:wrap;">
+      <div style="flex:1; min-width:160px; text-align:center;"><div style="border-bottom:1px solid var(--ink); min-height:36px; margin-bottom:6px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid); margin:0;">Minister's Signature</p></div>
+      <div style="flex:1; min-width:160px; text-align:center;"><div style="border-bottom:1px solid var(--ink); min-height:36px; margin-bottom:6px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid); margin:0;">Date</p></div>
+      <div style="flex:1; min-width:160px; text-align:center;"><div style="border-bottom:1px solid var(--ink); min-height:36px; margin-bottom:6px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid); margin:0;">Accountability Partner Witness</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="callout" style="margin-top:48px;">
+  <span class="label">A Final Word to Every Minister</span>
+  <p>You have now been thoroughly equipped — theologically grounded, historically rooted, exegetically skilled, apologetically prepared, ethically committed, practically trained, and eschatologically urgent. The seminary is finished. The ministry has just begun. Go and build what lasts. Go and raise what multiplies. Go and preach what saves. Go and live what you have learned. The King is coming — and every soul you reach, every leader you raise, every church you plant, every marriage you strengthen, every city you pray for, every nation you reach is an act of eternal significance. Nothing you do in His name is wasted. Not one sermon, not one prayer, not one act of love, not one disciple made — nothing is wasted when it is done for Him.</p>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- FOOTER -->
+<div class="site-footer">
+  <div class="sf-title">Boyon Leadership Academy University · Fivefold Ministry Seminary</div>
+  <p class="sf-verse">"He who calls you is faithful — He will surely do it."</p>
+  <div class="sf-rule"></div>
+  <p class="sf-meta">Église CIEL Sénégal &nbsp;·&nbsp; Red Carpet Emissions &nbsp;·&nbsp; Dakar, Sénégal</p>
+  <p style="font-family:'Crimson Pro',serif; font-size:14px; color:rgba(255,255,255,.3); margin-top:10px; font-style:italic;">1 Thessalonians 5:24 · Ephesians 4:11–13 · Matthew 28:18–20</p>
+</div>
+
+</body>
+</html>

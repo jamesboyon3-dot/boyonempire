@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fivefold Ministry Seminary — Volume II: Deep Curriculum Continuation</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #B8860B;
+    --gold-light: #DAA520;
+    --gold-pale: #F5EDD0;
+    --crimson: #7B1520;
+    --navy: #1A2340;
+    --ink: #1C1C1E;
+    --parchment: #FAF6EE;
+    --warm-white: #FDFBF7;
+    --mid: #5A4A3A;
+    --rule: #C9A84C;
+    --sage: #2D4A3E;
+    --deep-purple: #2A1A4A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Crimson Pro', Georgia, serif;
+    background: var(--warm-white);
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.85;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #0D1526 0%, #1A2340 60%, #2A1530 100%);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 80px 60px;
+    position: relative; overflow: hidden;
+  }
+  .cover::before {
+    content:''; position:absolute; inset:0;
+    background: radial-gradient(ellipse 70% 50% at 50% 30%, rgba(184,134,11,0.18) 0%, transparent 65%),
+                radial-gradient(ellipse 50% 40% at 80% 80%, rgba(123,21,32,0.2) 0%, transparent 60%);
+  }
+  .cover-ornament { font-size:60px; color:var(--gold-light); position:relative;z-index:1; margin-bottom:24px; opacity:.8; }
+  .cover-label { font-family:'Crimson Pro',serif; font-size:13px; letter-spacing:6px; text-transform:uppercase; color:var(--gold-light); position:relative;z-index:1; margin-bottom:16px; }
+  .cover-rule { width:160px; height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent); margin:22px auto; }
+  .cover h1 { font-family:'Playfair Display',serif; font-size:clamp(34px,4.5vw,58px); color:#fff; font-weight:900; line-height:1.15; position:relative;z-index:1; max-width:780px; }
+  .cover h1 em { color:var(--gold-light); font-style:italic; }
+  .cover-sub { font-family:'Crimson Pro',serif; font-size:18px; color:rgba(255,255,255,0.65); max-width:560px; margin:20px auto 0; position:relative;z-index:1; line-height:1.75; }
+  .cover-footer { position:absolute; bottom:40px; left:0; right:0; text-align:center; font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:rgba(184,134,11,0.65); z-index:1; }
+
+  /* ── NAV ── */
+  .nav-bar { position:sticky; top:0; z-index:100; background:rgba(26,35,64,0.97); backdrop-filter:blur(8px); padding:0 36px; display:flex; align-items:center; overflow-x:auto; border-bottom:1px solid rgba(184,134,11,0.3); }
+  .nav-bar a { font-family:'Crimson Pro',serif; font-size:12.5px; letter-spacing:1.5px; text-transform:uppercase; color:rgba(255,255,255,0.65); text-decoration:none; padding:13px 16px; white-space:nowrap; border-bottom:2px solid transparent; transition:all .2s; }
+  .nav-bar a:hover { color:var(--gold-light); border-bottom-color:var(--gold); }
+  .nav-brand { font-family:'Playfair Display',serif; font-size:14px; color:var(--gold); margin-right:20px; white-space:nowrap; }
+
+  /* ── PART DIVIDER ── */
+  .part-divider { padding:90px 60px; text-align:center; position:relative; overflow:hidden; }
+  .part-divider::after { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 80% 50% at 50% 50%, rgba(184,134,11,0.12) 0%, transparent 70%); }
+  .part-number { font-family:'Playfair Display',serif; font-size:11px; letter-spacing:8px; text-transform:uppercase; color:var(--gold); position:relative;z-index:1; margin-bottom:14px; }
+  .part-divider h2 { font-family:'Playfair Display',serif; font-size:clamp(30px,4vw,50px); color:white; font-weight:800; position:relative;z-index:1; line-height:1.2; }
+  .part-divider h2 em { color:var(--gold-light); font-style:italic; }
+  .part-desc { font-family:'Crimson Pro',serif; font-size:17px; color:rgba(255,255,255,0.65); max-width:560px; margin:18px auto 0; position:relative;z-index:1; line-height:1.75; }
+
+  /* ── CONTAINER ── */
+  .container { max-width:900px; margin:0 auto; padding:0 44px; }
+
+  /* ── CHAPTER ── */
+  .chapter { padding:80px 0; border-bottom:1px solid #E8DCC8; }
+  .chapter-number { font-family:'Playfair Display',serif; font-size:11px; letter-spacing:5px; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .chapter h2 { font-family:'Playfair Display',serif; font-size:clamp(26px,3vw,40px); color:var(--navy); font-weight:800; line-height:1.2; margin-bottom:8px; }
+  .chapter-rule { width:60px; height:3px; background:var(--crimson); margin:20px 0 30px; }
+  .chapter-intro { font-family:'Libre Baskerville',serif; font-size:16.5px; font-style:italic; color:var(--mid); line-height:1.9; margin-bottom:32px; padding:18px 0; border-top:1px solid #D4C4A0; border-bottom:1px solid #D4C4A0; }
+
+  /* ── HEADINGS ── */
+  h3 { font-family:'Playfair Display',serif; font-size:22px; color:var(--crimson); font-weight:700; margin:40px 0 13px; padding-bottom:8px; border-bottom:1px solid #E0CCA0; }
+  h4 { font-family:'Playfair Display',serif; font-size:17px; color:var(--navy); font-weight:700; margin:26px 0 9px; font-style:italic; }
+  h5 { font-family:'Crimson Pro',serif; font-size:14px; letter-spacing:2px; text-transform:uppercase; color:var(--mid); font-weight:600; margin:20px 0 7px; }
+  p { margin-bottom:15px; font-size:17px; color:#2C2416; line-height:1.9; }
+
+  /* ── SCRIPTURE ── */
+  .scripture { background:var(--parchment); border-left:4px solid var(--gold); padding:22px 30px; margin:26px 0; position:relative; border-radius:0 6px 6px 0; }
+  .scripture::before { content:'\201C'; position:absolute; top:-10px; left:18px; font-family:'Playfair Display',serif; font-size:70px; color:var(--gold-light); opacity:.25; line-height:1; }
+  .scripture p { font-family:'Libre Baskerville',serif; font-size:16px; color:var(--navy); font-style:italic; line-height:1.8; margin:0 0 5px; }
+  .scripture cite { font-family:'Crimson Pro',serif; font-size:12.5px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); font-style:normal; display:block; margin-top:7px; }
+
+  /* ── CALLOUT ── */
+  .callout { background:linear-gradient(135deg,var(--navy),#0D1526); color:white; padding:30px 38px; margin:30px 0; border-radius:4px; position:relative; overflow:hidden; }
+  .callout::before { content:'✦'; position:absolute; right:28px; top:18px; font-size:46px; color:rgba(184,134,11,0.2); }
+  .callout strong { font-family:'Playfair Display',serif; font-size:11px; letter-spacing:4px; text-transform:uppercase; color:var(--gold-light); display:block; margin-bottom:9px; }
+  .callout p { font-family:'Crimson Pro',serif; font-size:19px; color:white; font-style:italic; line-height:1.7; margin:0; }
+
+  /* ── GREEN CALLOUT ── */
+  .callout-green { background:linear-gradient(135deg,var(--sage),#1A3A2E); color:white; padding:28px 36px; margin:28px 0; border-radius:4px; }
+  .callout-green strong { font-family:'Playfair Display',serif; font-size:11px; letter-spacing:4px; text-transform:uppercase; color:#7ECBA0; display:block; margin-bottom:9px; }
+  .callout-green p { font-family:'Crimson Pro',serif; font-size:18px; color:rgba(255,255,255,0.9); font-style:italic; line-height:1.7; margin:0; }
+
+  /* ── WARNING ── */
+  .warning { background:#FFF5F5; border:1px solid #E8AAAA; border-left:4px solid var(--crimson); padding:20px 26px; margin:26px 0; border-radius:0 4px 4px 0; }
+  .warning strong { font-family:'Playfair Display',serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--crimson); display:block; margin-bottom:7px; }
+  .warning p { font-size:15.5px; color:#5C2020; margin:0; }
+
+  /* ── DEFINITION ── */
+  .definition { background:#F0F4FA; border:1px solid #C0CCE0; padding:18px 26px; margin:20px 0; border-radius:4px; }
+  .definition strong { font-family:'Playfair Display',serif; font-size:16px; color:var(--navy); display:block; margin-bottom:5px; }
+  .definition p { font-size:15.5px; color:#2A3050; margin:0; }
+
+  /* ── WORKBOOK ── */
+  .workbook { background:linear-gradient(135deg,#FFFDF4,#FFF8E6); border:2px solid var(--gold); border-radius:6px; padding:34px 42px; margin:38px 0; }
+  .workbook-header { display:flex; align-items:center; gap:13px; margin-bottom:22px; padding-bottom:14px; border-bottom:1px solid var(--gold); }
+  .workbook-icon { width:38px; height:38px; background:var(--gold); border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; font-size:17px; flex-shrink:0; }
+  .workbook-title { font-family:'Playfair Display',serif; font-size:17px; font-weight:700; color:var(--navy); }
+  .workbook-subtitle { font-family:'Crimson Pro',serif; font-size:12.5px; color:var(--mid); letter-spacing:2px; text-transform:uppercase; }
+  .wb-question { margin-bottom:20px; }
+  .wb-q-text { font-family:'Crimson Pro',serif; font-size:16px; color:var(--navy); font-weight:600; margin-bottom:7px; }
+  .wb-lines { border-bottom:1px solid #C9A84C55; min-height:34px; margin-bottom:5px; }
+
+  /* ── PRACTICAL GUIDE ── */
+  .practical-guide { background:white; border:1px solid #D4C4A0; border-top:4px solid var(--navy); border-radius:0 0 6px 6px; padding:30px 38px; margin:30px 0; }
+  .pg-header { font-family:'Playfair Display',serif; font-size:11px; letter-spacing:4px; text-transform:uppercase; color:var(--navy); margin-bottom:15px; }
+  .pg-steps { list-style:none; counter-reset:step; padding:0; }
+  .pg-steps li { counter-increment:step; display:flex; gap:14px; margin-bottom:14px; font-family:'Crimson Pro',serif; font-size:16px; line-height:1.7; color:var(--ink); }
+  .pg-steps li::before { content:counter(step); min-width:28px; height:28px; background:var(--navy); color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Playfair Display',serif; font-size:12px; font-weight:700; flex-shrink:0; margin-top:3px; }
+
+  /* ── MINISTRY PROFILE CARD ── */
+  .ministry-card { border:1px solid var(--rule); border-radius:6px; overflow:hidden; margin:26px 0; }
+  .mc-header { background:var(--navy); padding:18px 26px; display:flex; align-items:center; gap:14px; }
+  .mc-icon { font-size:28px; width:50px; height:50px; background:rgba(184,134,11,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--gold-light); flex-shrink:0; }
+  .mc-title { font-family:'Playfair Display',serif; font-size:21px; color:white; font-weight:700; }
+  .mc-ref { font-family:'Crimson Pro',serif; font-size:13.5px; color:var(--gold-light); }
+  .mc-body { padding:22px 26px; background:var(--parchment); display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .mc-section h5 { margin-top:0; color:var(--crimson); }
+  .mc-section ul { list-style:none; padding:0; }
+  .mc-section ul li { font-family:'Crimson Pro',serif; font-size:15.5px; color:var(--ink); padding:4px 0; border-bottom:1px dotted #D4C4A055; display:flex; align-items:flex-start; gap:7px; line-height:1.5; }
+  .mc-section ul li::before { content:'◆'; color:var(--gold); font-size:8px; margin-top:7px; flex-shrink:0; }
+
+  /* ── TABLE ── */
+  table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Crimson Pro',serif; font-size:15.5px; }
+  th { background:var(--navy); color:white; font-family:'Playfair Display',serif; font-size:12.5px; letter-spacing:2px; text-transform:uppercase; padding:13px 17px; text-align:left; font-weight:600; }
+  td { padding:11px 17px; border-bottom:1px solid #E8DCC8; color:var(--ink); vertical-align:top; line-height:1.65; }
+  tr:nth-child(even) td { background:var(--parchment); }
+
+  /* ── TIMELINE ── */
+  .timeline { position:relative; padding:8px 0; margin:26px 0; }
+  .timeline::before { content:''; position:absolute; left:17px; top:0; bottom:0; width:2px; background:linear-gradient(to bottom,var(--gold),var(--crimson)); }
+  .timeline-item { display:flex; gap:26px; margin-bottom:26px; position:relative; }
+  .tl-dot { width:34px; height:34px; background:var(--navy); border:2px solid var(--gold); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--gold); font-family:'Playfair Display',serif; font-size:11px; font-weight:700; flex-shrink:0; z-index:1; }
+  .tl-content h5 { margin:0 0 3px; font-family:'Playfair Display',serif; font-size:15.5px; color:var(--navy); text-transform:none; letter-spacing:0; font-style:italic; font-weight:700; }
+  .tl-year { font-family:'Crimson Pro',serif; font-size:12.5px; letter-spacing:2px; color:var(--gold); margin-bottom:3px; text-transform:uppercase; }
+  .tl-content p { font-size:15.5px; margin:0; }
+
+  /* ── CREED BOX ── */
+  .creed-box { background:var(--parchment); border:1px solid var(--rule); padding:34px 46px; margin:30px 0; text-align:center; position:relative; }
+  .creed-box::before,.creed-box::after { content:'— ✦ —'; display:block; color:var(--gold); font-size:13px; letter-spacing:6px; margin:7px 0; }
+  .creed-box p { font-family:'Libre Baskerville',serif; font-size:15px; font-style:italic; color:var(--navy); text-align:center; line-height:1.9; max-width:620px; margin:9px auto; }
+  .creed-cite { font-family:'Crimson Pro',serif; font-size:12.5px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); display:block; margin-top:10px; }
+
+  /* ── DOCTRINE GRID ── */
+  .doctrine-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:22px 0; }
+  .doctrine-card { background:white; border:1px solid #D4C4A0; border-top:3px solid var(--gold); padding:20px 22px; border-radius:0 0 5px 5px; }
+  .doctrine-card h5 { margin:0 0 8px; color:var(--navy); font-family:'Playfair Display',serif; font-size:15px; text-transform:none; letter-spacing:0; font-weight:700; }
+  .doctrine-card p { font-size:15px; margin:0; color:#3A2A1A; }
+
+  /* ── CASE STUDY ── */
+  .case-study { background:linear-gradient(135deg,#F8F4FF,#F0EAF8); border:1px solid #C8B8E8; border-left:4px solid var(--deep-purple); padding:24px 30px; margin:26px 0; border-radius:0 5px 5px 0; }
+  .case-study strong { font-family:'Playfair Display',serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--deep-purple); display:block; margin-bottom:8px; }
+  .case-study p { font-size:15.5px; color:#2A1A4A; margin:0; }
+
+  /* ── LISTS ── */
+  ul,ol { padding-left:26px; margin-bottom:14px; }
+  li { font-family:'Crimson Pro',serif; font-size:16.5px; line-height:1.8; color:#2C2416; margin-bottom:4px; }
+  ul li::marker { color:var(--gold); }
+
+  /* ── TWO-COL ── */
+  .two-col { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin:18px 0; }
+
+  /* ── PULL QUOTE ── */
+  .pull-quote { border-top:2px solid var(--gold); border-bottom:2px solid var(--gold); padding:28px 10px; margin:34px 0; text-align:center; }
+  .pull-quote p { font-family:'Playfair Display',serif; font-size:22px; font-style:italic; color:var(--navy); line-height:1.6; margin:0; }
+  .pull-quote cite { font-family:'Crimson Pro',serif; font-size:12.5px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); margin-top:12px; display:block; font-style:normal; }
+
+  /* ── SEGMENT LABEL ── */
+  .segment { background:var(--navy); color:var(--gold-light); font-family:'Playfair Display',serif; font-size:11px; letter-spacing:5px; text-transform:uppercase; padding:8px 18px; display:inline-block; margin-bottom:20px; border-radius:3px; }
+
+  @media(max-width:700px){
+    .two-col,.mc-body,.doctrine-grid{grid-template-columns:1fr;}
+    .container{padding:0 20px;}
+    .cover{padding:60px 28px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-ornament">✦</div>
+  <p class="cover-label">Boyon Leadership Academy University — Seminary Curriculum</p>
+  <div class="cover-rule"></div>
+  <h1>Fivefold Ministry Seminary<br><em>Volume II: Deep Curriculum</em></h1>
+  <p class="cover-sub">Advanced modules covering Pastoral Theology, Spiritual Formation, Biblical Languages Overview, Church Administration, Missions, Marriage & Family Ministry, and Comprehensive Ministry Workbooks</p>
+  <div class="cover-rule"></div>
+  <div class="cover-footer">Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal</div>
+</div>
+
+<!-- NAV -->
+<nav class="nav-bar">
+  <span class="nav-brand">Vol. II</span>
+  <a href="#mod1">Spiritual Formation</a>
+  <a href="#mod2">Pastoral Theology</a>
+  <a href="#mod3">Homiletics</a>
+  <a href="#mod4">Biblical Languages</a>
+  <a href="#mod5">Church Admin</a>
+  <a href="#mod6">Missions</a>
+  <a href="#mod7">Marriage Ministry</a>
+  <a href="#mod8">Deliverance</a>
+  <a href="#mod9">Leadership Dev</a>
+  <a href="#mod10">Ordination</a>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 1 — SPIRITUAL FORMATION
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod1" style="background:linear-gradient(135deg,#1A2340 0%,#0D1526 100%);">
+  <p class="part-number">Module One</p>
+  <h2>Spiritual <em>Formation</em> for Ministers</h2>
+  <p class="part-desc">Ministry is an overflow — you cannot give what you do not have. This module is the most personal of all: it concerns your inner life with God, the secret place that determines all public ministry.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="sf1">
+  <p class="chapter-number">Module 1 · Chapter A</p>
+  <h2>The Inner Life of the Minister</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">Every great minister known to history was first and foremost a person of deep prayer and personal communion with God. Their public effectiveness was the fruit of their private devotion. You cannot sustain what you have not cultivated.</p>
+
+  <h3>The Danger of Ministry Without Depth</h3>
+  <p>One of the greatest tragedies in ministry is the man or woman who becomes so busy serving God that they stop walking with God. They preach but do not pray. They teach but do not study for their own souls. They counsel others but neglect their own healing. They produce but do not receive. The result is what Dallas Willard called "the curse of competence" — the ability to function in ministry on spiritual fumes long after the fire has gone out in the interior life.</p>
+
+  <div class="warning">
+    <strong>⚠ The Most Dangerous Ministry Trajectory</strong>
+    <p>A minister who is publicly successful but privately empty is not safe — for their congregation or for themselves. More ministry collapses come from this interior vacancy than from any external failure. Guard the inner life with fierce intentionality.</p>
+  </div>
+
+  <div class="scripture">
+    <p>Keep your heart with all diligence, for out of it spring the issues of life.</p>
+    <cite>Proverbs 4:23 (NKJV)</cite>
+  </div>
+
+  <h3>The Classical Spiritual Disciplines</h3>
+  <p>The spiritual disciplines are not meritorious acts that earn God's favour. They are practices that position us to receive what God freely gives — grace, transformation, power, and fruitfulness. Richard Foster's classic framework organizes them into three categories:</p>
+
+  <div class="doctrine-grid">
+    <div class="doctrine-card">
+      <h5>Inward Disciplines</h5>
+      <p><strong>Meditation</strong> — dwelling in God's Word until it dwells in you<br>
+      <strong>Prayer</strong> — conversational communion with the Father<br>
+      <strong>Fasting</strong> — voluntary abstinence to intensify spiritual hunger<br>
+      <strong>Study</strong> — disciplined engagement with Scripture and theology</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Outward Disciplines</h5>
+      <p><strong>Simplicity</strong> — freedom from materialism and consumption<br>
+      <strong>Solitude</strong> — withdrawal from noise and people to be alone with God<br>
+      <strong>Submission</strong> — yielding to authority and correction<br>
+      <strong>Service</strong> — humble ministry without recognition</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Corporate Disciplines</h5>
+      <p><strong>Confession</strong> — honest acknowledgment of sin to God and trusted others<br>
+      <strong>Worship</strong> — ascribing glory to God in gathered community<br>
+      <strong>Guidance</strong> — seeking the Spirit's direction together<br>
+      <strong>Celebration</strong> — deliberate joy in God's goodness</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Pentecostal Additions</h5>
+      <p><strong>Praying in tongues</strong> — Spirit-enabled intercession (Jude 20; 1 Cor 14:4)<br>
+      <strong>Prophetic journaling</strong> — recording what God speaks in the place of prayer<br>
+      <strong>Extended tarrying</strong> — waiting in God's presence until breakthrough<br>
+      <strong>Laying on of hands</strong> — releasing grace and impartation</p>
+    </div>
+  </div>
+
+  <h3>Building a Rule of Life</h3>
+  <p>A <em>rule of life</em> is a personal rhythm of practices that structures your daily, weekly, and annual walk with God. The ancient monastic orders had elaborate rules. A minister today needs a modern, sustainable equivalent. It is not legalism — it is intentionality. Without structure, spiritual disciplines evaporate under the pressure of ministry demands.</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">📿 Designing Your Personal Rule of Life</p>
+    <ol class="pg-steps">
+      <li><strong>Daily anchor:</strong> Fix a non-negotiable time of prayer and Scripture each day. Make it specific: "6:00–7:00 AM, before any communication device." Write it into your schedule as an appointment with God.</li>
+      <li><strong>Weekly Sabbath:</strong> Observe a full 24-hour sabbath each week — completely disconnected from ministry responsibilities. Rest is not laziness; it is obedience (Exodus 20:8–11; Mark 2:27).</li>
+      <li><strong>Monthly extended prayer:</strong> Set aside a half-day or full day each month for extended prayer, review, and seeking God for direction — not planning, not administration: prayer.</li>
+      <li><strong>Quarterly retreat:</strong> Withdraw quarterly for 2–3 days of solitude, silence, and extended seeking. Many great breakthroughs come not in the busyness of ministry but in these extended withdrawal seasons.</li>
+      <li><strong>Annual spiritual direction:</strong> Meet with a trusted spiritual director or senior minister at least once a year for a thorough review of your spiritual condition, growth areas, and calling alignment.</li>
+      <li><strong>Fasting rhythm:</strong> Establish a regular fasting pattern — weekly (e.g., every Wednesday), monthly (3-day fast), and annually (extended 7–21 day fast as led by the Spirit).</li>
+    </ol>
+  </div>
+
+  <h3>The Minister and Emotional Health</h3>
+  <p>Peter Scazzero's groundbreaking work on emotionally healthy spirituality has exposed a critical blind spot in ministry: the way emotional immaturity — unprocessed grief, unresolved wounds, unacknowledged anger, deep insecurity — masquerades as spiritual maturity and destroys ministry from the inside out. You cannot be spiritually mature while being emotionally immature. The work of emotional healing is not optional for the minister — it is part of the calling.</p>
+
+  <ul>
+    <li>Recognize your emotional triggers and patterns</li>
+    <li>Process grief rather than suppress it</li>
+    <li>Establish healthy personal boundaries without guilt</li>
+    <li>Receive professional counselling where needed — this is wisdom, not weakness</li>
+    <li>Cultivate self-awareness through journaling, solitude, and honest relationships</li>
+  </ul>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Spiritual Formation Workbook</div>
+        <div class="workbook-subtitle">Personal Interior Life Assessment</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. Describe your current daily prayer life honestly — not what it should be, but what it actually is. Time, content, consistency.</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. When did you last experience a genuine, unhurried encounter with God? What did He say? What did it produce in you?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. What are the top three disciplines you practice consistently? What are the three you most need to develop?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">4. Write out your personal Rule of Life below — daily, weekly, monthly, quarterly commitments to God:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">5. Is there an emotional wound, unresolved conflict, or area of unforgiveness in your life currently? Write it honestly and bring it to God in prayer.</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+<div class="chapter" id="sf2">
+  <p class="chapter-number">Module 1 · Chapter B</p>
+  <h2>Prayer as the Foundation of Ministry</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>The Theology of Prayer</h3>
+  <p>Prayer is not a religious exercise — it is the very breath of the life of God in us. It is the created creature reaching back toward the Creator, enabled by the Spirit, through the mediatorial work of Christ, to the Father. Every member of the Trinity is involved in a single act of prayer: the Spirit intercedes within us (Romans 8:26–27), the Son intercedes at the right hand of the Father for us (Hebrews 7:25), and the Father hears and responds in love (Matthew 7:9–11). To pray is to participate in the life of the Trinity.</p>
+
+  <h3>The Seven Streams of Biblical Prayer</h3>
+  <table>
+    <thead>
+      <tr><th>Stream</th><th>Description</th><th>Key Scripture</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Adoration</td><td>Worshipping God for who He is — not what He does</td><td>Psalm 18:1–3; Revelation 4:8–11</td></tr>
+      <tr><td>Confession</td><td>Honest acknowledgment of sin and reception of forgiveness</td><td>1 John 1:9; Psalm 51</td></tr>
+      <tr><td>Thanksgiving</td><td>Gratitude for God's specific acts of grace</td><td>Philippians 4:6; Psalm 100:4</td></tr>
+      <tr><td>Supplication</td><td>Bringing personal needs before God with faith</td><td>Matthew 7:7–8; Philippians 4:6</td></tr>
+      <tr><td>Intercession</td><td>Standing in the gap for others — the priestly function</td><td>Romans 8:26–27; 1 Timothy 2:1–2</td></tr>
+      <tr><td>Spiritual Warfare</td><td>Binding and loosing; contending against demonic opposition</td><td>Matthew 16:19; Ephesians 6:18</td></tr>
+      <tr><td>Prophetic Prayer</td><td>Declaring the purposes of God; praying Scripture over situations</td><td>Ezekiel 37:4; Isaiah 62:6–7</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Building a House of Prayer</h3>
+  <p>The minister who wants to see revival in their church must first build a culture of prayer. Programmes, excellence, and gifted preaching will grow a congregation — but only prayer builds a church that carries genuine spiritual authority in its community. Jesus declared, "My house shall be called a house of prayer" (Matthew 21:13). This is an eschatological mandate: the Church's primary identity is a house of prayer for all nations.</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">🏠 Building a Prayer Culture in Your Church</p>
+    <ol class="pg-steps">
+      <li><strong>Model it personally:</strong> The congregation will never pray more than the senior leader. Your personal prayer life is the thermostat of your church's prayer culture.</li>
+      <li><strong>Preach on prayer systematically:</strong> Most Christians pray poorly because no one has taught them how. Dedicate a teaching series to the theology and practice of prayer.</li>
+      <li><strong>Establish regular corporate prayer gatherings:</strong> Weekly prayer meetings, not optional and not supplementary — central to the church's identity and calendar.</li>
+      <li><strong>Identify and develop intercessors:</strong> Every church has people with the gift of intercession. Find them, affirm them, train them, and deploy them in strategic intercession for the church and city.</li>
+      <li><strong>Create a 24/7 prayer chain:</strong> As the church grows, establish a prayer chain that ensures continuous intercession around the clock. This is replicable and reproducible at any church size.</li>
+      <li><strong>Integrate prayer into every ministry meeting:</strong> No staff meeting, leadership gathering, or ministry planning session begins without substantive prayer — not a token two-minute opening, but genuine seeking of God's face.</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Prayer Ministry Workbook</div>
+        <div class="workbook-subtitle">Developing Your Church's Prayer Culture</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. How many people in your church attend regular corporate prayer? What is your honest assessment of your church's prayer culture?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. Name three people in your congregation who carry an intercessory gift. What is your plan to develop and deploy them?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. What specific breakthrough are you currently believing God for? Write it as a prayer declaration, grounded in Scripture:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 1 container -->
+
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 2 — ADVANCED PASTORAL THEOLOGY
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod2" style="background:linear-gradient(135deg,#1A2340 0%,#2A1A4A 100%);">
+  <p class="part-number">Module Two</p>
+  <h2>Advanced <em>Pastoral Theology</em></h2>
+  <p class="part-desc">The pastor is simultaneously theologian, shepherd, physician of souls, and servant-leader. This module equips you for the full-spectrum demands of pastoral ministry — from preaching to crisis care, from church discipline to celebrating new life.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="pt1">
+  <p class="chapter-number">Module 2 · Chapter A</p>
+  <h2>The Pastor as Physician of Souls</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">The ancient Church spoke of the pastor as a "physician of souls" — one who diagnoses spiritual sickness, applies the healing remedies of grace and truth, and walks patiently with people through the long process of recovery. This metaphor captures something essential about the pastoral vocation.</p>
+
+  <h3>The Four Dimensions of Pastoral Care</h3>
+  <div class="doctrine-grid">
+    <div class="doctrine-card">
+      <h5>Healing</h5>
+      <p>Restoring the broken to wholeness through prayer, the Word, the sacraments, and the community of faith. This includes physical healing, emotional restoration, and spiritual reviving.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Sustaining</h5>
+      <p>Walking alongside those who suffer through seasons that cannot be quickly resolved — chronic illness, grief, persecution, disability, or long seasons of waiting on God.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Guiding</h5>
+      <p>Helping people make faithful decisions in the complex realities of work, marriage, finance, vocation, and relationships — applying biblical wisdom to specific human situations.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Reconciling</h5>
+      <p>Restoring broken relationships — between individuals, between spouses, between a member and the church, and between a believer and God through confession and repentance.</p>
+    </div>
+  </div>
+
+  <h3>Pastoral Presence in Crisis</h3>
+  <p>Nothing tests the pastoral character more than crisis. When a family loses a child, when a marriage collapses, when a member faces a terminal diagnosis, when a young person attempts suicide — the pastor must know how to be fully present without offering hollow words. The ministry of presence is often more powerful than any word spoken.</p>
+
+  <div class="callout-green">
+    <strong>The Ministry of Presence</strong>
+    <p>Job's friends said nothing for seven days when they saw his suffering — and that was the wisest thing they did (Job 2:13). Sometimes the most powerful pastoral act is simply to be there: to sit, to weep, to hold a hand, to pray quietly. Do not rush to fix what only God can heal.</p>
+  </div>
+
+  <h3>Crisis Pastoral Care Protocol</h3>
+  <div class="practical-guide">
+    <p class="pg-header">🚨 Responding to Pastoral Crises</p>
+    <ol class="pg-steps">
+      <li><strong>Respond immediately:</strong> In genuine crisis, speed of pastoral response communicates love. A pastor who is "too busy" to come is communicating something devastating about their priorities.</li>
+      <li><strong>Listen before speaking:</strong> In the first meeting in crisis, your ratio of listening to speaking should be 4:1. Hear the person before you attempt to address them. Resist the impulse to theological explanation before emotional presence.</li>
+      <li><strong>Pray — but gently:</strong> Ask permission to pray before praying. Keep early crisis prayers short, honest, and centred on God's presence rather than explanation of the crisis.</li>
+      <li><strong>Assess safety:</strong> In cases of suicidal ideation, domestic violence, or abuse, the pastor must assess immediate safety and be willing to involve professional and civil authorities when necessary. Pastoral care does not exist in isolation from responsibility for physical safety.</li>
+      <li><strong>Build a care team:</strong> No pastor can provide all pastoral care alone. Build a team of trained lay caregivers, deacons, and small group leaders who extend the pastoral reach.</li>
+      <li><strong>Follow up consistently:</strong> Crisis pastoral care that ends after the immediate incident is incomplete. Schedule follow-up contacts at 1 week, 1 month, and 3 months after every significant crisis event.</li>
+    </ol>
+  </div>
+
+  <h3>Church Discipline: The Most Difficult Pastoral Act</h3>
+  <div class="scripture">
+    <p>Moreover if your brother sins against you, go and tell him his fault between you and him alone. If he hears you, you have gained your brother. But if he will not hear, take with you one or two more, that by the mouth of two or three witnesses every word may be established.</p>
+    <cite>Matthew 18:15–16 (NKJV)</cite>
+  </div>
+
+  <p>Church discipline is not punitive — it is restorative. Its goal is always the recovery of the individual (1 Corinthians 5:5b — "that his spirit may be saved"). It is also protective, preventing the leaven of unrepented sin from corrupting the whole community (1 Corinthians 5:6). Most churches in the African Pentecostal context either exercise no discipline (producing moral carelessness) or exercise it harshly and without process (producing spiritual abuse). Neither is biblical.</p>
+
+  <h4>The Four Stages of Church Discipline (Matthew 18)</h4>
+  <ol>
+    <li><strong>Private confrontation:</strong> The offended party or a pastoral leader speaks to the individual alone, in love, with the goal of restoration.</li>
+    <li><strong>Witnessed confrontation:</strong> If unrepentant, one or two others (elders or mature leaders) accompany in a second conversation.</li>
+    <li><strong>Church-level engagement:</strong> The matter is brought to the broader leadership for pastoral action.</li>
+    <li><strong>Exclusion from fellowship:</strong> As a last resort, for unrepentant, ongoing, serious sin — the individual is removed from the membership fellowship. This is not permanent; the door of restoration always remains open upon genuine repentance.</li>
+  </ol>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Pastoral Care Workbook</div>
+        <div class="workbook-subtitle">Practical Scenarios for Minister Training</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">Scenario 1: A couple in your church has been separated for 3 months. The husband has been unfaithful. The wife wants divorce. What is your pastoral response — immediate, short-term, and long-term?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Scenario 2: A deacon is discovered to have been embezzling small amounts from the church treasury for 6 months. He confesses when confronted. How do you proceed? Address both the discipline and the restoration process.</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Scenario 3: A prominent member publicly accuses you of spiritual abuse on social media — falsely. How do you respond as a pastor? What should you not do?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+<div class="chapter" id="pt2">
+  <p class="chapter-number">Module 2 · Chapter B</p>
+  <h2>Rites of Passage: Baptism, Communion, Marriage & Burial</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>Water Baptism</h3>
+  <p>Baptism is a public declaration of faith and union with Christ in His death and resurrection (Romans 6:3–5). The minister administering baptism should ensure that candidates understand its meaning — not as the cause of salvation but as a public confession of it. In most Pentecostal tradition, baptism is by full immersion of believers (not infants), following the example of Jesus (Matthew 3:16) and the apostolic practice (Acts 8:38).</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">💧 Conducting a Baptism Service</p>
+    <ol class="pg-steps">
+      <li><strong>Pre-baptism interview:</strong> Meet with each candidate personally. Confirm genuine conversion, understand their testimony, and ensure they understand what baptism signifies.</li>
+      <li><strong>Teach the congregation:</strong> Use every baptism as a teaching moment for the whole church — a living exposition of the Gospel and the meaning of union with Christ.</li>
+      <li><strong>The declaration formula:</strong> Most Pentecostal churches use: "In obedience to the command of our Lord and Saviour Jesus Christ, and upon your profession of faith in Him, I baptize you in the name of the Father, the Son, and the Holy Spirit. Buried with Christ in baptism, raised to walk in newness of life."</li>
+      <li><strong>Celebrate:</strong> Make baptism a celebration — the whole congregation should receive each new baptism with worship, joy, and prayer over the individual.</li>
+    </ol>
+  </div>
+
+  <h3>The Lord's Supper (Holy Communion)</h3>
+  <p>Communion is one of only two ordinances commanded by Christ (along with baptism). It is a memorial of His sacrifice (Luke 22:19), a proclamation of His death until He returns (1 Corinthians 11:26), and an act of corporate covenant renewal. The Lord's table is also a place of encounter: "Is not the cup of blessing which we bless a sharing in the blood of Christ?" (1 Corinthians 10:16).</p>
+
+  <h4>Key Theological Positions on Communion</h4>
+  <table>
+    <thead>
+      <tr><th>View</th><th>Summary</th><th>Tradition</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Transubstantiation</td><td>The bread and wine literally become Christ's body and blood</td><td>Roman Catholic</td></tr>
+      <tr><td>Consubstantiation</td><td>Christ is present "in, with, and under" the elements (real presence)</td><td>Lutheran</td></tr>
+      <tr><td>Spiritual Presence</td><td>Christ is truly present in Communion but spiritually, not physically</td><td>Calvinist/Reformed</td></tr>
+      <tr><td>Memorial View</td><td>Communion is a memorial and proclamation; Christ is not uniquely present in the elements</td><td>Baptist, most Pentecostal</td></tr>
+    </tbody>
+  </table>
+
+  <h3>The Wedding Ceremony</h3>
+  <p>The Christian wedding ceremony is not a civil formality or a cultural performance — it is a sacred covenant before God and the gathered community. The minister is the officiant of a divine covenant, not merely a master of ceremonies. Pastors should require pre-marital counselling (minimum 4–6 sessions) before agreeing to officiate a wedding, and should only officiate for unions that are biblically appropriate — a man and a woman, both free to marry.</p>
+
+  <h3>The Funeral Service</h3>
+  <p>Few pastoral moments are as consequential as the funeral. In Africa, where funeral culture carries enormous community significance, the pastor has an extraordinary platform at every funeral: a captive audience of grieving, searching people — many of whom rarely attend church — hearing the Gospel in the context of their most acute awareness of mortality. Preach the resurrection. Offer hope. But do not dishonour the dead or minimize the grief of the living. The funeral sermon is an act of pastoral art.</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Pastoral Rites Workbook</div>
+        <div class="workbook-subtitle">Preparing for Each Rite of Passage</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. Write out in full the words you use (or will use) when administering water baptism. Include the Scripture you read, the declaration formula, and the prayer you pray over the candidate.</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. Outline your pre-marital counselling programme: how many sessions, what topics are covered in each session, and what criteria must be met before you agree to officiate a wedding?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. Draft the outline and key Scripture texts for a funeral sermon for a believer who died after a long illness. How will you structure it to both honour the person, comfort the family, and proclaim the Gospel?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 2 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 3 — ADVANCED HOMILETICS
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod3" style="background:linear-gradient(135deg,#1A2340 0%,#1A3A2E 100%);">
+  <p class="part-number">Module Three</p>
+  <h2>Advanced <em>Homiletics</em></h2>
+  <p class="part-desc">The sermon is the most powerful tool of public ministry. In this module we move beyond basic sermon construction into the full art and craft of Spirit-empowered preaching — style, delivery, voice, and the anointing that makes words become fire.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="hom1">
+  <p class="chapter-number">Module 3 · Chapter A</p>
+  <h2>The Art of Spirit-Empowered Preaching</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="pull-quote">
+    <p>"Preach the Word as a dying man to dying men."</p>
+    <cite>Richard Baxter</cite>
+  </div>
+
+  <h3>The Anointing in Preaching</h3>
+  <p>Technique, training, and preparation are indispensable — but they are not sufficient. The sermon that changes lives carries an anointing that is not manufactured by human craft but released by the Holy Spirit through yielded human vessels. The Greek word <em>chrisma</em> — anointing — points to the Spirit-enabling that empowers words to become transformative events in the lives of hearers.</p>
+
+  <div class="scripture">
+    <p>And my speech and my preaching were not with persuasive words of human wisdom, but in demonstration of the Spirit and of power, that your faith should not be in the wisdom of men but in the power of God.</p>
+    <cite>1 Corinthians 2:4–5 (NKJV)</cite>
+  </div>
+
+  <p>Paul's preaching in Corinth was deliberately non-rhetorical — not because eloquence is sinful, but because he refused to trust in it. The Corinthians were sophisticated consumers of public rhetoric. Paul preached in "weakness, and in fear, and in much trembling" (1 Corinthians 2:3), consciously depending on the Spirit's demonstration of power rather than the applause of human approval. This is the posture of every great preacher.</p>
+
+  <h3>The Twelve Elements of Excellent Preaching</h3>
+  <table>
+    <thead>
+      <tr><th>Element</th><th>Description</th><th>How to Develop</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Biblical Fidelity</td><td>The sermon must accurately represent what the text says</td><td>Deep exegesis before writing a word of the sermon</td></tr>
+      <tr><td>Textual Authority</td><td>The preacher speaks from Scripture, not merely about it</td><td>Read the text multiple times; let it set the agenda</td></tr>
+      <tr><td>Clear Structure</td><td>One main idea, supported by points that serve the big idea</td><td>Write the proposition first; build around it</td></tr>
+      <tr><td>Theological Depth</td><td>The sermon connects to the grand narrative of redemption</td><td>Ask "How does this text point to Christ?"</td></tr>
+      <tr><td>Vivid Illustration</td><td>Stories, images, and examples that illuminate truth</td><td>Keep an illustration journal; observe life keenly</td></tr>
+      <tr><td>Concrete Application</td><td>Specific, actionable responses to the text</td><td>Answer "So what?" for every major point</td></tr>
+      <tr><td>Compelling Introduction</td><td>Creates felt need; draws the congregation in</td><td>Begin with a story, tension, question, or unexpected fact</td></tr>
+      <tr><td>Strong Conclusion</td><td>Brings the sermon to a decisive, memorable landing</td><td>Write it second — only after knowing where you're going</td></tr>
+      <tr><td>Voice & Delivery</td><td>Pace, pitch, volume, pause — all serve the message</td><td>Record yourself; study your patterns; practice variation</td></tr>
+      <tr><td>Presence & Eye Contact</td><td>The preacher's full attention is toward the congregation</td><td>Know your material well enough to look at people, not notes</td></tr>
+      <tr><td>Passion & Urgency</td><td>The preacher believes what they are saying</td><td>Preach what God has first preached to you; be personally moved</td></tr>
+      <tr><td>Sensitivity to the Spirit</td><td>Willingness to deviate from the plan when the Spirit leads</td><td>Hold your notes loosely; pray throughout; stay responsive</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Preaching in the African Oral Tradition</h3>
+  <p>The African context brings unique gifts to preaching that Western homiletics has often suppressed: call-and-response engagement, storytelling as primary vehicle of truth, communal participation in the sermon event, rhythmic repetition for emphasis and memorability, and embodied delivery. These are not primitive departures from "proper" preaching — they are often more biblically authentic than the frozen, one-directional, lecture-style preaching imported from Western seminaries.</p>
+
+  <p>The great African preacher integrates: deep biblical content (the Reformed contribution), passionate Spirit-empowered delivery (the Pentecostal contribution), and the communal oral dynamism of African communication culture. This integration produces something extraordinary — and it is precisely what God has placed in the African church to contribute to global Christianity.</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Advanced Homiletics Workbook</div>
+        <div class="workbook-subtitle">Sermon Analysis & Development Exercises</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">Exercise 1 — SERMON AUTOPSY: Record your last three sermons. Listen to them and grade yourself on each of the 12 elements above (1–5). Write your honest findings here:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Exercise 2 — THE PROPOSITION: Take Psalm 23. Write a single-sentence proposition (the Big Idea) that captures what the entire Psalm is saying. Not a topic — a complete sentence.</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Exercise 3 — INTRODUCTION WRITING: Write three different opening lines for a sermon on Ephesians 3:20 — one using a story, one using a question, one using a striking statement:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Exercise 4 — CONCLUSION WRITING: Write a conclusion for a salvation message that includes a clear call to repentance, a declaration of the Gospel, and an invitation to respond:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Exercise 5 — PREACHING PLAN: Write a 12-week expository preaching plan through a New Testament book of your choice. Include the book, each week's text, and the proposed title:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 3 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 4 — BIBLICAL LANGUAGES OVERVIEW
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod4" style="background:linear-gradient(135deg,#1A2340 0%,#2A1A4A 100%);">
+  <p class="part-number">Module Four</p>
+  <h2>Biblical Languages <em>Overview</em></h2>
+  <p class="part-desc">You do not need to be a fluent Hebrew or Greek scholar to be an excellent biblical interpreter — but you do need a working awareness of the original languages and the tools to access their riches.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="bl1">
+  <p class="chapter-number">Module 4 · Chapter A</p>
+  <h2>Introduction to Biblical Hebrew & Greek</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>Why Original Languages Matter</h3>
+  <p>Every translation of the Bible is, at some level, also an interpretation. Words carry nuance, grammatical forms carry theological weight, and the original languages contain depths of meaning that no single translation can fully convey. The minister who works from only one translation is like a chef who can only read one cookbook. The languages open the Word in dimensions that transform preaching from adequate to extraordinary.</p>
+
+  <h3>Key Hebrew Concepts That Enrich Ministry</h3>
+  <table>
+    <thead>
+      <tr><th>Hebrew Word</th><th>Common Translation</th><th>Richer Meaning</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Shalom (שָׁלוֹם)</td><td>Peace</td><td>Comprehensive wellbeing — wholeness, completeness, harmony in every dimension of life</td></tr>
+      <tr><td>Hesed (חֶסֶד)</td><td>Lovingkindness / Mercy</td><td>Covenantal loyal love — the love that keeps its commitments regardless of the response</td></tr>
+      <tr><td>Emet (אֱמֶת)</td><td>Truth / Faithfulness</td><td>Solid, firm, reliable reality — that which can be leaned upon and trusted absolutely</td></tr>
+      <tr><td>Kabod (כָּבוֹד)</td><td>Glory</td><td>Weighty substance — the tangible, manifested presence of God that makes itself felt</td></tr>
+      <tr><td>Ruach (רוּחַ)</td><td>Spirit / Wind / Breath</td><td>The life-giving breath and dynamic presence of God — used for both the Spirit of God and the human spirit</td></tr>
+      <tr><td>Mishpat (מִשְׁפָּט)</td><td>Justice</td><td>Right order and right judgment — God's standard of equity in social and covenantal relations</td></tr>
+      <tr><td>Qadosh (קָדוֹשׁ)</td><td>Holy</td><td>Set apart, other, transcendent — the fundamental attribute distinguishing God from all creation</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Key Greek Concepts That Enrich Ministry</h3>
+  <table>
+    <thead>
+      <tr><th>Greek Word</th><th>Common Translation</th><th>Richer Meaning</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Agapē (ἀγάπη)</td><td>Love</td><td>Unconditional, self-giving love — distinct from phileo (friendship), storge (family affection), and eros (romantic love)</td></tr>
+      <tr><td>Logos (λόγος)</td><td>Word</td><td>The divine reason, the self-expression of God — used in John 1:1 for the pre-incarnate Christ</td></tr>
+      <tr><td>Parousia (παρουσία)</td><td>Coming / Presence</td><td>The official visit of a king to his realm — used for Christ's Second Coming with connotations of royal arrival</td></tr>
+      <tr><td>Koinōnia (κοινωνία)</td><td>Fellowship</td><td>Shared participation, common life — not merely socializing but genuine communion in the life of the Spirit</td></tr>
+      <tr><td>Metanoia (μετάνοια)</td><td>Repentance</td><td>A complete change of mind, direction, and loyalty — not merely remorse but a fundamental reorientation of life</td></tr>
+      <tr><td>Dikaiosynē (δικαιοσύνη)</td><td>Righteousness</td><td>Right standing before God; being in right covenant relationship; also the quality of ethical rightness</td></tr>
+      <tr><td>Ekklēsia (ἐκκλησία)</td><td>Church</td><td>The called-out assembly; a community constituted by divine calling, not merely voluntary association</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Recommended Linguistic Tools for Every Minister</h3>
+  <ul>
+    <li><strong>Strong's Concordance:</strong> A complete index of every word in the KJV with corresponding Hebrew and Greek numbers — the gateway to the original languages for any minister</li>
+    <li><strong>Vine's Expository Dictionary of New Testament Words:</strong> Clear, accessible explanations of key Greek terms</li>
+    <li><strong>BibleHub.com:</strong> Free online access to interlinear texts, multiple translations, lexicons, and commentaries</li>
+    <li><strong>Blue Letter Bible:</strong> Excellent free tool with Strong's integration, commentaries, and language study</li>
+    <li><strong>Logos Bible Software:</strong> Professional-level software with deep original language tools — invest in this as your ministry grows</li>
+  </ul>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Biblical Languages Workbook</div>
+        <div class="workbook-subtitle">Language Tools in Practice</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. Using Strong's Concordance or BibleHub, look up the Greek word for "love" in John 21:15–17. What word does Jesus use each time? What does Peter use in his responses? What is the significance of the shift?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. Look up the Hebrew word "hesed" (Strong's H2617) and find 5 passages where it appears. How does understanding its meaning as "covenantal loyal love" change how you read each passage?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 4 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 5 — CHURCH ADMINISTRATION
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod5" style="background:linear-gradient(135deg,#1A3A2E 0%,#0D2016 100%);">
+  <p class="part-number">Module Five</p>
+  <h2>Church <em>Administration</em> & Governance</h2>
+  <p class="part-desc">The Church of Jesus Christ deserves excellent stewardship of its resources, people, and structures. Administration is not a distraction from ministry — done well, it is an expression of it.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ca1">
+  <p class="chapter-number">Module 5 · Chapter A</p>
+  <h2>Governing the Local Church with Excellence</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>The Biblical Basis for Structure</h3>
+  <p>God is a God of order: "Let all things be done decently and in order" (1 Corinthians 14:40). The same God who gave Israel a detailed law-code for every aspect of communal life also gave the New Testament Church structures of governance — elders, deacons, apostolic oversight, and congregational participation. Structure is not the enemy of the Spirit; a river needs banks to have power and direction.</p>
+
+  <h3>Core Governance Structures</h3>
+  <div class="doctrine-grid">
+    <div class="doctrine-card">
+      <h5>The Senior Pastor/Apostolic Leader</h5>
+      <p>Responsible for vision, doctrine, and strategic direction. Must be above reproach, gifted to teach, and accountable to an oversight structure. Should not function as a lone authoritarian.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>The Eldership Team</h5>
+      <p>A plurality of mature, qualified elders who share in the oversight, governance, and pastoral responsibility of the church. They provide accountability for the senior leader and wisdom in major decisions.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>The Deacons</h5>
+      <p>Servants who care for the practical, logistical, and welfare needs of the congregation — freeing the elders for prayer and the ministry of the Word (Acts 6:1–4).</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Ministry Teams</h5>
+      <p>Specific ministry areas (worship, children, youth, evangelism, prayer, mercy) each led by gifted, accountable leaders who report to the eldership or senior pastor.</p>
+    </div>
+  </div>
+
+  <h3>The Church Budget: Biblical Financial Management</h3>
+  <p>A church budget is a theological document — it tells you what a church truly values, regardless of what it claims to value. Building a biblical church budget involves allocating resources to: <strong>worship and ministry</strong> (operational excellence in gatherings), <strong>staff and pastoral care</strong> (honouring those who labour in Word and oversight), <strong>missions and evangelism</strong> (every local church should invest in the nations), <strong>benevolence and social ministry</strong> (caring for the poor among you and in your community), and <strong>facilities and infrastructure</strong> (maintaining the physical home of the community).</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">💰 Financial Governance Best Practices</p>
+    <ol class="pg-steps">
+      <li><strong>Dual signatories for all transactions:</strong> No single individual should have unilateral financial authority. All significant expenditures require two authorized signatures.</li>
+      <li><strong>Finance committee:</strong> A committee of at least 3 trusted, qualified members should review monthly financial statements, approve budgets, and oversee all financial decisions.</li>
+      <li><strong>Annual external audit:</strong> For churches of any significant size, commission an independent annual audit. Transparency protects everyone — especially the senior pastor.</li>
+      <li><strong>Clear salary policy:</strong> Pastor and staff salaries should be set by the board/elders — not by the pastor themselves. Salaries should be reasonable, dignified, and publicly known to the governing board.</li>
+      <li><strong>Donor receipts:</strong> Every donor should receive an official receipt for their giving. This is both a legal requirement in many contexts and an act of pastoral care and accountability.</li>
+      <li><strong>Annual financial report to the congregation:</strong> Share a summary of the church's financial position annually. Transparency builds trust; secrecy breeds suspicion and rumour.</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Church Administration Workbook</div>
+        <div class="workbook-subtitle">Governance Assessment</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. Draw your current church governance structure. Who has authority over what? Where are the accountability gaps?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. Does your church have a written constitution or governance document? If not, what are the three most urgent governance issues you need to formalize?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. Review your last 12 months of church spending. Does the allocation of money reflect the stated values of your church? What would you change?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 5 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 6 — MISSIONS & CROSS-CULTURAL MINISTRY
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod6" style="background:linear-gradient(135deg,#1A2340 0%,#2A1530 100%);">
+  <p class="part-number">Module Six</p>
+  <h2>Missions & <em>Cross-Cultural Ministry</em></h2>
+  <p class="part-desc">The Great Commission is not a suggestion. Every local church is a missional outpost of the Kingdom — called to reach its immediate community and to invest in the ends of the earth.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="mis1">
+  <p class="chapter-number">Module 6 · Chapter A</p>
+  <h2>The Missio Dei: God's Missionary Heart</h2>
+  <div class="chapter-rule"></div>
+
+  <p class="chapter-intro">Missions is not a department of the Church — it is the very nature of God flowing through the Church into the world. Before the Church had a mission, God was a missionary God.</p>
+
+  <h3>The Biblical Foundations of Mission</h3>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="tl-dot">1</div>
+      <div class="tl-content">
+        <p class="tl-year">Genesis 12:1–3</p>
+        <h5>The Abrahamic Covenant</h5>
+        <p>God's promise to Abraham is inherently missional: "In you all the families of the earth shall be blessed." The scope of salvation was always universal — Israel was the instrument, not the exclusive recipient.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-dot">2</div>
+      <div class="tl-content">
+        <p class="tl-year">Isaiah 49:6</p>
+        <h5>Israel as a Light to the Nations</h5>
+        <p>"I will also give You as a light to the Gentiles, that You should be My salvation to the ends of the earth." The Servant of the LORD — ultimately Christ — carries salvation to all peoples.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-dot">3</div>
+      <div class="tl-content">
+        <p class="tl-year">Matthew 28:18–20</p>
+        <h5>The Great Commission</h5>
+        <p>"Go therefore and make disciples of all the nations, baptizing them... teaching them to observe all things that I have commanded you." The universal scope of the mandate is explicit: <em>panta ta ethnē</em> — all the ethnic peoples of the earth.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-dot">4</div>
+      <div class="tl-content">
+        <p class="tl-year">Acts 1:8</p>
+        <h5>The Missionary Structure of the Spirit</h5>
+        <p>"You shall receive power when the Holy Spirit has come upon you; and you shall be witnesses to Me in Jerusalem, and in all Judea and Samaria, and to the end of the earth." Spirit baptism is not for personal enhancement but for missionary witness.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-dot">5</div>
+      <div class="tl-content">
+        <p class="tl-year">Revelation 7:9</p>
+        <h5>The Eschatological Vision</h5>
+        <p>"A great multitude which no one could number, of all nations, tribes, peoples, and tongues, standing before the throne." This is the goal of all missions — a redeemed, worshipping community from every people group on earth.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>The Unreached People Groups</h3>
+  <p>A <strong>people group</strong> is an ethnolinguistic group with a shared culture, language, and identity. An <strong>unreached people group (UPG)</strong> is one in which less than 2% of the population is evangelical Christian — insufficient to reach the group from within without outside missionary help. There are currently approximately 7,000 unreached people groups in the world, representing roughly 3 billion people who have little to no access to the Gospel. This is the unfinished task of the Great Commission.</p>
+
+  <div class="callout">
+    <strong>Africa's Missionary Call</strong>
+    <p>The African church — the fastest-growing Christian community in history — has a unique role to play in reaching the remaining unreached peoples. The greatest mission field of our time is within Africa itself (the Sahel, the Horn, North Africa) and across the global diaspora. God is raising African missionaries to go where Western missions cannot.</p>
+  </div>
+
+  <h3>Cross-Cultural Ministry Principles</h3>
+  <ul>
+    <li><strong>Learn the language:</strong> Nothing communicates respect and love like learning the heart language of the people you serve. The Gospel heard in one's mother tongue has a different impact than Gospel heard through translation.</li>
+    <li><strong>Understand before you critique:</strong> Every culture contains both creation-grace elements to celebrate and sin-distorted elements to gently confront. Understand the culture deeply before you begin to address its contradictions with the Gospel.</li>
+    <li><strong>Contextualize without syncretizing:</strong> The Gospel must be expressed in culturally appropriate forms — but never be so accommodated to culture that its transformative demand is diluted. This is the most delicate and important distinction in cross-cultural ministry.</li>
+    <li><strong>Train indigenous leadership quickly:</strong> The goal of cross-cultural mission is never a permanent dependency on outsiders but the rapid formation of indigenous leadership who can reproduce the Gospel within their own community and language.</li>
+    <li><strong>Respect existing relationships:</strong> Work with and through existing relational networks, family structures, and community patterns rather than creating parallel artificial communities.</li>
+  </ul>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Missions Workbook</div>
+        <div class="workbook-subtitle">Developing a Missional Church Culture</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. What percentage of your church's annual budget goes to missions and cross-cultural ministry? What is your target percentage, and by when?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. Identify the three most significant unreached or underreached people groups in your city or region. What is your church's strategy for reaching each?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. Does your church have a missionary sending programme? If not, design one — including how you identify, train, support, and cover missionaries sent from your congregation.</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 6 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 7 — MARRIAGE & FAMILY MINISTRY
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod7" style="background:linear-gradient(135deg,#1A2340 0%,#3A1A2A 100%);">
+  <p class="part-number">Module Seven</p>
+  <h2>Marriage & <em>Family Ministry</em></h2>
+  <p class="part-desc">The family is the first church and the first school of discipleship. Every minister must be equipped to strengthen, protect, and restore the families in their congregation.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="mf1">
+  <p class="chapter-number">Module 7 · Chapter A</p>
+  <h2>A Theology of Marriage and Family</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>God's Design for Marriage</h3>
+  <div class="scripture">
+    <p>Therefore a man shall leave his father and mother and be joined to his wife, and they shall become one flesh.</p>
+    <cite>Genesis 2:24 (NKJV)</cite>
+  </div>
+
+  <p>Marriage is not a human invention — it is a divine institution created by God before sin entered the world. It is the foundational social covenant, the image of Christ and the Church (Ephesians 5:22–33), and the primary context for procreation and the formation of the next generation. The minister who has a weak or unbiblical theology of marriage will be unable to protect the families in their care from the erosions of culture and the assaults of the enemy.</p>
+
+  <h3>The Four Dimensions of Biblical Marriage</h3>
+  <div class="doctrine-grid">
+    <div class="doctrine-card">
+      <h5>Covenant</h5>
+      <p>Marriage is not a contract (conditional exchange) but a covenant (unconditional commitment). The Hebrew <em>berith</em> — covenant — involves sacrifice, public declaration, and binding obligation regardless of the partner's response.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Companionship</h5>
+      <p>"It is not good that man should be alone" (Genesis 2:18). God's first diagnosis was loneliness, and His remedy was marriage. The deepest purpose of marriage is not procreation but koinōnia — shared life, deep knowing, and loving companionship.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Complementarity</h5>
+      <p>Man and woman are designed to complement one another — biologically, emotionally, and spiritually. Neither is complete without the other in the covenant of marriage. Their difference is not a defect but a design.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Gospel Witness</h5>
+      <p>Christian marriage is an enacted parable of the Gospel (Ephesians 5:25–32). The husband's sacrificial love images Christ's love for the Church. The wife's responsive trust images the Church's faith in Christ. Their marriage is a proclamation.</p>
+    </div>
+  </div>
+
+  <h3>Cultural Challenges to Marriage in the African Context</h3>
+  <p>The African Pentecostal minister must navigate a complex intersection of biblical teaching, African cultural tradition, and Western post-modern influence. Specific areas requiring careful pastoral engagement include:</p>
+  <ul>
+    <li><strong>Bride price (lobola/dot):</strong> Distinguish between the cultural expression of family honour and any treatment of women as property. Affirm what is honorable; correct what commodifies women.</li>
+    <li><strong>Polygamy:</strong> While found in the Old Testament, the New Testament consistently presents monogamy as God's design and the requirement for church leadership (1 Timothy 3:2). Provide gracious but clear pastoral guidance for those coming to Christ from polygamous backgrounds.</li>
+    <li><strong>Extended family pressure:</strong> In the African context, marriage involves two families, not merely two individuals. The pastor must help couples navigate in-law relationships, financial obligations, and competing family loyalties with wisdom and biblical boundaries.</li>
+    <li><strong>Divorce and remarriage:</strong> Jesus' teaching (Matthew 19:3–9) and Paul's (1 Corinthians 7:10–16) provide a nuanced framework. Pastors must apply this with both biblical fidelity and pastoral compassion — without either cheapening the covenant or condemning the broken beyond hope.</li>
+  </ul>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Marriage Ministry Workbook</div>
+        <div class="workbook-subtitle">Building a Marriage-Strengthening Culture in Your Church</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. How is your own marriage? Rate its health in five areas: spiritual intimacy, communication, conflict resolution, sexual fulfillment, and friendship. Where do you most need to invest?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. What marriage support structures does your church currently provide? List what exists and what is missing.</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. Design a 6-session pre-marital counselling programme. List the topic for each session and the key Scripture and practical exercises you would use:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 7 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 8 — DELIVERANCE MINISTRY
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod8" style="background:linear-gradient(135deg,#1A2340 0%,#0D1526 100%);">
+  <p class="part-number">Module Eight</p>
+  <h2>Deliverance <em>Ministry</em></h2>
+  <p class="part-desc">Casting out demons was not a peripheral activity in Jesus' ministry — it was central. Every minister needs a biblical, balanced, and Spirit-empowered theology and practice of deliverance.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="del1">
+  <p class="chapter-number">Module 8 · Chapter A</p>
+  <h2>Biblical Foundations of Deliverance Ministry</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="scripture">
+    <p>And these signs will follow those who believe: In My name they will cast out demons; they will speak with new tongues.</p>
+    <cite>Mark 16:17 (NKJV)</cite>
+  </div>
+
+  <h3>The Reality of Demonic Activity</h3>
+  <p>Scripture is unambiguous: demonic spirits are real, personal, malevolent beings who seek to blind, bind, oppress, and destroy human beings (John 8:44; 1 Peter 5:8; Luke 13:16; Acts 10:38). The minister in the African context rarely needs to argue for the reality of the spirit world — the people they serve experience it daily. What is needed is a biblically grounded, theologically sound, and practically effective approach to deliverance ministry.</p>
+
+  <h3>Three Levels of Demonic Influence</h3>
+  <div class="doctrine-grid">
+    <div class="doctrine-card">
+      <h5>Oppression</h5>
+      <p>Demonic influence from without — pressure, attack, harassment. The majority of what believers experience falls in this category. Resisted through spiritual warfare, prayer, and walking in the Spirit.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Obsession</h5>
+      <p>A deeper level of demonic attachment to an area of a person's life — often related to sin patterns, trauma doors, or ancestral bondages. Requires sustained ministry, inner healing, and renunciation.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Possession</h5>
+      <p>A believer indwelt by the Holy Spirit cannot be fully possessed. However, a person without the Spirit can be inhabited by evil spirits, requiring full deliverance ministry through the authority of Christ.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Ancestral/Generational Bondage</h5>
+      <p>Patterns of spiritual oppression that pass through family lines as a result of ancestral sin, covenant with evil spirits, or occult involvement. Broken through confession, repentance, and declaration of Christ's authority.</p>
+    </div>
+  </div>
+
+  <h3>The Process of Biblical Deliverance</h3>
+  <div class="practical-guide">
+    <p class="pg-header">⚔ A Biblical Deliverance Ministry Framework</p>
+    <ol class="pg-steps">
+      <li><strong>Ensure salvation and genuine faith:</strong> Deliverance ministry is primarily for those seeking Christ or for believers dealing with spiritual bondage. The foundational work is always the Gospel and faith in Christ.</li>
+      <li><strong>Identify the specific bondage:</strong> Through prayer, prophetic discernment, and careful listening, identify the nature of the spiritual bondage — what opened the door? (Occult involvement, sexual sin, trauma, ancestral covenant, habitual sin, unforgiveness)</li>
+      <li><strong>Lead the person in repentance and renunciation:</strong> The person must genuinely repent of any sin that gave the enemy access, and must verbally renounce any involvement with the occult, false religion, or ancestral covenant.</li>
+      <li><strong>Command in the authority of Christ:</strong> With calm authority (not screaming hysteria), command the spirit to leave in the name of Jesus Christ. The authority is in the Name — not in the volume of the voice.</li>
+      <li><strong>Fill the empty house:</strong> Jesus warned that an unoccupied delivered house becomes more severely demonized (Matthew 12:43–45). Deliverance must be followed immediately by thorough discipleship, prayer in the Spirit, and community in the Body of Christ.</li>
+      <li><strong>Follow up with pastoral care:</strong> A person who has received deliverance ministry needs ongoing pastoral support, accountability, and discipleship. Deliverance is the beginning of a process, not the end.</li>
+    </ol>
+  </div>
+
+  <div class="warning">
+    <strong>⚠ Dangers in Deliverance Ministry to Avoid</strong>
+    <p><strong>Attributing all problems to demonic activity:</strong> Not every difficulty is demonic. Much human suffering is the result of sin, poor choices, medical conditions, or the ordinary fallenness of the world. Discernment is required. <strong>Theatrical deliverance performances:</strong> Deliverance ministry that is primarily theatrical, loud, and designed to create spectacle rather than genuine freedom is not biblical ministry. <strong>Financial exploitation:</strong> Charging for deliverance ministry is a serious ethical violation. <strong>Unaccountable lone-ranger ministry:</strong> Deliverance ministry should always be conducted in teams of at least two, never alone.</p>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Deliverance Ministry Workbook</div>
+        <div class="workbook-subtitle">Equipping for Effective Spiritual Warfare</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. Have you received personal deliverance ministry for any area of your own life? What was the experience? What ongoing practices do you maintain to protect your freedom?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. Write a theology of deliverance — in your own words, from Scripture, explain what you believe about demonic activity, the Christian's authority, and the process of deliverance:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. What protocols has your church established for deliverance ministry? Who is authorized to conduct it? What accountability structures are in place?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 8 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 9 — LEADERSHIP DEVELOPMENT
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod9" style="background:linear-gradient(135deg,var(--sage) 0%,#0D2016 100%);">
+  <p class="part-number">Module Nine</p>
+  <h2>Leadership <em>Development</em></h2>
+  <p class="part-desc">The ultimate measure of a minister's effectiveness is not what they build while they are present — it is what remains, continues, and multiplies after they are gone. Every minister is a leader-maker.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ld1">
+  <p class="chapter-number">Module 9 · Chapter A</p>
+  <h2>Raising Leaders for the Kingdom</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="scripture">
+    <p>And the things that you have heard from me among many witnesses, commit these to faithful men who will be able to teach others also.</p>
+    <cite>2 Timothy 2:2 (NKJV)</cite>
+  </div>
+
+  <h3>The Four Generations of Discipleship</h3>
+  <p>Second Timothy 2:2 contains four generations of discipleship in one verse: Paul → Timothy → faithful men → others also. Every minister must be able to trace four generations of spiritual reproduction from their life. This is not a luxury or an advanced ministry concept — it is the basic DNA of how the Kingdom grows.</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">👥 The Five Stages of Leadership Development</p>
+    <ol class="pg-steps">
+      <li><strong>Stage 1 — RECRUIT:</strong> Identify potential leaders through observation. Look for faithfulness (Luke 16:10), fruit (John 15:16), and a genuine hunger for growth. Not the most talented or confident, but the most faithful and teachable.</li>
+      <li><strong>Stage 2 — INVEST:</strong> Pour yourself into your identified leaders. Give them access to your life, not just your teaching. The most powerful classroom is not the seminar room — it is watching a minister navigate the actual challenges of ministry in real time.</li>
+      <li><strong>Stage 3 — DEPLOY:</strong> Give your developing leaders real responsibility with appropriate support. They learn by doing under supervision. Start small: lead a small group, preach once a month, coordinate a ministry team.</li>
+      <li><strong>Stage 4 — EVALUATE:</strong> Build honest feedback loops into the development process. Celebrate growth; address weaknesses directly, lovingly, and specifically. Leaders who are never honestly evaluated stop growing.</li>
+      <li><strong>Stage 5 — RELEASE:</strong> The final act of great mentorship is to send the leader fully — with blessing, covering, and ongoing relationship. A mentor who refuses to release their students has reversed the process and become a lid rather than a launcher.</li>
+    </ol>
+  </div>
+
+  <h3>Building a Leadership Pipeline</h3>
+  <p>A leadership pipeline is a systematic process for identifying, developing, and placing leaders at every level of the church. Without a pipeline, churches are perpetually short of leaders and overly dependent on the senior pastor. With a functioning pipeline, every ministry area has qualified, growing leadership and the church has the capacity to multiply.</p>
+
+  <table>
+    <thead>
+      <tr><th>Pipeline Stage</th><th>Description</th><th>Key Activities</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Member → Volunteer</td><td>Every engaged member is a potential ministry volunteer</td><td>Gift assessment, orientation, placement in a serving role</td></tr>
+      <tr><td>Volunteer → Team Leader</td><td>Faithful volunteers become leaders of small teams</td><td>Monthly leadership training, mentoring by department head</td></tr>
+      <tr><td>Team Leader → Ministry Director</td><td>Proven leaders take responsibility for entire ministry areas</td><td>Leadership cohort, seminary training, elder mentorship</td></tr>
+      <tr><td>Ministry Director → Elder/Pastor</td><td>The most proven leaders are affirmed for ordained ministry</td><td>Full seminary curriculum, ordination council, apostolic commissioning</td></tr>
+    </tbody>
+  </table>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Leadership Development Workbook</div>
+        <div class="workbook-subtitle">Building Your Leadership Pipeline</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. Name five people you are currently investing in for leadership development. For each, describe where they are in the five-stage pipeline and what your next intentional investment will be:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. What is preventing you from releasing more ministry responsibility to developing leaders? Be honest — is it fear, perfectionism, lack of trust, or inadequate training systems?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. Write out the complete leadership pipeline for your church. At each stage, who is currently in that level, and what is the next stage for each person?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Module 9 container -->
+
+<!-- ═══════════════════════════════════════════════════════
+     MODULE 10 — ORDINATION, COMMISSIONING & COVENANT
+═══════════════════════════════════════════════════════ -->
+<div class="part-divider" id="mod10" style="background:linear-gradient(135deg,#1A2340 0%,#3A1A10 100%);">
+  <p class="part-number">Module Ten — Final Module</p>
+  <h2>Ordination, Commissioning <em>& the Minister's Covenant</em></h2>
+  <p class="part-desc">You have studied. You have been tested. Now you stand at the threshold. Ordination is not graduation — it is consecration. It is the moment when the Church says what the Spirit has already declared.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ord1">
+  <p class="chapter-number">Module 10 · Final Chapter</p>
+  <h2>The Theology of Ordination & the Minister's Covenant</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>What Is Ordination?</h3>
+  <p>Ordination is the formal, public recognition and commissioning of a person who has been internally called by God, externally recognized by the Body of Christ, and adequately trained and proven in character and competence for ministry. It is not the giving of authority that the minister did not previously have — it is the Church's public affirmation of what God has already done.</p>
+
+  <div class="scripture">
+    <p>Do not neglect the gift that is in you, which was given to you by prophecy with the laying on of the hands of the eldership.</p>
+    <cite>1 Timothy 4:14 (NKJV)</cite>
+  </div>
+
+  <h3>The Three Essentials for Ordination</h3>
+  <div class="doctrine-grid">
+    <div class="doctrine-card">
+      <h5>Divine Calling</h5>
+      <p>A genuine, settled, internal sense of divine appointment to ministry — confirmed by Scripture, affirmed by the Spirit, and validated by observable fruit. "I know whom I have believed" (2 Timothy 1:12).</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Proven Character</h5>
+      <p>The qualifications of 1 Timothy 3 and Titus 1 must be present and observable. The candidate's life — marriage, family, finances, reputation — must be above reproach.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Doctrinal Competence</h5>
+      <p>The minister must be able to teach sound doctrine and refute those who contradict it (Titus 1:9). Theological training is not merely academic — it is preparation for the defense and proclamation of the faith.</p>
+    </div>
+    <div class="doctrine-card">
+      <h5>Community Recognition</h5>
+      <p>"Not a novice" (1 Timothy 3:6). Ordination follows a period of proven service, observable gifts, and the affirmation of those who have watched the candidate's ministry over time.</p>
+    </div>
+  </div>
+
+  <h3>The Ordination Service</h3>
+  <p>The Ordination Service is one of the most sacred moments in the life of a church and a minister. It typically includes: examination of the candidate's testimony and doctrine, Scripture readings on the nature of ministry, a charge sermon delivered by an apostolic leader, public affirmation by the congregation, the laying on of hands by the eldership and apostolic leaders with prayer and prophetic declaration, and the presentation of a Bible and certificate of ordination.</p>
+
+  <div class="creed-box">
+    <p>The charge given to every ordained minister must echo Paul's charge to Timothy: Preach the word! Be ready in season and out of season. Convince, rebuke, exhort, with all longsuffering and teaching. For the time will come when they will not endure sound doctrine... But you — be watchful in all things, endure afflictions, do the work of an evangelist, fulfill your ministry.</p>
+    <span class="creed-cite">2 Timothy 4:2–5 — The Minister's Charge</span>
+  </div>
+
+  <h3>The Minister's Covenant</h3>
+  <p>Before ordination, every minister should make a solemn covenant before God and the gathered community. This is not a legal document but a sacred vow — a declaration of the minister's commitments before the One who called them. Sign it. Frame it. Return to it in seasons of difficulty and discouragement. It is your Ebenezer stone.</p>
+
+  <!-- FINAL COVENANT DOCUMENT -->
+  <div class="workbook" style="background:linear-gradient(135deg,#FAF6EE,#FFF8E0); border-color:var(--gold); border-width:3px;">
+    <div class="workbook-header" style="border-bottom-color:var(--gold);">
+      <div class="workbook-icon" style="background:var(--navy);">✝</div>
+      <div>
+        <div class="workbook-title" style="font-size:20px;">The Minister's Solemn Covenant</div>
+        <div class="workbook-subtitle">To Be Signed Upon Ordination or Recommitment</div>
+      </div>
+    </div>
+
+    <p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16px; color:var(--navy); margin-bottom:24px; line-height:1.9;">
+      I, _________________________________, having been called by the sovereign grace of God into the ministry of the Gospel of Jesus Christ, do solemnly covenant before God, before the witnesses of His Church, and before all creation, to keep the following commitments as long as I live:
+    </p>
+
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>I.</strong> I will preach the Word of God faithfully, in season and out of season, not shrinking from the whole counsel of God (Acts 20:27), and will never deliberately mislead, manipulate, or deceive those God has entrusted to my care.
+    </p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>II.</strong> I will guard my personal relationship with God as my first and highest priority, knowing that I can only give to others what I have first received from Him.
+    </p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>III.</strong> I will walk in sexual purity in all my relationships, honoring the sanctity of marriage and refusing every temptation that would compromise my witness or harm those in my care.
+    </p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>IV.</strong> I will handle money and resources with complete integrity, never using ministry for personal financial exploitation, and maintaining full transparency and accountability in all financial matters.
+    </p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>V.</strong> I will submit to spiritual authority and walk in accountability — receiving correction with humility and giving oversight to others with gentleness.
+    </p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>VI.</strong> I will love the people of God as Christ loved the Church — sacrificially, faithfully, and without partiality — seeking always their good above my own comfort, advancement, or reputation.
+    </p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>VII.</strong> I will invest in and release others into ministry, building the Kingdom of God rather than my own name, knowing that the greatest fruit of my life will be the men and women I have raised up and sent.
+    </p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin-bottom:12px; line-height:1.85;">
+      <strong>VIII.</strong> I will finish well — not abandoning my calling in difficulty, not growing bitter in disappointment, not compromising in success — but pressing toward the mark until I hear the words: "Well done, good and faithful servant."
+    </p>
+
+    <div style="margin-top:32px; padding-top:20px; border-top:1px solid var(--gold);">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:28px;">
+        <div>
+          <div style="border-bottom:1px solid var(--ink); margin-bottom:6px; min-height:36px;"></div>
+          <p style="font-family:'Crimson Pro',serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Signature of the Minister</p>
+        </div>
+        <div>
+          <div style="border-bottom:1px solid var(--ink); margin-bottom:6px; min-height:36px;"></div>
+          <p style="font-family:'Crimson Pro',serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Date</p>
+        </div>
+        <div>
+          <div style="border-bottom:1px solid var(--ink); margin-bottom:6px; min-height:36px;"></div>
+          <p style="font-family:'Crimson Pro',serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Signature of Ordaining Apostolic Leader</p>
+        </div>
+        <div>
+          <div style="border-bottom:1px solid var(--ink); margin-bottom:6px; min-height:36px;"></div>
+          <p style="font-family:'Crimson Pro',serif; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Witness</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FINAL COMPREHENSIVE SELF-ASSESSMENT -->
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Final Comprehensive Seminary Assessment</div>
+        <div class="workbook-subtitle">Complete Before Graduation & Ordination</div>
+      </div>
+    </div>
+
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--navy); margin-bottom:20px; font-weight:600;">SECTION A: THEOLOGY — Write a paragraph-length answer for each:</p>
+
+    <div class="wb-question"><p class="wb-q-text">1. Explain the doctrine of the Trinity in your own words. How does it relate to your understanding of the spiritual gifts?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. What is the hypostatic union and why is it essential for salvation?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. Define justification and sanctification. What is the difference, and why does the distinction matter?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">4. What is the baptism of the Holy Spirit? How does it differ from regeneration? What is the biblical evidence for it?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--navy); margin:24px 0 14px; font-weight:600;">SECTION B: HISTORY</p>
+
+    <div class="wb-question"><p class="wb-q-text">5. What were the Five Solas of the Reformation? Why do they matter for Pentecostal ministry today?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">6. What was the significance of the Azusa Street Revival? What conditions produced it and what were its fruits?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--navy); margin:24px 0 14px; font-weight:600;">SECTION C: FIVEFOLD MINISTRY</p>
+
+    <div class="wb-question"><p class="wb-q-text">7. Define each of the five ministry gifts and give one biblical example of each in operation. Then identify your own primary gift and explain how you know.</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--navy); margin:24px 0 14px; font-weight:600;">SECTION D: ETHICS & CHARACTER</p>
+
+    <div class="wb-question"><p class="wb-q-text">8. A senior minister in your network is discovered to have committed adultery. He confesses but refuses to step down. What is the biblically faithful response? Walk through every step.</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">9. What is spiritual abuse? List five warning signs. How does a minister ensure they never become abusive?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--navy); margin:24px 0 14px; font-weight:600;">SECTION E: PERSONAL CALL</p>
+
+    <div class="wb-question"><p class="wb-q-text">10. Write your testimony of call to ministry. When did you hear God's call? How was it confirmed? What has God built in you through the process of preparation that He could not have built any other way?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+
+    <div class="wb-question"><p class="wb-q-text">11. Write a 5-year ministry vision statement. Be specific: Where do you want to be? What will you have built? How many leaders will you have raised? How will you measure faithfulness?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+
+    <div style="margin-top:28px; padding-top:18px; border-top:1px solid var(--gold);">
+      <p style="font-family:'Playfair Display',serif; font-size:16px; font-style:italic; color:var(--navy); text-align:center; margin-bottom:20px;">
+        "He who calls you is faithful, who also will do it." — 1 Thessalonians 5:24
+      </p>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
+        <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Student Signature</p></div>
+        <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Faculty Approval</p></div>
+        <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Date of Completion</p></div>
+        <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Cohort / Class Year</p></div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end final chapter -->
+
+</div><!-- end Module 10 container -->
+
+<!-- ═══════════════ CLOSING ═══════════════ -->
+<div class="part-divider" style="background:linear-gradient(160deg,#0D1526 0%,var(--crimson) 100%); min-height:60vh; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+  <p class="part-number" style="font-size:13px; letter-spacing:8px;">The Commission</p>
+  <h2 style="max-width:700px;">Go. Build. <em>Multiply.</em></h2>
+  <div style="width:120px; height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent); margin:24px auto;"></div>
+  <p class="part-desc" style="font-size:18px; max-width:640px; color:rgba(255,255,255,0.82); line-height:1.85;">
+    You have now completed one of the most comprehensive ministerial training curricula available in the Francophone African context. But this is not the end — it is the beginning. The weight of the Gospel is now more fully yours to carry. The authority of Christ is fully available to you. The needs of a lost and broken world are before you.<br><br>
+    Do not waste this training on a small vision. Do not keep these truths to yourself. Go and make disciples. Plant churches. Raise prophets. Release evangelists. Equip pastors. Train teachers. Cover apostles.<br><br>
+    The King is returning. Work while it is day.
+  </p>
+  <div style="margin-top:44px; position:relative; z-index:1;">
+    <p style="font-family:'Crimson Pro',serif; font-size:13px; letter-spacing:3px; text-transform:uppercase; color:rgba(184,134,11,0.75);">
+      Boyon Leadership Academy University &nbsp;·&nbsp; Église CIEL Sénégal &nbsp;·&nbsp; Red Carpet Emissions &nbsp;·&nbsp; Dakar, Sénégal
+    </p>
+  </div>
+</div>
+
+</body>
+</html>

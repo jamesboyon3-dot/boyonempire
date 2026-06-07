@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course 02 — Theology Proper & Christology | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--rule:#C9A84C;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+.cover{min-height:100vh;background:linear-gradient(150deg,#0A0A20 0%,#1A1A40 55%,#200A10 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 25%,rgba(184,134,11,.18) 0%,transparent 65%);}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;opacity:.85;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(26,26,64,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+.creed-box{background:var(--parchment);border:1px solid var(--rule);padding:32px 44px;margin:28px 0;text-align:center;}
+.creed-box::before,.creed-box::after{content:'— ✦ —';display:block;color:var(--gold);font-size:13px;letter-spacing:6px;margin:6px 0;}
+.creed-box p{font-family:'Libre Baskerville',serif;font-size:15px;font-style:italic;color:var(--navy);text-align:center;line-height:1.9;max-width:620px;margin:8px auto;}
+.creed-cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);display:block;margin-top:10px;font-style:normal;}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+.attr-card{background:white;border:1px solid #D4C4A0;border-left:4px solid var(--gold);padding:16px 20px;margin-bottom:12px;border-radius:0 5px 5px 0;}
+.attr-card h5{margin:0 0 5px;font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;font-style:italic;}
+.attr-card p{font-size:15.5px;color:#2C2416;margin:0 0 5px;}
+.attr-card .ref{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);}
+.heresy-card{background:#FFF5F5;border:1px solid #D8A0A0;border-left:4px solid var(--crimson);padding:16px 20px;margin-bottom:12px;border-radius:0 5px 5px 0;}
+.heresy-card h5{margin:0 0 5px;font-family:'Playfair Display',serif;font-size:15px;color:var(--crimson);text-transform:none;letter-spacing:0;font-weight:700;font-style:italic;}
+.heresy-card p{font-size:15.5px;color:#4A1A1A;margin:0 0 4px;}
+.heresy-card .refute{font-family:'Crimson Pro',serif;font-size:13px;color:#7B1520;font-style:italic;}
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <p class="cover-course">Boyon Leadership Academy University · Course 02</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">✦</div>
+  <h1>Theology Proper<br>&amp; <em>Christology</em></h1>
+  <p class="cover-desc">The Doctrine of God: His Existence, Nature, Attributes, and the Trinity — and the Person, Natures, Offices, and Work of Jesus Christ the Lord</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta">
+    <span>5 Units · 10 Lectures</span>
+    <span>Fivefold Ministry Seminary</span>
+    <span>Foundational Theology Track</span>
+  </div>
+</div>
+
+<nav class="sticky-nav">
+  <span class="brand">Course 02</span>
+  <a href="#unit1">Unit 1: Existence of God</a>
+  <a href="#unit2">Unit 2: Attributes of God</a>
+  <a href="#unit3">Unit 3: The Trinity</a>
+  <a href="#unit4">Unit 4: Person of Christ</a>
+  <a href="#unit5">Unit 5: Work of Christ</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════ UNIT 1 ══════════════ -->
+<div class="lesson-header" id="unit1">
+  <p class="lesson-tag">Unit 1 of 5</p>
+  <h2>The Existence of God</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The Bible does not open with a proof for the existence of God. It opens with God acting: "In the beginning, God created..." This is not naivety — it is the posture of revelation. God does not need to be proved; He needs to be proclaimed. Yet in a world of skeptics, the minister must also be an apologist. Both postures are necessary.</p>
+</div>
+
+<div class="lecture-div" id="lec1">
+  <p class="lnum">Lecture 1</p>
+  <h3>The Knowledge of God and Classical Arguments</h3>
+</div>
+
+<h3>1.1 The Universal Knowledge of God</h3>
+<p>Scripture teaches that the knowledge of God's existence is not an optional philosophical conclusion — it is built into the very structure of human consciousness. Calvin spoke of the <em>sensus divinitatis</em> — the sense of divinity — implanted by God in every human soul. This innate awareness of God is suppressed by sin (Romans 1:18 — "suppress the truth in unrighteousness") but never entirely extinguished. The universal human phenomenon of religion, in its extraordinary diversity, testifies to this suppressed but persistent awareness of the divine.</p>
+
+<div class="scripture">
+  <p>The fool says in his heart, "There is no God." They are corrupt, they do abominable deeds; there is none who does good.</p>
+  <cite>Psalm 14:1 (ESV)</cite>
+</div>
+
+<p>Note that the Psalmist calls the denial of God's existence not ignorance but moral corruption — the "fool" (<em>nabal</em>) is not intellectually deficient but morally rebellious. Atheism, in the Bible's framework, is not a neutral intellectual position but a moral act — the willful suppression of a truth that is already known.</p>
+
+<h3>1.2 The Classical Arguments for God's Existence</h3>
+<p>While Scripture does not argue for God's existence, the Christian philosophical tradition has developed several powerful arguments that demonstrate the rationality of theistic belief. Every minister should be familiar with these as tools of apologetics.</p>
+
+<div class="attr-card">
+  <h5>The Cosmological Argument (The Argument from Causation)</h5>
+  <p>Every effect requires a sufficient cause. The universe began to exist (confirmed by the Big Bang cosmology — the universe had a beginning). Therefore the universe has a cause. Whatever caused the universe must be uncaused (to avoid an infinite regress), timeless, spaceless, immensely powerful, and personal (since it chose to create). This description matches precisely the God of the Bible.</p>
+  <p>Key Proponents: Aquinas, Leibniz, William Lane Craig (Kalam Cosmological Argument)</p>
+  <span class="ref">Romans 1:20; Genesis 1:1; Acts 17:24–25</span>
+</div>
+
+<div class="attr-card">
+  <h5>The Teleological Argument (The Argument from Design)</h5>
+  <p>The universe displays extraordinary complexity, order, and fine-tuning that points to an intelligent designer. The fine-tuning of the physical constants of the universe (gravity, electromagnetic force, etc.) is so precise that even a microscopic variation would make life impossible. This "fine-tuning" is statistically inexplicable without an intentional designer.</p>
+  <p>Key Proponents: Paley (the watchmaker analogy), Robin Collins, William Dembski</p>
+  <span class="ref">Psalm 19:1–4; Romans 1:20</span>
+</div>
+
+<div class="attr-card">
+  <h5>The Moral Argument</h5>
+  <p>All human beings recognize objective moral obligations — some things are genuinely right, others genuinely wrong, regardless of cultural opinion. If objective moral obligations exist, there must be a moral lawgiver who is the objective standard of goodness. The best explanation for the existence of objective morality is a perfectly good, personal God.</p>
+  <p>Key Proponents: C.S. Lewis (<em>Mere Christianity</em>), J.P. Moreland, William Lane Craig</p>
+  <span class="ref">Romans 2:14–15; Genesis 1:26–27</span>
+</div>
+
+<div class="attr-card">
+  <h5>The Ontological Argument</h5>
+  <p>God is defined as the greatest conceivable being. If God existed only as a concept (in the mind), He would not be the greatest conceivable being — a being that actually existed would be greater. Therefore if God is truly the greatest conceivable being, He must exist in reality and not only as a concept.</p>
+  <p>Key Proponents: Anselm of Canterbury, Alvin Plantinga (modal version)</p>
+  <span class="ref">Exodus 3:14 ("I AM WHO I AM")</span>
+</div>
+
+<div class="attr-card">
+  <h5>The Argument from Religious Experience</h5>
+  <p>Across all cultures, times, and places, vast numbers of human beings report personal encounters with God — not a vague spiritual feeling but specific experiences of a personal, loving, holy, and powerful presence. The universality, consistency, and transformative effect of these experiences provides cumulative evidence for the reality of God.</p>
+  <p>Key Proponents: Richard Swinburne, Alvin Plantinga</p>
+  <span class="ref">Acts 9:1–9; Psalm 34:8</span>
+</div>
+
+<h3>1.3 Responding to Atheistic Objections</h3>
+<table>
+<thead><tr><th>Objection</th><th>Brief Response</th><th>Key Thinker</th></tr></thead>
+<tbody>
+<tr><td>"The universe can explain itself without God" (multiverse theory, quantum fluctuation)</td><td>Every proposed self-explanation still requires prior physical laws and conditions — which themselves require explanation. "Nothing" cannot produce something. The multiverse hypothesis, even if true, only pushes the question back, not away.</td><td>William Lane Craig</td></tr>
+<tr><td>"Evolution explains design without a designer"</td><td>Evolution, even if fully accepted, only addresses the development of life once life exists — it cannot explain the origin of life, the origin of the universe, the fine-tuning of physical constants, or the existence of consciousness and moral awareness.</td><td>Alvin Plantinga, Stephen Meyer</td></tr>
+<tr><td>"The existence of evil disproves God"</td><td>The existence of evil is the strongest challenge to theism. The response: (1) evil is the absence of good, not an independent force requiring a creator; (2) God can have sufficient reasons for permitting evil that we cannot fully grasp; (3) the cross demonstrates that God does not stand aloof from suffering but enters it redemptively.</td><td>C.S. Lewis, Alvin Plantinga, N.T. Wright</td></tr>
+<tr><td>"Religion is just a psychological/social construct"</td><td>Even if religious belief has psychological causes, this does not address whether those beliefs are true. The genetic fallacy confuses the origin of a belief with its truth value. The existence of a psychological mechanism for God-awareness is equally consistent with God having created us for exactly this purpose.</td><td>Alvin Plantinga (<em>Warranted Christian Belief</em>)</td></tr>
+</tbody>
+</table>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 1</div><div class="wb-sub">The Existence of God</div></div></div>
+  <div class="wb-q"><p>1. Which of the five classical arguments do you find most compelling for your specific ministry context (consider the worldviews of those you are evangelizing — animist, Muslim, secular)? Explain your choice and write out how you would use this argument in a real conversation.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A university student tells you: "I used to believe in God, but the suffering of my mother from cancer has convinced me He doesn't exist." How do you respond — both pastorally and intellectually?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Read Romans 1:18–23 carefully. What does Paul say every human being already knows about God? How does sin distort this knowledge? What are the practical implications for evangelism?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 2 ══════════════ -->
+<div class="lesson-header" id="unit2">
+  <p class="lesson-tag">Unit 2 of 5</p>
+  <h2>The Attributes of God</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">To know God's attributes is not to have classified and catalogued Him like a specimen. It is to have encountered Him as He truly is — and to have been changed by that encounter. Every attribute of God is simultaneously a reason for worship, a ground for trust, and a call to imitation.</p>
+</div>
+
+<div class="lecture-div" id="lec3">
+  <p class="lnum">Lecture 3</p>
+  <h3>The Incommunicable Attributes of God</h3>
+</div>
+
+<h3>2.1 The Classification of Divine Attributes</h3>
+<p>Theologians have traditionally divided God's attributes into two categories: <strong>incommunicable attributes</strong> — those that belong to God alone and are not shared with His creatures — and <strong>communicable attributes</strong> — those that God shares in derivative and finite form with human beings made in His image. This distinction is helpful but not absolute; all of God's attributes exist in Him as a perfect unity. He does not have attributes like components; He IS each of His attributes in infinite perfection.</p>
+
+<h3>2.2 The Incommunicable Attributes</h3>
+
+<div class="attr-card">
+  <h5>Aseity — Self-Existence</h5>
+  <p>God exists of Himself, from Himself, and for Himself. He is not dependent on anything outside Himself for His existence, sustenance, or wellbeing. Everything else exists because of Him; He exists because He is who He is — the great I AM (Exodus 3:14). This attribute utterly distinguishes God from all created beings and destroys every form of pantheism and panentheism.</p>
+  <p><strong>Ministry Implication:</strong> God does not need your ministry. He is not diminished by your failures. Your service to God flows from His infinite fullness, not from His need. This is both humbling and liberating.</p>
+  <span class="ref">Exodus 3:14; John 5:26; Acts 17:24–25; Psalm 50:12</span>
+</div>
+
+<div class="attr-card">
+  <h5>Omniscience — All-Knowing</h5>
+  <p>God knows all things — actual and possible, past, present, and future — perfectly, simultaneously, and without effort. He does not learn; He does not forget; He does not discover. His knowledge includes every thought, every secret, every future event, every possible world, and every detail of every creature's existence. His knowledge is exhaustive and infallible.</p>
+  <p><strong>Ministry Implication:</strong> You cannot hide from God, but you also do not need to. His omniscience is the foundation of honest prayer, of pastoral accountability, and of the minister's refusal to play to the gallery rather than the audience of One.</p>
+  <span class="ref">Psalm 139:1–6; Isaiah 46:10; Hebrews 4:13; 1 John 3:20</span>
+</div>
+
+<div class="attr-card">
+  <h5>Omnipotence — All-Powerful</h5>
+  <p>God can do all things that are consistent with His nature and will. He is not constrained by physical laws (He created them), by time (He transcends it), or by any external power (none exceeds His). The only limitations on God's omnipotence are self-imposed (He cannot sin, He cannot lie, He cannot contradict Himself — not because of weakness but because of perfection).</p>
+  <p><strong>Ministry Implication:</strong> No pastoral situation is beyond God's power. No stronghold is too strong. No sickness is beyond His healing. No life is too broken for His restoration. The minister prays with expectancy because they serve an omnipotent God.</p>
+  <span class="ref">Jeremiah 32:17; Matthew 19:26; Job 42:2; Revelation 19:6</span>
+</div>
+
+<div class="attr-card">
+  <h5>Omnipresence — Everywhere Present</h5>
+  <p>God is fully present in every place simultaneously — not spread thinly like a gas, but fully present in every location at every moment. He is not more present in the church building than in the prison cell, more present in heaven than in the depths of the ocean. His omnipresence is not spatial but relational and personal.</p>
+  <p><strong>Ministry Implication:</strong> The minister is never alone in ministry — not in the remote village, not in the difficult counseling session, not in the 3 AM crisis call. God is already there before you arrive, and He remains after you leave.</p>
+  <span class="ref">Psalm 139:7–12; Jeremiah 23:23–24; Acts 17:27–28; Proverbs 15:3</span>
+</div>
+
+<div class="attr-card">
+  <h5>Immutability — Unchanging</h5>
+  <p>God does not change in His being, character, purposes, or promises. He does not grow, improve, deteriorate, or evolve. What He was before creation He is now and will be forever. This does not mean God is static or emotionless — He responds genuinely to prayer and human action — but His essential nature and moral character are absolutely constant.</p>
+  <p><strong>Ministry Implication:</strong> The minister can build a whole life on the promises of God because He who promised is immutable. His word given in Genesis is as binding as His word given this morning. His covenant faithfulness is not subject to revision.</p>
+  <span class="ref">Malachi 3:6; Hebrews 13:8; James 1:17; Numbers 23:19</span>
+</div>
+
+<div class="attr-card">
+  <h5>Eternity — Timeless</h5>
+  <p>God has no beginning, no end, and no temporal sequence as we experience it. He is not "very old" — He is outside of time altogether. Time is a created dimension in which creatures exist; God created time and transcends it. He experiences all of time "at once" in His eternal present — which is why prophecy is not a guess for Him but a memory of what He has already seen.</p>
+  <p><strong>Ministry Implication:</strong> The minister serves a God who sees the end from the beginning. Your setbacks do not surprise Him. Your ministry's future is known to Him. His timing is perfect precisely because He is above time.</p>
+  <span class="ref">Psalm 90:2; Isaiah 57:15; Revelation 1:8; 2 Peter 3:8</span>
+</div>
+
+<div class="attr-card">
+  <h5>Sovereignty — Absolute Rule</h5>
+  <p>God governs all of creation according to His eternal purpose. Nothing falls outside His knowledge, permission, or ultimate control. He does not react to events — He ordains them. He is not surprised by history — He authors it. This does not eliminate human freedom or responsibility; it grounds them. God's sovereignty and human responsibility are both taught in Scripture and must both be affirmed simultaneously.</p>
+  <p><strong>Ministry Implication:</strong> The minister labors with urgency precisely because God is sovereign — His sovereign purpose is accomplished through means, and preaching, prayer, and ministry are the means He has ordained. Sovereignty is the ground of missional confidence.</p>
+  <span class="ref">Isaiah 46:9–11; Daniel 4:34–35; Ephesians 1:11; Proverbs 16:9</span>
+</div>
+
+<div class="lecture-div" id="lec4">
+  <p class="lnum">Lecture 4</p>
+  <h3>The Communicable Attributes of God</h3>
+</div>
+
+<h3>2.3 The Communicable Attributes</h3>
+<p>The communicable attributes are those God shares with humanity in finite, derivative form. They were given to man at creation as part of the <em>imago Dei</em> and are being progressively restored in the believer through sanctification. For the minister, these attributes are not only objects of theological study — they are targets of personal formation.</p>
+
+<table>
+<thead><tr><th>Attribute</th><th>Definition</th><th>In God (Infinite)</th><th>In Man (Finite/Derivative)</th><th>Key Text</th></tr></thead>
+<tbody>
+<tr><td><strong>Love (Agapē)</strong></td><td>Unconditional, self-giving, covenant commitment to the good of the beloved</td><td>God IS love; He loves necessarily and perfectly</td><td>Believers love because He first loved; love is the fruit of the Spirit</td><td>1 John 4:8; John 3:16; Romans 5:5</td></tr>
+<tr><td><strong>Holiness</strong></td><td>Absolute moral purity and complete separation from all that is evil</td><td>God's holiness is the ground of all moral reality — He defines goodness</td><td>Believers are called to be holy as He is holy; sanctification is progressive holiness</td><td>Isaiah 6:3; 1 Peter 1:15–16; Leviticus 19:2</td></tr>
+<tr><td><strong>Righteousness</strong></td><td>Perfect conformity to the divine moral standard in both character and action</td><td>God acts rightly in every act without exception</td><td>Believers are declared righteous in justification; righteousness is progressively realized in sanctification</td><td>Psalm 11:7; Romans 3:26; Matthew 5:6</td></tr>
+<tr><td><strong>Wisdom</strong></td><td>The perfect knowledge of the best means to achieve the best ends</td><td>God's wisdom is exhaustive; He always acts in perfect wisdom</td><td>Wisdom is given to believers who ask in faith; the fear of the Lord is its beginning</td><td>Romans 11:33; James 1:5; Proverbs 9:10</td></tr>
+<tr><td><strong>Faithfulness</strong></td><td>Absolute reliability; complete consistency between character and action</td><td>God's faithfulness is the basis of every covenant; He cannot deny Himself</td><td>Faithfulness is the fruit of the Spirit; the minister must be above all faithful</td><td>Lamentations 3:23; 2 Timothy 2:13; 1 Corinthians 1:9</td></tr>
+<tr><td><strong>Mercy/Hesed</strong></td><td>Covenantal loyal love expressed toward those in need, especially the undeserving</td><td>God's mercy is inexhaustible; new every morning; "He delights in mercy"</td><td>Believers are to be merciful as God is merciful; mercy ministry is a fivefold fruit</td><td>Micah 7:18; Lamentations 3:22–23; Luke 6:36</td></tr>
+<tr><td><strong>Goodness</strong></td><td>The quality of being genuinely beneficial — the fountain of all blessing</td><td>God is the source and definition of all that is good; He can only do good</td><td>Believers reflect God's goodness in acts of service, generosity, and care</td><td>Psalm 100:5; Mark 10:18; Romans 8:28</td></tr>
+</tbody>
+</table>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 2</div><div class="wb-sub">The Attributes of God</div></div></div>
+  <div class="wb-q"><p>1. Choose three of God's incommunicable attributes. For each one, write: (a) a brief definition in your own words, (b) a key Scripture reference, and (c) a specific way this attribute should change your daily ministry practice.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A church member is in a season of great suffering and says: "If God is good, why is this happening to me?" Using the communicable attributes of God, give a pastoral response that is biblically honest, emotionally present, and theologically grounded.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. God's holiness is described in Isaiah 6 as overwhelming — it undoes the prophet. How does a proper understanding of God's holiness shape the way you lead corporate worship, prepare for preaching, and approach prayer?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. <em>Personal Formation Exercise:</em> Of the communicable attributes listed, which is least visible in your current ministry and personal life? Write a prayer and a concrete 30-day plan to cultivate growth in that specific attribute.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 3 ══════════════ -->
+<div class="lesson-header" id="unit3">
+  <p class="lesson-tag">Unit 3 of 5</p>
+  <h2>The Trinity: One God, Three Persons</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The doctrine of the Trinity is the most distinctively Christian teaching in the history of human thought about God. It cannot be discovered by reason alone; it can only be received by revelation. It is the summit of Christian theology — and every major heresy about God is, at its core, a distortion of the Trinity.</p>
+</div>
+
+<div class="lecture-div" id="lec5">
+  <p class="lnum">Lecture 5</p>
+  <h3>The Doctrine of the Trinity: Biblical Foundations</h3>
+</div>
+
+<h3>3.1 The Trinitarian Paradox</h3>
+<p>Scripture teaches with absolute clarity that there is only one God (Deuteronomy 6:4; Isaiah 44:6; 1 Corinthians 8:4–6). Scripture also teaches with equal clarity that the Father is God (John 6:27; 1 Peter 1:2), the Son is God (John 1:1; Titus 2:13; Hebrews 1:8), and the Holy Spirit is God (Acts 5:3–4; 2 Corinthians 3:17–18). And Scripture teaches that the Father, Son, and Holy Spirit are distinct from one another — the Father is not the Son (John 14:28), the Son is not the Spirit (John 14:16–17).</p>
+<p>These three affirmations together constitute the doctrine of the Trinity: one God in three co-equal, co-eternal, co-distinct Persons. This is not a contradiction (three gods who are also one god) — it is a paradox (one Being in three Persons). The paradox is the result of the incomprehensibility of God, not an error in Scripture.</p>
+
+<h3>3.2 Key Trinitarian Texts</h3>
+
+<div class="scripture">
+  <p>Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit...</p>
+  <cite>Matthew 28:19 (ESV)</cite>
+</div>
+<p>Note: Jesus says "in the name" (singular) — not "names" — indicating one unified divine Being; yet he names three distinct Persons. This is the most compact Trinitarian statement in the New Testament.</p>
+
+<div class="scripture">
+  <p>The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit be with you all.</p>
+  <cite>2 Corinthians 13:14 (ESV)</cite>
+</div>
+
+<div class="scripture">
+  <p>...elect according to the foreknowledge of God the Father, in sanctification of the Spirit, for obedience and sprinkling of the blood of Jesus Christ...</p>
+  <cite>1 Peter 1:2 (NKJV)</cite>
+</div>
+
+<h3>3.3 The Economic and Immanent Trinity</h3>
+<div class="two-col">
+<div class="card">
+  <h5>The Immanent Trinity (Ontological)</h5>
+  <p>Describes what God is in Himself — His eternal inner life, independent of creation. The Father, Son, and Spirit exist in eternal, perfect, loving communion. The Father eternally generates the Son (the eternal generation of the Son); the Spirit eternally proceeds from the Father (and from the Son, in the Western tradition — <em>filioque</em>). This is the "being" of God.</p>
+</div>
+<div class="card">
+  <h5>The Economic Trinity (Functional)</h5>
+  <p>Describes how the three Persons relate to creation and redemption. The Father plans and sends; the Son accomplishes; the Spirit applies. These roles do not indicate inequality of being — only distinction of role. The Son's submission to the Father in the incarnation is economic, not ontological. Equal in being, distinct in function.</p>
+</div>
+</div>
+
+<h3>3.4 The Divine Perichoresis</h3>
+<p>The Greek word <em>perichoresis</em> (literally "dancing around") describes the mutual indwelling of the three Persons of the Trinity. Each Person fully indwells the others — the Father is in the Son, the Son is in the Father, the Spirit is in both (John 10:38; 14:10–11; 17:21). They are not three separate beings who cooperate externally; they are three Persons who exist in a perfect, eternal, loving interpenetration of life and communion. This is the most profound relational reality in existence — and it is the relational model for the Church.</p>
+
+<div class="callout">
+  <span class="label">The Trinity and African Ministry</span>
+  <p>The African Ubuntu philosophy — "I am because we are" — carries a profound resonance with the Trinitarian doctrine of personhood. The Triune God is not a solitary monad but an eternal community of persons in perfect love. Human beings, made in this image, are fundamentally relational. The Church, as the body of Christ, is called to image this Trinitarian community — unity in diversity, diversity in unity.</p>
+</div>
+
+<div class="lecture-div" id="lec6">
+  <p class="lnum">Lecture 6</p>
+  <h3>Trinitarian Heresies: How the Church Got It Right by Getting It Wrong First</h3>
+</div>
+
+<h3>3.5 Historic Heresies on the Trinity</h3>
+<p>The Church did not formulate the doctrine of the Trinity in a vacuum — it was hammered out on the anvil of controversy. Every major Trinitarian heresy distorted one of the three foundational affirmations: either denying the oneness of God, denying the full deity of one of the Persons, or denying the genuine distinction of the Persons. The minister who knows these heresies will recognize their contemporary manifestations and be equipped to respond.</p>
+
+<div class="heresy-card">
+  <h5>Arianism</h5>
+  <p>Taught by Arius of Alexandria (c. 250–336 A.D.): The Son is not co-eternal or co-equal with the Father but is the first and highest created being — "there was a time when He was not." The Son is "like" the Father (<em>homoiousios</em>) but not of the same substance (<em>homoousios</em>).</p>
+  <p>Condemned at the Council of Nicaea (325 A.D.). Modern form: <strong>Jehovah's Witnesses</strong> — who teach that Jesus is "a god" but not "the God."</p>
+  <p class="refute">Biblical Refutation: John 1:1 ("the Word was God"); Colossians 1:15–17 (He is "the firstborn of all creation" — a title of preeminence, not of chronological origin — and all things were created "by Him and for Him"); Hebrews 1:8 (the Father addresses the Son as "God").</p>
+</div>
+
+<div class="heresy-card">
+  <h5>Modalism (Sabellanism / Oneness Theology)</h5>
+  <p>Taught by Sabellius (early 3rd century): God is one Person who appears sequentially in three different modes — as Father in the Old Testament, as Son in the Incarnation, and as Spirit since Pentecost. There are not three distinct Persons but three masks (Greek: <em>prosōpa</em>) worn by one Person.</p>
+  <p>Modern form: <strong>Oneness Pentecostalism</strong> — which baptizes "in Jesus' name only" and denies the personal distinction of the Trinity.</p>
+  <p class="refute">Biblical Refutation: At the baptism of Jesus, all three Persons are simultaneously present and distinct — the Son is baptized, the Spirit descends as a dove, the Father speaks from heaven (Matthew 3:16–17). Jesus prays to the Father (John 17) — a Person praying to another Person. The Son is sent by the Father, not transformed into the Father (John 3:16–17).</p>
+</div>
+
+<div class="heresy-card">
+  <h5>Tritheism</h5>
+  <p>The view that the Father, Son, and Holy Spirit are three separate gods — effectively denying the unity of the Godhead. While rarely explicitly taught, this heresy is implicitly present in Christian speech that treats the three Persons as fully independent agents without ultimate unity of being.</p>
+  <p>Biblical Refutation: Deuteronomy 6:4 ("The LORD our God, the LORD is one"); 1 Corinthians 8:4–6; Isaiah 44:6–8 ("I am the first and I am the last; besides me there is no god").</p>
+</div>
+
+<div class="heresy-card">
+  <h5>Subordinationism</h5>
+  <p>The view that the Son and/or Spirit are eternally subordinate in being (not just in economic role) to the Father — creating a hierarchy within the Godhead. Distinguished from the orthodox position, which affirms functional subordination (economic Trinity) while maintaining ontological equality.</p>
+  <p>Biblical Refutation: John 5:18 (the Jews accused Jesus of "making Himself equal with God" — Jesus did not correct the accusation); Philippians 2:6 ("being in very nature God"); John 10:30 ("I and the Father are one").</p>
+</div>
+
+<div class="creed-box">
+  <p>We believe in one God the Father Almighty... And in one Lord Jesus Christ, the only-begotten Son of God, begotten of His Father before all worlds, God of God, Light of Light, very God of very God, begotten not made, being of one substance with the Father... And we believe in the Holy Ghost, the Lord and Giver of Life, who with the Father and the Son together is worshipped and glorified...</p>
+  <span class="creed-cite">The Nicene Creed (A.D. 381) — The Church's Trinitarian Confession</span>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 3</div><div class="wb-sub">The Doctrine of the Trinity</div></div></div>
+  <div class="wb-q"><p>1. A Jehovah's Witness comes to your door and says: "John 14:28 says 'the Father is greater than I' — this proves Jesus is not equal to God." How do you respond, using the economic/immanent Trinity distinction and at least three other Scripture passages?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A Oneness Pentecostal minister argues that Matthew 28:19 actually refers to a single name — "Jesus" — and that "Father, Son, and Spirit" are not three Persons but three titles for Jesus. Walk through the biblical and theological problems with this position.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. How does the Trinitarian nature of God — eternal community, mutual love, and perichoretic indwelling — shape your understanding of Christian community and the nature of the Church? Write a paragraph connecting Trinitarian theology to ecclesiological practice.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 4 ══════════════ -->
+<div class="lesson-header" id="unit4">
+  <p class="lesson-tag">Unit 4 of 5</p>
+  <h2>Christology: The Person of Jesus Christ</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Every heresy ultimately distorts Christ. And every true doctrine ultimately illuminates Him. Christology is not one doctrine among many — it is the center to which all other doctrines relate. To know Christ rightly is to know the sum of all wisdom (Colossians 2:3). To distort Christ is to lose the Gospel itself.</p>
+</div>
+
+<div class="lecture-div" id="lec7">
+  <p class="lnum">Lecture 7</p>
+  <h3>The Pre-Existence, Incarnation & Hypostatic Union</h3>
+</div>
+
+<h3>4.1 The Pre-Existence of the Son</h3>
+<p>The Gospel of John opens not at Bethlehem but before creation: "In the beginning was the Word, and the Word was with God, and the Word was God" (John 1:1). The Word — the eternal Son — did not begin to exist at the Incarnation. He existed eternally with the Father and the Spirit before the first syllable of creation was spoken.</p>
+<p>His pre-existence is confirmed throughout the New Testament: He was the agent of creation (John 1:3; Colossians 1:16–17; Hebrews 1:2–3); He appeared in the Old Testament as the "Angel of the LORD" and as the one encountered by Abraham, Jacob, and Moses (a position held by many patristic and Reformed theologians — the so-called Christophanies); He is described as existing before Abraham (John 8:58 — "Before Abraham was, I AM"); and Paul describes Him as the spiritual Rock that accompanied Israel in the wilderness (1 Corinthians 10:4).</p>
+
+<h3>4.2 The Incarnation</h3>
+<div class="scripture">
+  <p>And the Word became flesh and dwelt among us, and we have seen His glory, glory as of the only Son from the Father, full of grace and truth.</p>
+  <cite>John 1:14 (ESV)</cite>
+</div>
+<p>The Greek verb "dwelt" (<em>eskēnōsen</em>) literally means "tabernacled" — the eternal Word pitched His tent among us, as God's glory once filled the Tabernacle in the wilderness. The Incarnation is not a transformation (the Word ceased to be God and became human) — it is an addition (the eternal Son took on a full, genuine human nature while remaining fully divine). He did not become less God; He became also man.</p>
+
+<h4>The Kenosis — Philippians 2:5–8</h4>
+<div class="scripture">
+  <p>...who, although He existed in the form of God, did not regard equality with God a thing to be grasped, but emptied Himself, taking the form of a bond-servant, and being made in the likeness of men...</p>
+  <cite>Philippians 2:6–7 (NASB)</cite>
+</div>
+<p>The Greek word <em>kenōsis</em> (from <em>ekenōsen</em> — "emptied Himself") describes the self-limitation the Son voluntarily assumed in the Incarnation. He did not empty Himself of His divine nature or attributes — this would be ontological impossibility. Rather, He emptied Himself of the independent exercise of His divine prerogatives. During the Incarnation, He submitted to the limitations of genuine humanity — growing in knowledge (Luke 2:52), experiencing exhaustion, hunger, suffering, and death — while remaining fully divine. The miracles He performed were accomplished through the power of the Holy Spirit in His humanity (Acts 10:38), not through independent deployment of His divine omnipotence.</p>
+
+<h3>4.3 The Hypostatic Union</h3>
+<div class="info-box">
+  <strong>The Chalcedonian Definition (A.D. 451)</strong>
+  <p>"We confess one and the same our Lord Jesus Christ, the same perfect in Godhead, the same perfect in manhood, truly God and truly man, the same of a rational soul and body; consubstantial with the Father in Godhead, and the same consubstantial with us in manhood... in two natures, without confusion, without change, without division, without separation; the distinction of the natures being in no way abolished because of the union, but rather the characteristic property of each nature being preserved, and concurring in one Person and one Subsistence..."</p>
+</div>
+
+<p>The Council of Chalcedon (451 A.D.) defined the Person of Christ using four negative guardrails, each designed to exclude a specific heresy:</p>
+<table>
+<thead><tr><th>Guardrail</th><th>What It Excludes</th><th>Heresy Excluded</th></tr></thead>
+<tbody>
+<tr><td><strong>Without confusion</strong></td><td>The two natures are not blended into a third hybrid nature</td><td>Eutychianism — which merged the two natures into one mixed nature</td></tr>
+<tr><td><strong>Without change</strong></td><td>Neither nature is transformed into the other</td><td>Apollinarianism — which replaced the human mind of Christ with the divine Logos</td></tr>
+<tr><td><strong>Without division</strong></td><td>The one Person is not divided into two persons</td><td>Nestorianism — which effectively posited two persons in Christ</td></tr>
+<tr><td><strong>Without separation</strong></td><td>The two natures are permanently united in one Person</td><td>Any view that separates the divine and human Christ</td></tr>
+</tbody>
+</table>
+
+<h3>4.4 Why the Hypostatic Union Is Essential for Salvation</h3>
+<p>The dual nature of Christ is not a philosophical puzzle — it is the structural foundation of the atonement. He had to be <strong>fully human</strong> to represent humanity, to bear the penalty of human sin, to die a genuine death, and to be the "second Adam" who succeeds where the first Adam failed. He had to be <strong>fully divine</strong> for His sacrifice to have infinite worth, for His resurrection to conquer death with divine power, and for Him to be "able to save to the uttermost those who come to God through Him" (Hebrews 7:25). A half-human, half-divine Christ saves no one. Only the God-man, fully both, saves completely.</p>
+
+<div class="lecture-div" id="lec8">
+  <p class="lnum">Lecture 8</p>
+  <h3>The Offices of Christ and Christological Heresies</h3>
+</div>
+
+<h3>4.5 The Three Offices of Christ</h3>
+<p>The Reformers, following Calvin, organized Christ's mediatorial work under three offices: Prophet, Priest, and King. These three offices encompass the totality of His saving ministry and correspond to three great needs of fallen humanity: ignorance (we need a Prophet), guilt (we need a Priest), and bondage (we need a King).</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>Prophet</h5>
+  <p>Christ is the final, definitive Prophet — the Word of God incarnate. He speaks God's truth perfectly, completely, and with absolute authority. All previous prophets pointed toward Him; He is the fulfillment of all prophecy (Hebrews 1:1–2; Deuteronomy 18:15; John 1:18). He continues His prophetic office through the Holy Spirit-illuminated Scripture and through the Spirit's voice in the Church.</p>
+</div>
+<div class="card">
+  <h5>Priest</h5>
+  <p>Christ is our eternal High Priest (Hebrews 4:14–5:10; 7:1–28) who offered Himself as the perfect, once-for-all sacrifice (Hebrews 10:10–14) and who now lives permanently at the Father's right hand to intercede for His people. His priestly work is finished in its sacrificial dimension and ongoing in its intercessory dimension.</p>
+</div>
+<div class="card">
+  <h5>King</h5>
+  <p>Christ is the anointed King of God's eternal Kingdom — the Son of David who fulfills the Davidic covenant (2 Samuel 7:12–16; Luke 1:32–33). He rules now from His throne at the Father's right hand over all things for the sake of the Church (Ephesians 1:20–23) and will return to consummate His Kingdom at His Second Coming (Revelation 19:11–16).</p>
+</div>
+</div>
+
+<h3>4.6 Christological Heresies and Their Responses</h3>
+
+<div class="heresy-card">
+  <h5>Docetism (1st–2nd century)</h5>
+  <p>From the Greek <em>dokein</em> — "to seem." Taught that Christ only appeared to have a physical body; His humanity was an illusion. This was especially attractive to those influenced by Gnostic philosophy, which held that all matter is evil.</p>
+  <p class="refute">Biblical Refutation: 1 John 4:2–3 ("every spirit that confesses that Jesus Christ has come in the flesh is from God; and every spirit that does not confess Jesus is not from God — this is the spirit of the antichrist"); John 1:14 ("the Word became flesh"); 1 John 1:1 (John touched, heard, saw the physical Christ).</p>
+</div>
+
+<div class="heresy-card">
+  <h5>Apollinarianism (4th century)</h5>
+  <p>Taught by Apollinaris of Laodicea: Christ had a human body and soul but the divine Logos replaced His human mind/spirit. This was an attempt to explain the unity of His person but destroyed the fullness of His humanity.</p>
+  <p class="refute">Biblical Refutation: Condemned at the Council of Constantinople (381 A.D.). If Christ did not have a complete human nature — including a human mind — then He did not redeem the whole human person. Gregory of Nazianzus: "What is not assumed is not redeemed." Hebrews 2:17 requires a fully human Christ.</p>
+</div>
+
+<div class="heresy-card">
+  <h5>Nestorianism (5th century)</h5>
+  <p>Associated with Nestorius of Constantinople: so emphasized the distinction between Christ's two natures that it appeared to divide Him into two persons — a divine Christ and a human Christ loosely united. This made Mary the mother only of the human Jesus, not of God.</p>
+  <p class="refute">Biblical Refutation: Condemned at the Council of Ephesus (431 A.D.). There is one Person, Jesus Christ — not two persons sharing a body. Luke 1:43 (Elizabeth calls Mary "the mother of my Lord"); John 1:14 (the Word — the divine Person — became flesh, not a new Person).</p>
+</div>
+
+<div class="heresy-card">
+  <h5>Eutychianism / Monophysitism</h5>
+  <p>Taught by Eutyches of Constantinople: so emphasized the unity of Christ's person that His two natures were merged into one single new nature — neither fully divine nor fully human but a mixture of both.</p>
+  <p class="refute">Biblical Refutation: Condemned at the Council of Chalcedon (451 A.D.). Both the full humanity of Christ (Hebrews 2:14–17; 4:15) and the full divinity of Christ (Colossians 2:9 — "in Him the whole fullness of deity dwells bodily") must be maintained without merger or confusion.</p>
+</div>
+
+<div class="heresy-card">
+  <h5>Contemporary Liberal Christology</h5>
+  <p>Various forms of modernist and postmodern theology reduce Christ to an inspiring moral teacher, a social revolutionary, a spiritual exemplar, or a symbol of divine love — while denying His physical resurrection, His pre-existence, His unique divine identity, and the substitutionary atonement.</p>
+  <p class="refute">Biblical Refutation: 1 Corinthians 15:14–19 (if the resurrection is not historical, faith is empty and believers are still in their sins); John 8:58; 10:30; 14:6 (Christ's own exclusive claims cannot be reconciled with the "inspiring teacher" category — C.S. Lewis's trilemma: Lord, Liar, or Lunatic).</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 4</div><div class="wb-sub">The Person of Christ</div></div></div>
+  <div class="wb-q"><p>1. Explain in your own words why the hypostatic union — Christ being both fully God and fully man — is not merely an interesting theological puzzle but is structurally essential for the reality of human salvation. Use at least three Scriptures.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A Jehovah's Witness quotes John 14:28 ("the Father is greater than I") to argue that Jesus is not God. A Oneness Pentecostal quotes the same verse to argue there is no distinction between Father and Son. How do you answer both, using the same verse?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. How does Christ's threefold office of Prophet, Priest, and King shape your understanding of your own fivefold calling? How should the Prophet in Christ inform every prophet? The Priest inform every pastor? The King inform every apostle?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 5 ══════════════ -->
+<div class="lesson-header" id="unit5">
+  <p class="lesson-tag">Unit 5 of 5</p>
+  <h2>The Work of Christ: Atonement, Resurrection & Exaltation</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The person of Christ and the work of Christ cannot be separated — who He is determines what He has done, and what He has done reveals who He is. The atonement is not a transaction imposed on Christ from outside — it is the free act of the Triune God in love, accomplished through the Person of the eternal Son in the flesh.</p>
+</div>
+
+<div class="lecture-div" id="lec9">
+  <p class="lnum">Lecture 9</p>
+  <h3>The Atonement: Models, Mechanisms, and Meaning</h3>
+</div>
+
+<h3>5.1 The Necessity of the Atonement</h3>
+<p>Why did God not simply forgive sin by decree, without the death of His Son? The atonement was not arbitrary — it was necessary because of who God is. God is both perfectly loving and perfectly holy. His love cannot remain indifferent to human sin; His holiness cannot simply overlook it. The cross is the place where these two attributes of God meet in perfect, stunning resolution: He is "just and the justifier of the one who has faith in Jesus" (Romans 3:26). The cross does not make God willing to forgive — the cross demonstrates the manner in which the willing-to-forgive God can do so while remaining perfectly just.</p>
+
+<div class="scripture">
+  <p>For God so loved the world, that He gave His only Son, that whoever believes in Him should not perish but have eternal life.</p>
+  <cite>John 3:16 (ESV)</cite>
+</div>
+
+<h3>5.2 The Models of the Atonement</h3>
+<p>Scripture uses multiple images and frameworks to describe the atonement — not because any one is inadequate, but because the cross is so infinitely rich that no single metaphor fully exhausts its meaning. Each model illuminates a different facet of what the one atoning event accomplished.</p>
+
+<table>
+<thead><tr><th>Model</th><th>Core Metaphor</th><th>Key Truth</th><th>Key Scriptures</th></tr></thead>
+<tbody>
+<tr><td><strong>Penal Substitution</strong></td><td>Courtroom — the judge declares the guilty party innocent because the penalty has been served by another</td><td>Christ bore the punishment for our sin in our place, satisfying divine justice so we go free</td><td>Isaiah 53:4–6; Romans 3:25–26; 2 Corinthians 5:21; Galatians 3:13</td></tr>
+<tr><td><strong>Propitiation</strong></td><td>Temple sacrifice — an offering that turns away divine wrath</td><td>Christ's death satisfied the righteous wrath of God against sin, turning it away from the sinner</td><td>Romans 3:25; 1 John 2:2; 4:10; Hebrews 2:17</td></tr>
+<tr><td><strong>Expiation</strong></td><td>Cleansing ritual — the removal of guilt and defilement</td><td>Christ's blood removes the stain and guilt of sin from the sinner</td><td>Psalm 51:7; Hebrews 9:14; 1 John 1:7; Revelation 1:5</td></tr>
+<tr><td><strong>Redemption</strong></td><td>Slave market — a price paid to purchase freedom for a slave</td><td>Christ paid the ransom price to free us from slavery to sin and Satan</td><td>Mark 10:45; Galatians 3:13; Ephesians 1:7; Titus 2:14</td></tr>
+<tr><td><strong>Reconciliation</strong></td><td>Broken relationship restored</td><td>The enmity between God and sinners is removed; peace is established through Christ's mediation</td><td>Romans 5:10–11; 2 Corinthians 5:18–20; Colossians 1:20–22</td></tr>
+<tr><td><strong>Christus Victor</strong></td><td>Cosmic warfare — the champion defeats the enemy and liberates captives</td><td>Christ's death and resurrection defeated sin, death, and the powers of darkness, liberating humanity from their dominion</td><td>Colossians 2:14–15; Hebrews 2:14–15; 1 John 3:8; Revelation 12:10–11</td></tr>
+<tr><td><strong>Moral Influence</strong></td><td>The cross as the supreme demonstration of love that draws people to repentance and transformation</td><td>The example of Christ's sacrificial love motivates believers to love one another. <em>(Note: this model is insufficient on its own — the cross is not merely an example but an event with objective power)</em></td><td>1 Peter 2:21; Romans 5:8; 1 John 4:9–11</td></tr>
+</tbody>
+</table>
+
+<div class="callout">
+  <span class="label">For African Pentecostal Ministry</span>
+  <p>The Christus Victor model resonates with particular power in contexts where the reality of spiritual warfare, ancestral spirits, and demonic bondage is vividly experienced. The cross is not only the place where sin is forgiven — it is the place where Satan was defeated, his legal claim over humanity was cancelled, and the captives were liberated (Colossians 2:14–15). Preach the full scope of what the cross accomplished.</p>
+</div>
+
+<h3>5.3 The Resurrection: Historical and Theological</h3>
+<div class="scripture">
+  <p>And if Christ has not been raised, your faith is futile and you are still in your sins. Then those also who have fallen asleep in Christ have perished. If in Christ we have hope in this life only, we are of all people most to be pitied.</p>
+  <cite>1 Corinthians 15:17–19 (ESV)</cite>
+</div>
+
+<p>Paul makes the resurrection non-negotiable. It is not one Christian doctrine among others — it is the doctrine without which no other Christian doctrine stands. If the resurrection did not happen, Christianity is a delusion. The resurrection Paul describes is physical and bodily — the same body that was buried emerged glorified and transformed (1 Corinthians 15:35–49). The empty tomb is a historical claim, not a spiritual metaphor.</p>
+
+<h4>The Historical Evidence for the Resurrection</h4>
+<p>The "minimal facts" approach (developed by Gary Habermas), using only those facts accepted by the vast majority of critical New Testament scholars regardless of their theological position, presents a powerful case:</p>
+<ol>
+  <li>Jesus died by crucifixion under Pontius Pilate — accepted by virtually all historians</li>
+  <li>Jesus was buried in a known tomb — accepted by the majority of scholars</li>
+  <li>The tomb was found empty on the third day — accepted by the majority; even the earliest Jewish counter-explanation ("the disciples stole the body") presupposes the empty tomb</li>
+  <li>Multiple individuals and groups reported post-resurrection appearances of Jesus — Paul lists them: Peter, the Twelve, 500+ at once, James, all the apostles, Paul himself (1 Corinthians 15:5–8)</li>
+  <li>The disciples were utterly transformed — from terrified fugitives to bold proclaimers willing to die for their testimony</li>
+  <li>Paul and James — both pre-resurrection opponents of Jesus — were converted by resurrection appearances</li>
+</ol>
+<p>The only historically adequate explanation for all six facts is the bodily resurrection of Jesus Christ.</p>
+
+<div class="lecture-div" id="lec10">
+  <p class="lnum">Lecture 10</p>
+  <h3>The Exaltation, Intercession & Second Coming of Christ</h3>
+</div>
+
+<h3>5.4 The Exaltation of Christ</h3>
+<p>The exaltation of Christ encompasses His resurrection from the dead, His appearances over 40 days, His ascension to the Father's right hand, His coronation as Lord of the universe, and His pouring out of the Holy Spirit at Pentecost. The ascension is not a retreat — it is an advancement. Christ did not leave the earth because He was finished; He ascended because His work on earth was accomplished and His heavenly reign was being inaugurated.</p>
+
+<div class="scripture">
+  <p>Therefore God has highly exalted Him and bestowed on Him the name that is above every name, so that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.</p>
+  <cite>Philippians 2:9–11 (ESV)</cite>
+</div>
+
+<h3>5.5 The Intercession of Christ</h3>
+<p>The ascended Christ is not passive — He is actively interceding for His people at the Father's right hand (Romans 8:34; Hebrews 7:25). This ongoing priestly intercession means that every prayer you pray as a minister is empowered and presented by the heavenly High Priest. When you feel too weak, too sinful, or too inadequate to approach God in prayer, remember: Christ Himself is your advocate before the Father (1 John 2:1). Your access to God is not based on your merit but on His perpetual intercession.</p>
+
+<h3>5.6 The Second Coming of Christ</h3>
+<p>The same Jesus who ascended will return — visibly, personally, and bodily (Acts 1:11; Revelation 1:7). His return is described in Scripture as the <em>parousia</em> (royal arrival), the <em>apokalypsis</em> (unveiling, revelation), and the <em>epiphaneia</em> (appearing, manifestation). Every sermon, every prayer, every act of ministry should be shaped by the eschatological horizon of Christ's imminent return. The New Testament's ethical urgency is eschatological: "the night is far spent, the day is at hand" (Romans 13:12).</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 5 & Final Assessment</div><div class="wb-sub">The Work of Christ</div></div></div>
+  <div class="wb-q"><p>1. Explain penal substitution in your own words, using Isaiah 53 and 2 Corinthians 5:21. Why is this the heart of the atonement, and why do some modern theologians reject it? What is lost when it is abandoned?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. How does the Christus Victor model of the atonement speak to the specific spiritual challenges of your congregation and community (ancestral spirits, witchcraft, demonic oppression, fear)? Write a 200-word outline for a sermon using Colossians 2:14–15.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. <em>Final Course Essay (600 words minimum):</em> "The Jesus of modern African Christianity is often more of a miracle-dispensing prosperity guarantor than the crucified and risen Lord of New Testament Christology." Engage this statement critically — what is true in it, what is unfair, and how should a proper Christology shape the preaching and practice of African Pentecostal ministry?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<div class="ch-footer">
+  <p>Course 02 — Theology Proper & Christology</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Next: Course 03 — Pneumatology & Soteriology</p>
+</div>
+
+</div><!-- end wrap -->
+</body>
+</html>

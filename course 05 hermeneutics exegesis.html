@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course 05 — Biblical Hermeneutics & Exegesis | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--teal:#0A3040;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+.cover{min-height:100vh;background:linear-gradient(150deg,#010A10 0%,#0A2030 55%,#1A1A30 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 25%,rgba(10,80,120,.25) 0%,transparent 65%);}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;opacity:.85;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(1,10,16,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.teal-box{background:linear-gradient(135deg,var(--teal),#051A28);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;}
+.teal-box .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:#7ECBE8;display:block;margin-bottom:8px;}
+.teal-box p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.9);line-height:1.8;margin:0;}
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+.genre-card{background:white;border:1px solid #C8D8E8;border-left:4px solid var(--teal);padding:16px 20px;margin-bottom:12px;border-radius:0 5px 5px 0;}
+.genre-card h5{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:15.5px;color:var(--teal);text-transform:none;letter-spacing:0;font-weight:700;}
+.genre-card p{font-size:15.5px;color:#0A2030;margin:0 0 5px;}
+.genre-card .ex{font-family:'Crimson Pro',serif;font-size:13px;color:var(--gold);font-style:italic;}
+.error-card{background:#FFF8F0;border:1px solid #E8C880;border-left:4px solid var(--gold);padding:16px 20px;margin-bottom:12px;border-radius:0 5px 5px 0;}
+.error-card h5{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:15.5px;color:#604000;text-transform:none;letter-spacing:0;font-weight:700;}
+.error-card p{font-size:15.5px;color:#3A2800;margin:0 0 4px;}
+.error-card .fix{font-family:'Crimson Pro',serif;font-size:13px;color:var(--navy);font-style:italic;}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+/* EXEGESIS STEPS */
+.step-block{background:white;border:1px solid #D4C4A0;border-radius:6px;padding:20px 24px;margin-bottom:14px;display:flex;gap:18px;}
+.step-num{min-width:44px;height:44px;background:var(--navy);color:var(--gold-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:16px;font-weight:700;flex-shrink:0;}
+.step-body h5{margin:0 0 5px;font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.step-body p{font-size:15.5px;color:#2C2416;margin:0;}
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <p class="cover-course">Boyon Leadership Academy University · Course 05</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">🔍</div>
+  <h1>Biblical Hermeneutics<br>&amp; <em>Exegesis</em></h1>
+  <p class="cover-desc">The Science and Art of Interpreting God's Word — Principles, Methods, Genres, Languages, and the Full Exegetical Process from Text to Sermon</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta">
+    <span>5 Units · 10 Lectures</span>
+    <span>Fivefold Ministry Seminary</span>
+    <span>Biblical Studies Track</span>
+  </div>
+</div>
+
+<nav class="sticky-nav">
+  <span class="brand">Course 05</span>
+  <a href="#unit1">Unit 1: Foundations</a>
+  <a href="#unit2">Unit 2: Principles</a>
+  <a href="#unit3">Unit 3: Biblical Genres</a>
+  <a href="#unit4">Unit 4: Exegetical Method</a>
+  <a href="#unit5">Unit 5: Text to Sermon</a>
+</nav>
+
+<div class="wrap">
+
+<!-- UNIT 1 -->
+<div class="lesson-header" id="unit1">
+  <p class="lesson-tag">Unit 1 of 5</p>
+  <h2>Foundations of Biblical Interpretation</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The minister's entire ministry rests on the quality of their biblical interpretation. A surgeon with a dull scalpel injures rather than heals. A minister who handles the Word carelessly injures the souls entrusted to their care. The craft of interpretation is not optional — it is the minister's most critical technical skill.</p>
+</div>
+
+<div class="lecture-div" id="lec1">
+  <p class="lnum">Lecture 1</p>
+  <h3>What Is Hermeneutics and Why It Matters</h3>
+</div>
+
+<h3>1.1 The Word Hermeneutics</h3>
+<p>The term <em>hermeneutics</em> derives from the Greek verb <em>hermēneuō</em> — to interpret, to translate, to explain. It is the systematic study of the principles and methods by which texts are interpreted. Biblical hermeneutics applies these principles specifically to the interpretation of Holy Scripture. <em>Exegesis</em> — from the Greek <em>exēgeomai</em>, "to lead out" — is the actual practice of interpretation: drawing out of the text the meaning the author intended to communicate.</p>
+<p>Two opposite errors define the boundaries within which good interpretation operates:</p>
+<ul>
+  <li><strong>Exegesis</strong> (good): Reading meaning OUT of the text — discovering what the author intended to say</li>
+  <li><strong>Eisegesis</strong> (bad): Reading meaning INTO the text — importing what you wish the author had said</li>
+</ul>
+
+<div class="callout">
+  <span class="label">The Non-Negotiable Standard</span>
+  <p>The meaning of any biblical text is not what it means to me, what my tradition has always taught, what my congregation wants to hear, or what seems practically useful. The meaning of a text is what the divinely-guided human author intended to communicate to his original audience. Our task is discovery, not invention.</p>
+</div>
+
+<h3>1.2 Why Poor Interpretation Is So Dangerous</h3>
+<p>Every false teaching in the history of the Church has been built on Scripture. The Arians quoted John 14:28. The prosperity gospel preachers quote 3 John 2 and Deuteronomy 28. The health-and-wealth teachers cite Mark 11:24. Cults, heresies, and manipulative ministries are not typically Scriptureless — they are misinterpretations of Scripture dressed in the authority of Scripture. This is the most dangerous kind of error because it is hardest to detect and hardest to correct.</p>
+
+<div class="warning-box">
+  <strong>⚠ James 3:1 — The Weight of Teaching</strong>
+  <p>"Not many of you should become teachers, my brothers, for you know that we who teach will be judged with greater strictness." Every sermon you preach that mishandles the text of Scripture misrepresents the living God to His people. This is a sobering accountability. The minister who takes James 3:1 seriously will give themselves to the careful, disciplined study of interpretation — not as a burden but as a sacred obligation of love for God's people.</p>
+</div>
+
+<h3>1.3 The Role of the Holy Spirit in Interpretation</h3>
+<p>The Holy Spirit is not merely the inspiration of Scripture — He is the illuminator of Scripture. He opens the spiritual eyes of the believer to receive and understand what He has already inspired (1 Corinthians 2:12–16; John 16:13; 1 John 2:27). This means that biblical interpretation is not a merely technical exercise — it is a spiritual act that requires humility, prayer, and dependence on the Spirit who wrote the book.</p>
+<p>However — and this is critically important — the Spirit's illuminating work does not override the text or generate new meaning not present in the words themselves. The Spirit illuminates what is already there; He does not create alternative meanings. When someone says "the Spirit showed me that this passage means..." and offers an interpretation that the grammar, context, and literary form of the text cannot support, they are not describing the Spirit's illumination — they are describing their own imagination sanctified by a claim of spiritual authority.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 1</div><div class="wb-sub">Foundations of Hermeneutics</div></div></div>
+  <div class="wb-q"><p>1. Identify a verse or passage that has been consistently misinterpreted in your ministry context. Describe: (a) the common misinterpretation, (b) the harm this misinterpretation has caused, and (c) the correct interpretation based on context and authorial intent.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. How do you currently balance the role of the Holy Spirit and the role of careful textual study in your sermon preparation? Is there a tendency in your current practice toward one at the expense of the other?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 2 -->
+<div class="lesson-header" id="unit2">
+  <p class="lesson-tag">Unit 2 of 5</p>
+  <h2>The Principles of Sound Interpretation</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Sound interpretation is not a subjective art — it is a disciplined craft governed by definite principles that arise from the nature of Scripture itself. These principles are not restrictions on the Spirit's work; they are the channels through which the Spirit's meaning reaches us faithfully.</p>
+</div>
+
+<div class="lecture-div" id="lec3">
+  <p class="lnum">Lecture 3</p>
+  <h3>The Nine Principles of Biblical Interpretation</h3>
+</div>
+
+<h3>2.1 Principle 1 — The Literal Principle</h3>
+<p>Interpret Scripture in its plain, natural, ordinary sense — the sense the words would have carried for a native reader in the original context — unless the literary form or context clearly signals a figurative or symbolic meaning. This does not mean wooden, mechanical literalism that ignores obvious metaphors ("God is my rock" does not require God to be composed of geological matter). It means taking the text at face value, resisting the impulse to spiritualize away historical events or water down moral demands.</p>
+
+<div class="info-box">
+  <strong>The Golden Rule of Hermeneutics</strong>
+  <p>"When the plain sense of Scripture makes common sense, seek no other sense; therefore, take every word at its primary, ordinary, usual, literal meaning unless the facts of the immediate context, studied in the light of related passages and axiomatic and fundamental truths, indicate clearly otherwise." — David L. Cooper</p>
+</div>
+
+<h3>2.2 Principle 2 — The Contextual Principle</h3>
+<p>Every text must be read in its context — the concentric circles of meaning that surround any given passage. Context operates at multiple levels:</p>
+<ol>
+  <li><strong>Immediate context:</strong> The paragraph and chapter immediately surrounding the verse. Most proof-texting errors are eliminated simply by reading the surrounding paragraph.</li>
+  <li><strong>Book context:</strong> The overall purpose, argument, and structure of the biblical book. A verse in Galatians must be understood in light of Paul's argument about law and gospel in that letter.</li>
+  <li><strong>Canonical context:</strong> The whole Bible — the progressive unfolding of redemption from Genesis to Revelation. Every text is part of one story, authored by one Spirit, pointing to one Christ.</li>
+  <li><strong>Historical-cultural context:</strong> The historical setting, cultural customs, and social world of the original author and audience. Understanding first-century Jewish burial customs illuminates what Jesus meant by "let the dead bury their dead" (Luke 9:60).</li>
+</ol>
+
+<h3>2.3 Principle 3 — The Scripture-Interprets-Scripture Principle</h3>
+<p>The Bible is its own best commentary. When a passage is obscure or difficult, look for clearer passages on the same topic to illuminate it. This principle — the <em>analogia scripturae</em> (analogy of Scripture) — prevents building major doctrines on isolated, ambiguous texts and ensures that our interpretation is consistent with the whole of biblical teaching.</p>
+<p>Practically: if your interpretation of one verse contradicts the plain teaching of ten other verses, the problem is with your interpretation of the one verse, not with the ten. The less clear is always interpreted in light of the more clear, never the reverse.</p>
+
+<h3>2.4 Principle 4 — The Authorial Intent Principle</h3>
+<p>The meaning of a text is determined by what the author intended to communicate — not what the reader wishes to find. This does not eliminate the richness of Scripture or the Spirit's ability to apply texts in ways the human author might not have consciously perceived (what theologians call <em>sensus plenior</em> — the "fuller sense"). But it does establish a boundary: meaning must be rooted in what the text actually says and what the author could reasonably have meant.</p>
+<p>Ask: Why did the author write this? To whom? For what purpose? What problem was he addressing? What situation was he responding to? What effect did he intend? These questions open the text rather than constraining it.</p>
+
+<h3>2.5 Principle 5 — The Grammatical Principle</h3>
+<p>The meaning of Scripture is communicated through specific words in specific grammatical relationships. Attention to grammar — verb tenses, word order, pronouns, conjunctions, and syntactical structures — is not pedantry. It is the basic work of understanding what the author actually said.</p>
+<p>Key grammatical tools for the minister who does not read Greek or Hebrew:</p>
+<ul>
+  <li>Strong's Exhaustive Concordance — maps every English word to its original Hebrew or Greek equivalent</li>
+  <li>Vine's Expository Dictionary — defines key Greek words accessibly</li>
+  <li>BibleHub.com interlinear — shows the original language word-by-word alongside English translation</li>
+  <li>Multiple translations — comparing translations often reveals where the original is nuanced or contested</li>
+</ul>
+
+<h3>2.6 Principle 6 — The Historical-Cultural Principle</h3>
+<p>Scripture was written in specific historical, cultural, and geographical contexts that profoundly shape its meaning. Understanding these contexts does not relativize Scripture's authority — it enables us to hear what God was actually saying and then apply that truth faithfully in our own context.</p>
+<p>Examples: Understanding Roman crucifixion illuminates the shame and horror of the cross that Paul had to overcome in 1 Corinthians 1:18–25. Understanding Jewish purity laws illuminates the radical implications of Jesus touching lepers. Understanding the honor-shame culture of the ancient Near East illuminates the parable of the prodigal son (Luke 15). Understanding the social status of women in the first century illuminates the radical countercultural nature of Jesus's interactions with women.</p>
+
+<h3>2.7 Principle 7 — The Progressive Revelation Principle</h3>
+<p>God did not reveal all truth at once. He revealed His redemptive purposes progressively — unfolding them across the long arc of Scripture from creation to consummation. Earlier revelation is real and authoritative but often partial and anticipatory; later revelation fills in, expands, and sometimes reframes what came before. The relationship between the Testaments is not contradiction — it is fulfillment.</p>
+<p>This principle has enormous practical implications:</p>
+<ul>
+  <li>Old Testament dietary laws, ceremonial laws, and civil laws are fulfilled in Christ and no longer binding in their original form (Hebrews 8:13; Acts 10:15; Romans 7:4–6)</li>
+  <li>Old Testament promises to Israel require canonical context to understand which are fulfilled in Christ, which apply to the Church, and which await eschatological fulfillment</li>
+  <li>The increasing clarity of Trinitarian revelation — implicit in the OT, explicit in the NT — demonstrates that the same God spoke in both Testaments with increasing clarity</li>
+</ul>
+
+<h3>2.8 Principle 8 — The Christocentric Principle</h3>
+<div class="scripture">
+  <p>And beginning with Moses and all the Prophets, He interpreted to them in all the Scriptures the things concerning Himself.</p>
+  <cite>Luke 24:27 (ESV)</cite>
+</div>
+<p>Jesus Himself claimed to be the subject of all of Scripture. This does not mean every Old Testament text is a hidden code for Christ — it means that the whole of Scripture moves toward, points to, and finds its ultimate meaning in Jesus Christ. Christological interpretation does not replace grammatical-historical interpretation; it provides the canonical framework within which all interpretation operates.</p>
+<p>The question is not simply "what does this text mean?" but "how does this text fit within the story that God is telling, which reaches its climax in Christ?" Every text belongs to a story, and the story is about Jesus.</p>
+
+<h3>2.9 Principle 9 — The Application Principle</h3>
+<p>Interpretation is not complete until it arrives at application. The goal of understanding the text is not intellectual satisfaction but transformed living. Application asks: "Given what this text says and meant in its original context — what does God require of me, my community, and my world today?" Application must be: (a) grounded in the text's actual meaning, (b) logically connected to the exegetical conclusions, (c) specific and concrete, and (d) sensitive to the gap between the original context and the contemporary one.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 2</div><div class="wb-sub">The Nine Principles Applied</div></div></div>
+  <div class="wb-q"><p>1. Apply all nine principles to Jeremiah 29:11 ("For I know the plans I have for you..."). What does this verse actually say, to whom, in what context, and what is and is not legitimate in applying it to individuals today?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Choose a text from the book of Leviticus. Apply the progressive revelation principle: How is this text fulfilled in Christ? How, if at all, does it apply to believers today?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. The Christocentric principle says all Scripture is about Christ. Take Psalm 23 and trace how each image in the psalm points to or is fulfilled in Jesus Christ.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 3 -->
+<div class="lesson-header" id="unit3">
+  <p class="lesson-tag">Unit 3 of 5</p>
+  <h2>Biblical Genres: Reading Scripture on Its Own Terms</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The Bible is not a single literary type — it is a library of literary genres, each with its own rules of composition and interpretation. The minister who reads all of Scripture as if it were newspaper prose will misunderstand it as badly as the one who reads all of it as pure allegory. Genre determines how a text communicates truth.</p>
+</div>
+
+<div class="lecture-div" id="lec5">
+  <p class="lnum">Lecture 5</p>
+  <h3>The Major Biblical Genres and Their Interpretive Keys</h3>
+</div>
+
+<h3>3.1 Narrative (Historical Prose)</h3>
+
+<div class="genre-card">
+  <h5>Biblical Narrative — Law, Historical Books, Gospels, Acts</h5>
+  <p>Narrative is the dominant genre of Scripture — approximately 40% of the Bible is narrative. It presents God's redemptive acts in real, historical events involving real people. Biblical narrative is not mythology, legend, or allegory — it is history told with theological intentionality.</p>
+  <p><strong>Key interpretive principles:</strong> Identify the scene, plot, characters, and resolution. Ask: What theological truth is this narrative illustrating or teaching? Distinguish between what the narrative describes (what happened) and what it prescribes (what we should do). Not every action of a biblical character is approved by the narrative — the text often shows us what happened without explicitly commenting on whether it was right or wrong.</p>
+  <span class="ex">Key books: Genesis, Exodus, Joshua, Samuel-Kings, Gospels, Acts</span>
+</div>
+
+<h3>3.2 Law (Torah)</h3>
+
+<div class="genre-card">
+  <h5>Biblical Law — The Mosaic Covenant</h5>
+  <p>The Law of Moses operates within the Mosaic covenant — a specific covenantal relationship between God and Israel that is fulfilled in Christ (Galatians 3:24–25; Matthew 5:17). Biblical scholars distinguish three categories of Mosaic Law:</p>
+  <p><strong>Moral law</strong> (the Ten Commandments and their elaborations) — reflecting God's eternal moral character, reaffirmed in the New Testament, binding on all believers in all ages. <strong>Ceremonial law</strong> (sacrifices, feasts, dietary laws, purity regulations) — pointing forward to Christ; fulfilled in Him and no longer binding in their original form (Hebrews 8–10; Acts 10:15; Colossians 2:16–17). <strong>Civil law</strong> (the governance regulations for ancient Israel as a theocratic nation) — not directly binding on Gentile nations, though containing abiding moral principles.</p>
+  <span class="ex">Key books: Exodus, Leviticus, Numbers, Deuteronomy</span>
+</div>
+
+<h3>3.3 Poetry and Wisdom Literature</h3>
+
+<div class="genre-card">
+  <h5>Biblical Poetry — Psalms, Song of Songs, Lamentations</h5>
+  <p>Hebrew poetry does not primarily rhyme sounds but ideas — the dominant literary device is <em>parallelism</em>: two or more lines that relate to each other in patterns of synonymy (saying the same thing differently), antithesis (contrasting ideas), or synthesis (the second line completing the first).</p>
+  <p><strong>Key interpretive principles:</strong> Do not press poetic imagery into literal, propositional claims. Psalm 91:11–12 ("He will command His angels concerning you to guard you in all your ways") is a poetic expression of divine care — not a guarantee of immunity from all harm, as Satan's misuse of it in Matthew 4:6 demonstrates. Read poetry for its theological affirmations and its emotional engagement with God, not as systematic doctrinal propositions.</p>
+  <span class="ex">Key books: Psalms, Proverbs, Ecclesiastes, Song of Solomon, Job</span>
+</div>
+
+<div class="genre-card">
+  <h5>Wisdom Literature — Proverbs, Job, Ecclesiastes</h5>
+  <p>Wisdom literature grapples with the practical questions of human life — how to live well, how suffering fits into a God-governed world, and what is truly meaningful. <strong>Proverbs</strong> contains general principles of wise living — not absolute promises. "Train up a child in the way he should go; even when he is old he will not depart from it" (Proverbs 22:6) is a general principle of probability, not an ironclad guarantee. <strong>Job</strong> teaches that suffering is not always a sign of sin and that God's purposes are often inscrutable. <strong>Ecclesiastes</strong> wrestles with the limits of human wisdom and the vanity of life without God.</p>
+  <span class="ex">Key interpretive danger: treating Proverbs as absolute promises rather than general principles</span>
+</div>
+
+<h3>3.4 Prophecy</h3>
+
+<div class="genre-card">
+  <h5>Biblical Prophecy — Major and Minor Prophets, Revelation</h5>
+  <p>Only about 25% of biblical prophecy is predictive in nature — the rest is forth-telling (proclaiming God's word to the current situation) rather than fore-telling (predicting future events). Prophetic literature uses highly symbolic, imagistic, and hyperbolic language that must not be read with wooden literalism.</p>
+  <p><strong>Key interpretive principles:</strong> Identify whether the prophecy is conditional or unconditional. Understand the double fulfillment pattern — many prophecies have an immediate/partial fulfillment and an ultimate/complete fulfillment (Isaiah 7:14 is fulfilled immediately in Isaiah's day and ultimately in the Virgin Birth). Distinguish between prophecies addressed to Israel, to specific nations, to the Church, and to the consummation. Interpret the symbolic language in light of its Old Testament background and literary context.</p>
+  <span class="ex">Key books: Isaiah, Jeremiah, Ezekiel, Daniel, the Twelve Minor Prophets, Revelation</span>
+</div>
+
+<h3>3.5 Epistles (Letters)</h3>
+
+<div class="genre-card">
+  <h5>New Testament Letters — Paul, Peter, John, James, Hebrews</h5>
+  <p>The epistles are occasional literature — real letters written to real churches or individuals to address specific situations, questions, or problems. This context shapes their meaning. 1 Corinthians cannot be fully understood without knowledge of the specific problems in the Corinthian church. Galatians cannot be understood without knowing the Judaizer controversy. The occasional nature of the epistles does not undermine their authority — it roots it in historical reality.</p>
+  <p><strong>Key interpretive principles:</strong> Identify the specific situation being addressed. Distinguish the eternally binding theological principles from the culturally specific applications. Read the entire letter before interpreting individual passages. Understand Paul's argumentative structure — he typically presents theological foundations before ethical applications (the pattern of Romans, Ephesians, Galatians).</p>
+  <span class="ex">Key books: Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1–2 Timothy, Titus, Hebrews, James, 1–2 Peter, 1–3 John, Jude</span>
+</div>
+
+<h3>3.6 Apocalyptic Literature</h3>
+
+<div class="genre-card">
+  <h5>Apocalyptic — Daniel, Revelation, portions of the Prophets</h5>
+  <p>Apocalyptic literature uses highly symbolic, visionary, and numerological language to reveal hidden realities about the spiritual world and the ultimate direction of history. It was typically written during periods of intense persecution and uses coded imagery to communicate hope to the suffering faithful and judgment to their oppressors.</p>
+  <p><strong>Key interpretive principles:</strong> Read symbolically unless the text signals otherwise. Numbers carry symbolic weight (7 = completion; 12 = God's people; 1,000 = vast quantity or completeness). Interpret Revelation's imagery in light of its extensive Old Testament background — over 500 Old Testament allusions shape Revelation's symbolic world. Identify the overarching message: God wins, the Lamb is on the throne, and the suffering of the faithful is not in vain.</p>
+  <span class="ex">Key danger: treating every symbol as a coded reference to current events rather than understanding the symbolic world the author inhabits</span>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 3</div><div class="wb-sub">Biblical Genres in Practice</div></div></div>
+  <div class="wb-q"><p>1. Compare how you would preach the same theological truth (e.g., "God is our protector") from: (a) a historical narrative text, (b) a psalm, and (c) a New Testament epistle. How does the genre change the sermon's shape and approach?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. What is the most common genre-related misinterpretation you hear in preaching in your context? How would you teach your congregation to read that genre more faithfully?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Read Revelation 1:1–8. List all the images and symbols. Using the Old Testament background, identify what each symbol would have communicated to the original first-century audience of persecuted believers.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 4 -->
+<div class="lesson-header" id="unit4">
+  <p class="lesson-tag">Unit 4 of 5</p>
+  <h2>The Complete Exegetical Method</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Exegesis is not reading the Bible and saying the first thing that comes to mind. It is a disciplined, sequential process of investigation that moves from the surface of the text to its depths — from observation of what is there, through understanding of what it means, to application of what it requires.</p>
+</div>
+
+<div class="lecture-div" id="lec7">
+  <p class="lnum">Lecture 7</p>
+  <h3>The Seven-Step Exegetical Process</h3>
+</div>
+
+<h3>4.1 The Full Exegetical Method</h3>
+
+<div class="step-block">
+  <div class="step-num">1</div>
+  <div class="step-body">
+    <h5>STEP 1 — Pray and Select Your Text</h5>
+    <p>Every act of interpretation begins with prayer — asking the Spirit who wrote the text to illuminate it to you. Then select your passage with care. Define its boundaries (where does this unit of thought begin and end?). Read it in multiple translations. Read the surrounding chapters to understand its canonical location. Identify what genre it belongs to.</p>
+  </div>
+</div>
+
+<div class="step-block">
+  <div class="step-num">2</div>
+  <div class="step-body">
+    <h5>STEP 2 — Careful Observation</h5>
+    <p>Read the text slowly, multiple times, asking: What is actually here? Note repeated words, connecting words (therefore, but, so that, because), commands vs. statements, questions, contrasts, and comparisons. Write your observations without yet interpreting them. The more carefully you observe, the more richly you will interpret. Most preachers spend too little time in observation and too much time in application.</p>
+    <p><strong>Observation questions:</strong> Who are the characters? What actions occur? What words are emphasized by repetition? What is the tone? What is the central action or claim? What is the movement from beginning to end?</p>
+  </div>
+</div>
+
+<div class="step-block">
+  <div class="step-num">3</div>
+  <div class="step-body">
+    <h5>STEP 3 — Grammatical Analysis</h5>
+    <p>Examine key words in the original language using your tools (Strong's, Vine's, BibleHub). Note verb tenses — Greek tenses carry rich theological meaning. The present active imperative is different from the aorist imperative. Identify the grammatical relationships between clauses. Note any words that carry specialized theological meaning (<em>grace, faith, righteousness, redemption</em>). This step transforms reading from surface to depth.</p>
+    <p><strong>Example:</strong> In Romans 12:1, "present your bodies" uses the Greek aorist imperative — suggesting a decisive, once-for-all act of consecration, not a continual process. This single grammatical observation transforms the meaning and the application of the verse.</p>
+  </div>
+</div>
+
+<div class="step-block">
+  <div class="step-num">4</div>
+  <div class="step-body">
+    <h5>STEP 4 — Historical-Cultural Investigation</h5>
+    <p>Research the historical background: Who wrote this? When? To whom? Under what circumstances? What cultural customs, social structures, religious practices, or political realities shaped the original communication? Use a Bible dictionary, Bible atlas, and Bible background commentary. Even 30 minutes of background research can illuminate a text that years of reading had left obscure.</p>
+    <p><strong>Example:</strong> Understanding that Philippi was a Roman military colony — where Roman citizenship was highly prized — transforms the meaning of Paul's declaration in Philippians 3:20: "our citizenship is in heaven." This was a direct, provocative counter-claim to Roman imperial identity.</p>
+  </div>
+</div>
+
+<div class="step-block">
+  <div class="step-num">5</div>
+  <div class="step-body">
+    <h5>STEP 5 — Theological Synthesis</h5>
+    <p>How does this passage fit into: (a) the theology of this specific book, (b) the theology of this Testament, (c) the theology of the whole Bible, and (d) the redemptive storyline that climaxes in Christ? Consult a systematic theology and a biblical theology for help with this step. Note which doctrines the passage touches. Note how Christ is the ultimate referent of what the text addresses.</p>
+  </div>
+</div>
+
+<div class="step-block">
+  <div class="step-num">6</div>
+  <div class="step-body">
+    <h5>STEP 6 — Consulting Commentaries and Resources</h5>
+    <p>After you have done your own work (steps 1–5), now consult the scholars. Do not read the commentaries first — that substitutes their observations for yours and makes you a secondhand interpreter. But after your own investigation, a good commentary will correct errors, fill gaps, and illuminate dimensions you may have missed. Recommended commentary series: New International Commentary on the Old/New Testament (NICOT/NICNT); Word Biblical Commentary; Beale and Carson's NT Use of OT; Expositor's Bible Commentary.</p>
+  </div>
+</div>
+
+<div class="step-block">
+  <div class="step-num">7</div>
+  <div class="step-body">
+    <h5>STEP 7 — Application Development</h5>
+    <p>Only now — after thorough exegesis — develop your application. Application asks: What does this text demand of people in my specific context? Application must bridge the gap between the original setting and the present one. It must be: specific (not just "trust God" but what trusting God looks like in this situation), concrete (actionable, observable), and grounded (arising from the exegetical conclusions, not imported from outside).</p>
+  </div>
+</div>
+
+<h3>4.2 Common Exegetical Errors and Their Corrections</h3>
+
+<div class="error-card">
+  <h5>Error 1: The Topical Pretext</h5>
+  <p>Using a text as a "jumping-off point" for a topic that the text does not actually address — preaching your topic rather than the text's message.</p>
+  <span class="fix">Fix: Ask "Is this actually what this text is about?" before building a message on it. If the text does not teach your topic, find a text that does.</span>
+</div>
+
+<div class="error-card">
+  <h5>Error 2: The Devotional Leap</h5>
+  <p>Jumping directly from surface reading to personal application without the interpretive work in between — missing what the text actually says in favor of what it seems to say at first glance.</p>
+  <span class="fix">Fix: Always ask "What did this mean to the original audience?" before asking "What does it mean to me?" The principle of application is drawn from the original meaning, not imposed on the text.</span>
+</div>
+
+<div class="error-card">
+  <h5>Error 3: The Contextual Orphan</h5>
+  <p>Treating a verse as if it existed in isolation, with no surrounding context and no canonical context. The verse is quoted as a standalone proposition disconnected from the argument it belongs to.</p>
+  <span class="fix">Fix: Always read at least the surrounding paragraph. Better: read the entire chapter. Best: read the whole book. Then ask how this verse functions within that larger unit.</span>
+</div>
+
+<div class="error-card">
+  <h5>Error 4: The Allegorical Excess</h5>
+  <p>Finding symbolic or spiritual meaning in every detail of a narrative — particularly common in preaching on the Old Testament, where everything becomes an allegory for something in the New Testament or the Christian life.</p>
+  <span class="fix">Fix: Ask "Does the biblical author or the New Testament explicitly draw a symbolic meaning from this detail?" If not, preach the meaning the original narrative intends — the theological truth embedded in the actual events.</span>
+</div>
+
+<div class="error-card">
+  <h5>Error 5: The Moralizing Reduction</h5>
+  <p>Turning every narrative into a moral example — preaching "be like David" or "don't be like Jonah" without connecting the text to the Gospel of grace and the redemptive story of which these characters are part.</p>
+  <span class="fix">Fix: Before asking "what should I do like/unlike this character?" ask "what does this text reveal about God and His redemptive purposes in Christ?" Characters in biblical narrative are secondary to God's own action in the story.</span>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 4</div><div class="wb-sub">Full Exegetical Exercise</div></div></div>
+  <div class="wb-q"><p><strong>Full Exegetical Assignment:</strong> Apply all seven steps of the exegetical method to <strong>Romans 8:1–11</strong>. Document your work at each step fully. This is your major exegetical project for this course and should represent 3–4 hours of careful study.</p></div>
+  <div class="wb-q"><p>Step 1 — Prayer and text selection: Write your opening prayer and initial observations about the text boundaries and genre.</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Step 2 — Observation: List every significant observation from the text (minimum 15 observations).</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Step 3 — Grammatical analysis: Identify 3–5 key words/phrases and their Greek meaning. Note any significant verb tenses.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Step 4 — Historical-cultural background: What is the context of Romans? Who is Paul writing to? What is the occasion and purpose of the letter?</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Step 5 — Theological synthesis: What doctrines does this passage address? How does it connect to the whole of Paul's argument in Romans? How does Christ stand at the center of this text?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Step 6 — Commentary consultation: After completing your own work, consult one commentary on this passage. What did it add, correct, or confirm?</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Step 7 — Application: Write three specific, concrete applications of this text for believers in your congregation today.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 5 -->
+<div class="lesson-header" id="unit5">
+  <p class="lesson-tag">Unit 5 of 5</p>
+  <h2>From Text to Sermon: Building the Expository Message</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Exegesis is the mine; the sermon is the jewellery made from the ore. Exegetical work that never becomes a sermon has failed its ultimate purpose. The final skill is the art of taking the carefully excavated meaning of a text and shaping it into a message that captures, teaches, convicts, and transforms a living congregation.</p>
+</div>
+
+<div class="lecture-div" id="lec9">
+  <p class="lnum">Lecture 9</p>
+  <h3>The Architecture of the Expository Sermon</h3>
+</div>
+
+<h3>5.1 The Expository Sermon Defined</h3>
+<p>An expository sermon is one in which the main point of the sermon is the main point of the text, the structure of the sermon reflects the structure of the text, and the application of the sermon arises from the text's demands on the original and contemporary audiences. Expository preaching is not reading through a text verse by verse with running commentary — it is letting the text set the agenda for a focused, unified, structured message.</p>
+
+<h3>5.2 The Big Idea</h3>
+<p>Every excellent sermon has one Big Idea — a single, complete sentence that expresses the central truth of the text and the central claim of the sermon. Haddon Robinson, who pioneered this concept in evangelical preaching, defined it as "an exegetical idea and a homiletical idea combined in a single sentence."</p>
+
+<div class="teal-box">
+  <span class="label">How to Write the Big Idea</span>
+  <p>The Big Idea answers two questions: <strong>What is the text saying?</strong> (the subject) and <strong>What is it saying about what it's saying?</strong> (the complement). It must be a complete sentence — not a topic or a phrase. "Romans 8:1–11 is about the Holy Spirit" is a topic, not a Big Idea. "Because the Spirit of Christ now lives in us, we are freed from the condemning verdict of the law and empowered to walk in the life of God" is a Big Idea — it makes a complete, arguable claim.</p>
+</div>
+
+<h3>5.3 The Sermon Structure</h3>
+<p>Once you have the Big Idea, the sermon's structure should arise naturally from the text's own structure. If the text has three parallel movements, your sermon likely has three points. If the text is a narrative with a problem, complication, and resolution, your sermon may follow the same arc. The structure is not imposed on the text — it is discovered in the text.</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>The Introduction</h5>
+  <p>Creates the "itch" that the sermon will scratch. It establishes why this text matters to this congregation right now. It should begin with something that arrests attention — a story, a question, a provocative statement, a contemporary problem — and move toward the text. Maximum 10% of total sermon length. Never begin by reading the text without any context; and never say "Today we are going to look at..." — show them, don't announce it.</p>
+</div>
+<div class="card">
+  <h5>The Body</h5>
+  <p>Develops the Big Idea through its movements, each supported by the text. Each main point should: state the textual truth, explain and illustrate it, and apply it specifically. The body should feel like an extended, passionate, Spirit-empowered argument for the Big Idea. Every illustration serves the point; every application lands the point. Aim for 75–80% of total sermon time.</p>
+</div>
+<div class="card">
+  <h5>The Conclusion</h5>
+  <p>Brings the sermon to its decisive landing. The conclusion should summarize the Big Idea one final time, make the ultimate application, and issue a clear call — to repentance, to faith, to obedience, to worship. Never introduce new material in the conclusion. Never say "In conclusion" more than once. And never, ever fade out — land the plane decisively. The last sentence the congregation hears is the one they will remember.</p>
+</div>
+<div class="card">
+  <h5>Illustrations</h5>
+  <p>Illustrations are windows that let light into the sermon. They should illuminate the truth, not replace it. The best illustrations come from: real life and current events, personal experience (used sparingly and without making yourself the hero), history and biography, and the African oral storytelling tradition. The congregation forgets arguments and remembers stories. Use this to your advantage — but make sure the story serves the truth.</p>
+</div>
+</div>
+
+<h3>5.4 The Pentecostal Dimension: Preaching in the Spirit</h3>
+<p>All of the above is preparation for what happens when the minister stands before the congregation. The sermon is not primarily a lecture; it is a spiritual event. The same Spirit who inspired the text is present to anoint its proclamation and apply it to the hearts of the hearers. The minister's task is to prepare as thoroughly as possible and then to hold the preparation lightly — remaining responsive to the Spirit's movement in the room, willing to deviate from the outline, willing to pause for prayer, willing to call the congregation to respond in the middle of the sermon when the Spirit creates a kairos moment.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Final Workbook — Unit 5 & Course Assessment</div><div class="wb-sub">Complete Sermon Development</div></div></div>
+  <div class="wb-q"><p><strong>Final Course Project:</strong> Using your exegetical work on Romans 8:1–11 from Unit 4, build a complete expository sermon. Include all of the following elements:</p></div>
+  <div class="wb-q"><p>The Big Idea (one complete sentence):</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>The Introduction (written in full — approximately 200 words):</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Main Point 1 (stated, explained, illustrated, applied):</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Main Point 2 (stated, explained, illustrated, applied):</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Main Point 3 (stated, explained, illustrated, applied):</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>The Conclusion and Invitation (written in full — approximately 150 words):</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p><em>Reflection:</em> What was the most challenging aspect of this exegetical and sermon-building process for you personally? What specific discipline will you commit to developing in your weekly sermon preparation?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<div class="ch-footer">
+  <p>Course 05 — Biblical Hermeneutics & Exegesis</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Next: Course 06 — Apologetics & Ministry Ethics</p>
+</div>
+
+</div>
+</body>
+</html>

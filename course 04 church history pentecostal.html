@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course 04 — Church History & Pentecostal Heritage | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--bronze:#8B6914;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+.cover{min-height:100vh;background:linear-gradient(150deg,#1A0A00 0%,#2A1400 55%,#1A1A30 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 25%,rgba(139,105,20,.25) 0%,transparent 65%);}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;opacity:.85;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(26,10,0,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.bronze-box{background:linear-gradient(135deg,#2A1A00,#1A1000);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.bronze-box::before{content:'📜';position:absolute;right:24px;top:16px;font-size:40px;opacity:.3;}
+.bronze-box .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.bronze-box p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.88);line-height:1.8;margin:0;}
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+/* TIMELINE */
+.timeline{position:relative;padding:6px 0;margin:22px 0;}
+.timeline::before{content:'';position:absolute;left:16px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--gold),var(--crimson));}
+.tl-item{display:flex;gap:24px;margin-bottom:24px;}
+.tl-dot{width:32px;height:32px;background:var(--navy);border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:10px;font-weight:700;flex-shrink:0;z-index:1;}
+.tl-body h5{margin:0 0 2px;font-family:'Playfair Display',serif;font-size:15.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;font-style:italic;}
+.tl-year{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:3px;text-transform:uppercase;}
+.tl-body p{font-size:15.5px;margin:0;color:#2C2416;}
+/* FIGURE CARD */
+.figure-card{background:white;border:1px solid #D4C4A0;border-left:4px solid var(--bronze);padding:18px 22px;margin-bottom:14px;border-radius:0 5px 5px 0;}
+.figure-card h5{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.figure-card .dates{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:6px;}
+.figure-card p{font-size:15.5px;color:#2C2416;margin:0;}
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <p class="cover-course">Boyon Leadership Academy University · Course 04</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">📜</div>
+  <h1>Church History &<br><em>Pentecostal Heritage</em></h1>
+  <p class="cover-desc">From the Upper Room to Azusa Street — Two Thousand Years of the Church's Journey Through Persecution, Reformation, Revival, and Global Pentecostal Expansion</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta">
+    <span>6 Units · 12 Lectures</span>
+    <span>Fivefold Ministry Seminary</span>
+    <span>Historical Theology Track</span>
+  </div>
+</div>
+
+<nav class="sticky-nav">
+  <span class="brand">Course 04</span>
+  <a href="#unit1">Unit 1: Early Church</a>
+  <a href="#unit2">Unit 2: Councils & Creeds</a>
+  <a href="#unit3">Unit 3: Medieval & Scholastic</a>
+  <a href="#unit4">Unit 4: Reformation</a>
+  <a href="#unit5">Unit 5: Revivals</a>
+  <a href="#unit6">Unit 6: Pentecostalism</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════ UNIT 1 ══════════════ -->
+<div class="lesson-header" id="unit1">
+  <p class="lesson-tag">Unit 1 of 6</p>
+  <h2>The Apostolic & Early Church (A.D. 30–313)</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The Church was not born in a seminary — it was born in a prayer meeting, with fire from heaven. Those first disciples had no buildings, no budgets, no political allies, and no social media. They had the risen Christ, the outpoured Spirit, and a world that desperately needed both. In fifty years they turned it upside down.</p>
+</div>
+
+<div class="lecture-div" id="lec1">
+  <p class="lnum">Lecture 1</p>
+  <h3>Pentecost and the Apostolic Mission (A.D. 30–100)</h3>
+</div>
+
+<h3>1.1 The Birth of the Church at Pentecost</h3>
+<p>The Day of Pentecost (Acts 2) was not merely a dramatic religious event — it was a world-historical rupture. Something entirely new entered human history: the community of the new covenant, indwelt and empowered by the Holy Spirit, bearing witness to the risen Christ. The Jewish feast of Pentecost (fifty days after Passover) had always celebrated the giving of the Law at Sinai. Now, fifty days after Christ's Passover sacrifice, God gave a new gift — not tablets of stone but the Spirit writing on human hearts (2 Corinthians 3:3).</p>
+
+<p>The immediate results were staggering: 3,000 converted in a single day; the apostles preaching with supernatural boldness; healings, miracles, and signs following; a community of radical generosity forming spontaneously (Acts 2:42–47; 4:32–35). This was not organized from the top down — it was ignited from heaven down.</p>
+
+<div class="scripture">
+  <p>And they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers. And awe came upon every soul, and many wonders and signs were being done through the apostles.</p>
+  <cite>Acts 2:42–43 (ESV)</cite>
+</div>
+
+<h3>1.2 The Apostolic Band and Their Mission</h3>
+<p>The twelve apostles, with Paul as the great apostle to the Gentiles, formed the core leadership of the early Church's expansion. Within one generation, the Gospel had penetrated every major province of the Roman Empire and reached as far as India (Thomas), Ethiopia (the Ethiopian eunuch — Acts 8:26–40), and North Africa. This expansion was not primarily the result of imperial favour or institutional power — it was the result of Spirit-empowered witness by ordinary believers scattered by persecution.</p>
+
+<div class="figure-card">
+  <h5>Peter (Cephas)</h5>
+  <div class="dates">c. A.D. 1–68</div>
+  <p>The "rock" on whom Christ declared He would build His Church (Matthew 16:18 — understood as the apostolic confession, not Peter's person). Preached the first post-Pentecost sermon (Acts 2:14–41). Opened the door to the Gentiles at Cornelius's house (Acts 10). Wrote two epistles. Tradition holds he was crucified upside down in Rome under Nero, refusing to be crucified in the same manner as his Lord.</p>
+</div>
+
+<div class="figure-card">
+  <h5>Paul of Tarsus</h5>
+  <div class="dates">c. A.D. 5–67</div>
+  <p>The greatest apostle and theologian of the New Testament era. Former Pharisee and persecutor of the Church, converted by a resurrection appearance on the road to Damascus (Acts 9). Conducted three missionary journeys across Asia Minor, Greece, and Rome. Authored 13 epistles that form the theological backbone of the New Testament. Beheaded in Rome under Nero. His strategic, urban, team-based approach to church planting remains the primary model for apostolic ministry.</p>
+</div>
+
+<div class="figure-card">
+  <h5>John the Apostle</h5>
+  <div class="dates">c. A.D. 6–100</div>
+  <p>The "beloved disciple." Author of the fourth Gospel, three epistles, and Revelation. Exiled to the island of Patmos under Domitian, where he received the Apocalypse. The only apostle to die of natural causes (in Ephesus). His Gospel's prologue (John 1:1–18) is the most theologically profound opening of any ancient document. His emphasis on love — "God is love" (1 John 4:8) — became the defining mark of the Johannine tradition.</p>
+</div>
+
+<h3>1.3 The Spread of Christianity in the First Century</h3>
+<p>The geographical expansion of the early Church followed two tracks simultaneously: the apostolic missionary track (deliberate, strategic church planting in key cities) and the persecution track (ordinary believers scattered by persecution carried the Gospel wherever they went). Acts 8:1–4 is paradigmatic: "those who were scattered went about preaching the word." The Church's greatest periods of numerical growth have consistently coincided with its greatest periods of persecution.</p>
+
+<table>
+<thead><tr><th>Region</th><th>Primary Messenger</th><th>Key Events</th><th>Approx. Date</th></tr></thead>
+<tbody>
+<tr><td>Jerusalem & Judea</td><td>Peter, James, John</td><td>Pentecost; healing at the Gate Beautiful; Stephen's martyrdom</td><td>A.D. 30–44</td></tr>
+<tr><td>Samaria</td><td>Philip the Evangelist</td><td>Mass revival; Simon Magus; Ethiopian eunuch</td><td>A.D. 35–40</td></tr>
+<tr><td>Antioch (Syria)</td><td>Anonymous scattered disciples</td><td>First Gentile church; disciples first called "Christians"; missionary base</td><td>A.D. 40–45</td></tr>
+<tr><td>Asia Minor (Turkey)</td><td>Paul, Barnabas, Silas, Timothy</td><td>Iconium, Lystra, Derbe, Ephesus; councils at Galatia</td><td>A.D. 46–57</td></tr>
+<tr><td>Macedonia & Greece</td><td>Paul & team</td><td>Philippi, Thessalonica, Berea, Athens (Areopagus), Corinth</td><td>A.D. 49–52</td></tr>
+<tr><td>Rome</td><td>Unknown; Paul arrives c. 60</td><td>Multiple house churches; Paul's letters and imprisonment; martyrdom of Peter & Paul</td><td>A.D. 50–68</td></tr>
+<tr><td>North Africa & Egypt</td><td>Mark (tradition); Apollos</td><td>Church in Alexandria; Coptic tradition founded</td><td>A.D. 40–70</td></tr>
+<tr><td>Ethiopia</td><td>Ethiopian eunuch</td><td>Acts 8:27–39; ancient Ethiopian Orthodox tradition</td><td>A.D. 35</td></tr>
+</tbody>
+</table>
+
+<h3>1.4 Persecution in the Early Church</h3>
+<p>The early Church was born under persecution and grew through it. Roman persecution of Christians was periodic rather than continuous but could be ferocious. The major periods of state persecution included:</p>
+
+<div class="timeline">
+  <div class="tl-item">
+    <div class="tl-dot">1</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 64</p>
+      <h5>Nero's Persecution</h5>
+      <p>After the Great Fire of Rome, Nero blamed Christians as scapegoats. Believers were burned as human torches, fed to lions in the arena, and crucified. Peter and Paul are believed to have died under Nero. This was the first official Roman state persecution of the Church.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">2</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 95</p>
+      <h5>Domitian's Persecution</h5>
+      <p>Emperor Domitian demanded divine honours and persecuted Christians who refused. John was exiled to Patmos during this period, where he wrote Revelation — a coded message of hope to persecuted believers, assuring them that the Lamb on the throne would ultimately triumph over the Beast.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">3</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 250</p>
+      <h5>Decius's Persecution</h5>
+      <p>Emperor Decius required all citizens to sacrifice to Roman gods and carry a certificate proving they had done so. Christians who refused were imprisoned, tortured, and executed. This produced the crisis of the <em>lapsi</em> — those who lapsed and denied the faith — and the subsequent controversy over how to restore them.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">4</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 303–313</p>
+      <h5>The Great Persecution (Diocletian)</h5>
+      <p>The most severe and systematic persecution in Church history. Diocletian ordered all churches demolished, all Scriptures burned, and all Christians to sacrifice to Roman gods. Thousands were killed across the Empire. It ended with Constantine's Edict of Milan (313), which granted religious toleration throughout the Roman Empire.</p>
+    </div>
+  </div>
+</div>
+
+<div class="bronze-box">
+  <span class="label">Tertullian on Martyrdom (c. A.D. 197)</span>
+  <p>"The blood of the martyrs is the seed of the Church." (<em>Apologeticus</em>, Chapter 50). The more the Church was persecuted, the faster it grew. The willingness of believers to die rather than deny Christ was the most powerful apologetic the early Church possessed — and it remains so today, where persecution is the context of the Church's most explosive growth.</p>
+</div>
+
+<h3>1.5 The Apostolic Fathers</h3>
+<p>The generation immediately following the apostles produced a body of literature that bridges the New Testament era and the later Church Fathers. These writings are enormously valuable as windows into the theology and practice of the second-century Church.</p>
+
+<div class="figure-card">
+  <h5>Clement of Rome</h5>
+  <div class="dates">c. A.D. 35–99 · 1 Clement</div>
+  <p>Third or fourth bishop of Rome. His letter to the Corinthian church (c. A.D. 96) is the earliest surviving non-canonical Christian letter. It addresses division in the Corinthian church and affirms the importance of apostolic succession in church governance. Theologically orthodox, Christocentric, and deeply pastoral in tone.</p>
+</div>
+
+<div class="figure-card">
+  <h5>Ignatius of Antioch</h5>
+  <div class="dates">c. A.D. 35–108 · Seven Letters</div>
+  <p>Bishop of Antioch; arrested under Trajan and transported to Rome for execution. On the journey, he wrote seven letters to various churches — each saturated with Christological depth, ecclesiological passion, and an almost shocking eagerness for martyrdom. Key themes: the unity of the Church under the bishop; the real presence of Christ in the Eucharist; the authentic humanity of Christ against Docetism. "I am God's wheat; I am ground by the lion's teeth so that I may be found to be pure bread of Christ."</p>
+</div>
+
+<div class="figure-card">
+  <h5>Polycarp of Smyrna</h5>
+  <div class="dates">c. A.D. 69–155 · Epistle to the Philippians</div>
+  <p>Disciple of the Apostle John; bishop of Smyrna for many decades. Martyred at approximately 86 years of age — burned at the stake after refusing to deny Christ. His reported words to the Roman proconsul demanding he renounce Christ: "Eighty-six years have I served Him, and He has done me no wrong. How can I blaspheme my King who saved me?" His martyrdom account is the earliest detailed narrative of Christian martyrdom outside the New Testament.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 1</div><div class="wb-sub">The Apostolic & Early Church</div></div></div>
+  <div class="wb-q"><p>1. The early Church grew most dramatically under persecution. What does this tell us about the relationship between suffering and spiritual fruitfulness? How should this reality shape your attitude toward opposition in your own ministry context?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. The first-century Church in Acts had no buildings, no seminaries, no printed Bibles, and no media platforms — yet it transformed the Roman Empire in a generation. What were the specific factors that produced this growth, and which of those factors are present (or absent) in your church?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Read Acts 2:42–47 carefully. List the four things to which the early church "devoted themselves." For each one, describe what an equivalent, authentic commitment would look like in your church today.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 2 ══════════════ -->
+<div class="lesson-header" id="unit2">
+  <p class="lesson-tag">Unit 2 of 6</p>
+  <h2>The Great Councils & Classic Creeds (A.D. 313–787)</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The great ecumenical councils were not mere academic conferences — they were fierce theological battles in which the soul of the Gospel was at stake. The men who fought for Nicene orthodoxy, who refused to compromise on the full deity of Christ, who hammered out the language of the hypostatic union — they paid enormous personal costs to bequeath to us the doctrinal inheritance we stand in today.</p>
+</div>
+
+<div class="lecture-div" id="lec3">
+  <p class="lnum">Lecture 3</p>
+  <h3>Constantine, the Seven Councils, and the Classic Creeds</h3>
+</div>
+
+<h3>2.1 The Constantinian Shift (A.D. 313)</h3>
+<p>When Constantine issued the Edict of Milan in A.D. 313, granting religious toleration throughout the Roman Empire, the Church's situation changed dramatically — and not entirely for the better. On the positive side: persecution ended, the Bible could be copied and distributed freely, church buildings could be constructed, and the Gospel could be proclaimed publicly. On the negative side: the Church gained immense social prestige, which attracted nominal believers, blurred the line between Church and world, and began a centuries-long entanglement of ecclesiastical and political power that would corrupt both.</p>
+
+<div class="warning-box">
+  <strong>The Danger of Imperial Christianity</strong>
+  <p>When Constantine made Christianity the favoured religion of the Empire, the Church gained power and lost purity. Martyrs became a thing of the past; bishops became politicians; wealth and influence replaced suffering and simplicity. The lesson for the African minister: institutional power and political favour are not automatically blessings — they can be the most subtle forms of spiritual compromise. The Church has always been most spiritually vital when it has been most counter-culturally distinct.</p>
+</div>
+
+<h3>2.2 The Seven Ecumenical Councils</h3>
+
+<table>
+<thead><tr><th>#</th><th>Council</th><th>Year</th><th>Primary Issue</th><th>Key Decision</th><th>Key Figure</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Nicaea I</td><td>325</td><td>Arianism — Is the Son co-eternal with the Father?</td><td>The Son is <em>homoousios</em> — of the same substance as the Father. Not created, not a lesser God, but very God of very God.</td><td>Athanasius (deacon attending)</td></tr>
+<tr><td>2</td><td>Constantinople I</td><td>381</td><td>Pneumatomachians — Is the Holy Spirit fully God?</td><td>The Holy Spirit is fully divine, co-equal and co-eternal with Father and Son. The Nicene Creed expanded to its final form.</td><td>Gregory of Nazianzus</td></tr>
+<tr><td>3</td><td>Ephesus</td><td>431</td><td>Nestorianism — Is Christ one Person or two?</td><td>Christ is one undivided Person. Mary is rightly called <em>Theotokos</em> (God-bearer) since the Person born of her is the divine Son.</td><td>Cyril of Alexandria</td></tr>
+<tr><td>4</td><td>Chalcedon</td><td>451</td><td>Eutychianism — Did Christ's natures merge?</td><td>Christ has two complete natures (fully divine, fully human) in one Person — without confusion, change, division, or separation.</td><td>Pope Leo I (Tome of Leo)</td></tr>
+<tr><td>5</td><td>Constantinople II</td><td>553</td><td>Three Chapters controversy</td><td>Confirmed Chalcedonian Christology against lingering Nestorian tendencies in the Syrian church.</td><td>Emperor Justinian I</td></tr>
+<tr><td>6</td><td>Constantinople III</td><td>680–681</td><td>Monothelitism — Did Christ have one will or two?</td><td>Christ has two wills (divine and human) corresponding to His two natures — in perfect harmony, not opposition.</td><td>Maximus the Confessor (posthumous vindication)</td></tr>
+<tr><td>7</td><td>Nicaea II</td><td>787</td><td>Iconoclasm — Is the veneration of images permissible?</td><td>Veneration (but not worship) of images is permissible. This council is rejected by most Protestant traditions.</td><td>Empress Irene</td></tr>
+</tbody>
+</table>
+
+<h3>2.3 Athanasius: The Man Who Saved the Gospel</h3>
+<p>Of all the figures of the conciliar era, Athanasius of Alexandria stands tallest. As a young deacon at Nicaea, he was present when the council condemned Arianism and affirmed the full deity of the Son. After becoming bishop of Alexandria, he spent the next five decades defending Nicene orthodoxy — often alone — against emperors, councils, and even large portions of the Church who capitulated to Arian pressure. He was exiled five times from his see. The Latin phrase <em>Athanasius contra mundum</em> — "Athanasius against the world" — became his epitaph. In the end, the world came around to Athanasius.</p>
+
+<div class="callout">
+  <span class="label">The Lesson of Athanasius</span>
+  <p>There are moments in ministry when faithfulness to truth will make you stand alone — against the prevailing opinion, against political pressure, against the majority of your peers. Athanasius teaches us that in such moments, the question is not "what does the majority believe?" but "what does Scripture teach?" Stand with Scripture even if you stand alone. Truth is not determined by vote.</p>
+</div>
+
+<h3>2.4 The Great Church Fathers</h3>
+
+<div class="figure-card">
+  <h5>Augustine of Hippo</h5>
+  <div class="dates">A.D. 354–430 · North Africa</div>
+  <p>The most influential theologian in the history of the Western Church, surpassed only by Paul. His <em>Confessions</em> remains the most profound spiritual autobiography ever written. His <em>City of God</em> provided a theology of history. His theological work on grace, original sin, predestination, and the Trinity shaped Western Christianity — both Catholic and Protestant. A former Manichaean and profligate son, his conversion through his mother Monica's prayers and Ambrose's preaching became the paradigm of radical grace. Pentecostal theology of grace owes enormous debts to Augustine through the Reformed and Holiness traditions.</p>
+</div>
+
+<div class="figure-card">
+  <h5>John Chrysostom</h5>
+  <div class="dates">A.D. 349–407 · Antioch / Constantinople</div>
+  <p>Named "Chrysostom" (golden-mouthed) for his extraordinary preaching. Archbishop of Constantinople, he preached with extraordinary biblical fidelity and social courage — denouncing the empress Eudoxia's corruption from the pulpit, which led to his exile and death. His homilies on the Gospels and Paul's letters remain models of expository preaching two thousand years later. The African minister who aspires to preach with biblical depth and prophetic courage should study Chrysostom.</p>
+</div>
+
+<div class="figure-card">
+  <h5>Jerome</h5>
+  <div class="dates">A.D. 342–420 · Bethlehem</div>
+  <p>Scholar, linguist, and producer of the <em>Vulgate</em> — the Latin translation of the Bible that served as the standard biblical text of Western Christianity for over a thousand years. A man of fierce intellect, sharp tongue, and genuine devotion to Scripture. His life in Bethlehem, studying the Hebrew Scriptures in the land where they were written, is a model of textual seriousness that every minister should admire, if not emulate.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 2</div><div class="wb-sub">The Councils & the Church Fathers</div></div></div>
+  <div class="wb-q"><p>1. Why did the precise language of the Nicene Creed — particularly <em>homoousios</em> (same substance) — matter so much? What was at stake theologically and pastorally if the Arians had won at Nicaea?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Athanasius was willing to stand alone against emperors and councils for the truth of Christ's full deity. Describe a situation in your own ministry where you have had to stand for biblical truth under pressure. What sustained you? What would you do differently?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Read Augustine's <em>Confessions</em> Book I, opening paragraph: "You stir us to take pleasure in praising You; for You made us for Yourself, and our heart is restless, until it rests in You." How does this statement capture the essence of what you preach? How might you use it in your evangelism?</p><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 3 ══════════════ -->
+<div class="lesson-header" id="unit3">
+  <p class="lesson-tag">Unit 3 of 6</p>
+  <h2>The Medieval Church & Pre-Reformation Witnesses (A.D. 500–1500)</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The medieval period is often dismissed as a thousand years of spiritual darkness. This is unfair and inaccurate. Within the medieval Church — despite its very real corruptions — God preserved a remnant of genuine faith, raised up prophetic voices, and kept the light of the Gospel burning in monasteries, among persecuted minorities, and in the hearts of individual seekers. The Reformation did not come from nowhere.</p>
+</div>
+
+<div class="lecture-div" id="lec5">
+  <p class="lnum">Lecture 5</p>
+  <h3>Medieval Faith, Corruption, and the Pre-Reformers</h3>
+</div>
+
+<h3>3.1 The Rise of Monasticism</h3>
+<p>Monasticism arose in the 3rd and 4th centuries as a reaction to the worldliness that accompanied the Church's social acceptance under Constantine. The Desert Fathers — Anthony of Egypt, Pachomius, and their followers — withdrew from the cities into the Egyptian desert to pursue radical holiness, unceasing prayer, and spiritual warfare. Their writings, preserved in the <em>Sayings of the Desert Fathers</em> (<em>Apophthegmata Patrum</em>), are among the most practical and penetrating works on the interior life ever produced.</p>
+<p>For the African minister, the Desert Fathers carry particular resonance — they were predominantly North African, and their understanding of the spiritual world, the reality of demonic activity, and the power of unceasing prayer speak directly into African Pentecostal spirituality. Anthony of Egypt, widely regarded as the father of monasticism, is one of the most important African Christians in history.</p>
+
+<h3>3.2 Scholasticism and Thomas Aquinas</h3>
+<p>The medieval period produced the towering intellectual achievement of Scholasticism — the synthesis of Christian theology with classical philosophy, particularly Aristotle. Thomas Aquinas (1225–1274), in his monumental <em>Summa Theologica</em>, constructed the most comprehensive theological system in Christian history. His Five Ways (arguments for God's existence from motion, causation, contingency, gradation, and teleology) remain the foundational structure of classical apologetics.</p>
+<p>Pentecostal ministers may be tempted to dismiss Aquinas as irrelevant philosophical abstraction. This would be a mistake. His rigorous demonstration that faith and reason are not enemies — that natural theology and revealed theology support rather than contradict each other — provides an intellectual foundation that apologetically sophisticated ministers desperately need in contexts of philosophical challenge.</p>
+
+<h3>3.3 The Pre-Reformers: Voices Crying in the Wilderness</h3>
+<p>God never left Himself without witnesses. Even in the most corrupt periods of medieval Christianity, prophetic voices called the Church back to Scripture, to authentic faith, and to the Christ who is more than an institution.</p>
+
+<div class="figure-card">
+  <h5>Peter Waldo and the Waldensians</h5>
+  <div class="dates">c. 1140–1218 · Lyon, France</div>
+  <p>A wealthy merchant of Lyon who, after a profound conversion experience, gave away his fortune, translated portions of Scripture into the vernacular, and began preaching the Gospel to the poor. The Waldensian movement he founded was condemned by Rome but survived centuries of fierce persecution — living in the Alpine valleys of Piedmont, copying and distributing Scripture, and maintaining an evangelical faith that would eventually merge with the Reformed movement in the 16th century. They are the longest-surviving evangelical movement in Western history.</p>
+</div>
+
+<div class="figure-card">
+  <h5>John Wycliffe</h5>
+  <div class="dates">c. 1328–1384 · England</div>
+  <p>Oxford theologian who attacked papal authority, the doctrine of transubstantiation, and clerical corruption. Most significantly, he oversaw the first complete English translation of the Bible — believing that every ploughman should be able to read God's Word in his own language. Called the "Morning Star of the Reformation," his influence spread across Europe. His followers (the Lollards) were persecuted, but his ideas survived. The Council of Constance (1415) condemned his writings and ordered his bones exhumed and burned — a posthumous testimony to the threat he posed to the institutional Church.</p>
+</div>
+
+<div class="figure-card">
+  <h5>Jan Hus</h5>
+  <div class="dates">c. 1369–1415 · Bohemia (Czech Republic)</div>
+  <p>Czech priest and university rector deeply influenced by Wycliffe. Preached passionately against papal corruption and indulgences, called the Church to return to Scripture as its supreme authority, and insisted on the cup (communion wine) being given to the laity as well as the clergy. Summoned to the Council of Constance under a promise of safe conduct, then arrested and burned at the stake. His dying words: "Lord Jesus, forgive my enemies." His martyrdom sparked the Hussite Wars and his influence directly prepared Bohemia for the Reformation a century later.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 3</div><div class="wb-sub">The Medieval Church & Pre-Reformers</div></div></div>
+  <div class="wb-q"><p>1. The Desert Fathers were predominantly North African. How does this African origin of Christian monasticism challenge any notion that deep spiritual life and theological depth are Western imports? How can you draw on this heritage in your own ministry?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Wycliffe, Waldo, and Hus all paid enormous personal costs for insisting that Scripture should be accessible to ordinary people in their own language. What does this history say about the importance of Bible translation and literacy ministry? What is your church's commitment to biblical literacy among your members?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 4 ══════════════ -->
+<div class="lesson-header" id="unit4">
+  <p class="lesson-tag">Unit 4 of 6</p>
+  <h2>The Protestant Reformation (1517–1648)</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">On October 31, 1517, a German monk nailed 95 theses to the door of the Castle Church in Wittenberg. He expected a theological debate. He got a revolution. The Protestant Reformation was the most consequential religious event in Western history since the apostolic age — and its theological recoveries are the bedrock on which authentic evangelical and Pentecostal ministry stands.</p>
+</div>
+
+<div class="lecture-div" id="lec7">
+  <p class="lnum">Lecture 7</p>
+  <h3>Luther, Calvin, and the Recovery of the Gospel</h3>
+</div>
+
+<h3>4.1 Martin Luther and Justification by Faith</h3>
+<p>Martin Luther (1483–1546) was a tormented Augustinian monk who could find no peace with God through the entire apparatus of medieval Catholic piety — confession, indulgences, pilgrimages, asceticism. His breakthrough came as he lectured on Paul's letters at the University of Wittenberg, particularly through Romans 1:17: "the righteousness of God is revealed in the gospel... the righteous shall live by faith." He suddenly understood that "the righteousness of God" in this context is not God's punishing justice (which he had feared) but the righteousness God freely gives to sinners through faith in Christ.</p>
+<p>Luther later wrote of this discovery: "I felt that I was altogether born again and had entered paradise itself through open gates." This was not merely a personal spiritual breakthrough — it was a theological earthquake whose aftershocks are still being felt five centuries later.</p>
+
+<div class="bronze-box">
+  <span class="label">The Five Solas — The Reformation's Theological Heart</span>
+  <p><strong>Sola Scriptura</strong> — Scripture alone is the supreme and final authority in all matters of faith and practice. <strong>Sola Gratia</strong> — Salvation is entirely by God's undeserved grace, not by human merit or effort. <strong>Sola Fide</strong> — Justification is received through faith alone, not through sacraments, works, or moral achievement. <strong>Solus Christus</strong> — Jesus Christ alone is Savior and Mediator; no priest, saint, or institution stands between the sinner and God. <strong>Soli Deo Gloria</strong> — All of salvation and all of life exists for the glory of God alone, not for human prestige or institutional honour.</p>
+</div>
+
+<h3>4.2 John Calvin and Reformed Theology</h3>
+<p>If Luther was the Reformation's spark, John Calvin (1509–1564) was its systematic organizer. His <em>Institutes of the Christian Religion</em> (first published 1536, expanded to its final form 1559) remains one of the greatest works of Christian theology ever produced — comprehensive, rigorous, biblically grounded, and pastorally motivated. Calvin's Geneva became a center of Reformed theology and the model for what a biblically governed city-state might look like.</p>
+<p>Key Calvinist contributions to Christian theology include: the sovereignty of God in salvation (election and predestination); the total depravity of the human will; the perseverance of the saints; a high doctrine of the Church as a covenantal community; a theology of Christian vocation (ordinary work as calling); and an emphasis on biblical preaching as the primary vehicle of God's grace in the congregation.</p>
+
+<h3>4.3 The Radical Reformation</h3>
+<p>Alongside the magisterial Reformation (Luther, Calvin, Zwingli), a more radical movement emerged — the Anabaptists (from the Greek "re-baptizers"). They insisted on believer's baptism (rejecting infant baptism), the complete separation of Church and state, non-violence, and the priority of the New Testament community model. Persecuted by both Catholics and Protestants, they survived to become the forerunners of modern Baptist, Mennonite, and eventually Brethren traditions. Their insistence on a voluntary, Spirit-filled community of believers who have personally experienced conversion is a significant precursor to Pentecostal ecclesiology.</p>
+
+<h3>4.4 The English Reformation and the Puritans</h3>
+<p>In England, the Reformation took a uniquely political path — initiated not by a theologian but by Henry VIII's desire for an annulment. But the theological substance of the English Reformation was supplied by men like Thomas Cranmer (who produced the Book of Common Prayer) and later the Puritans — a movement of intense biblical piety that sought to "purify" the Church of England of remaining Catholic elements and establish a fully Reformed church and nation. The Puritans produced some of the most profound devotional and theological literature in the English language. The Puritans' passion for Scripture, personal holiness, and the experiential knowledge of God created the spiritual atmosphere from which Wesleyan revival would eventually emerge.</p>
+
+<table>
+<thead><tr><th>Reformer</th><th>Nation</th><th>Key Contribution</th><th>Key Work</th></tr></thead>
+<tbody>
+<tr><td>Martin Luther</td><td>Germany</td><td>Justification by faith; German Bible translation; congregational hymn-singing</td><td>95 Theses; On the Freedom of a Christian; Bondage of the Will</td></tr>
+<tr><td>John Calvin</td><td>France/Geneva</td><td>Systematic Reformed theology; church governance; Christian vocation</td><td>Institutes of the Christian Religion; Commentaries</td></tr>
+<tr><td>Ulrich Zwingli</td><td>Zürich</td><td>Reform of worship; Scripture's civic authority; memorial view of communion</td><td>67 Articles; On True and False Religion</td></tr>
+<tr><td>Martin Bucer</td><td>Strasbourg</td><td>Bridge between Lutheran and Reformed; influence on Calvin and Cranmer</td><td>On the Kingdom of Christ</td></tr>
+<tr><td>John Knox</td><td>Scotland</td><td>Scottish Reformation; Presbyterian church order; prophetic political preaching</td><td>History of the Reformation of Scotland</td></tr>
+<tr><td>William Tyndale</td><td>England</td><td>English Bible translation; died a martyr</td><td>Tyndale Bible (1526–1534)</td></tr>
+<tr><td>Thomas Cranmer</td><td>England</td><td>Book of Common Prayer; Anglican liturgy; burned at the stake under Mary I</td><td>Book of Common Prayer (1549, 1552)</td></tr>
+</tbody>
+</table>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 4</div><div class="wb-sub">The Protestant Reformation</div></div></div>
+  <div class="wb-q"><p>1. Luther's recovery of justification by faith alone transformed his life and launched the Reformation. How clearly and how often does the doctrine of justification by faith alone appear in your preaching? Write a 150-word summary of this doctrine that you could preach as part of any sermon.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. The Five Solas remain the theological DNA of authentic evangelical and Pentecostal Christianity. Which of the Five Solas is most under pressure in your specific ministry context, and what specific threats to it do you face?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Tyndale was burned at the stake for translating the Bible into English. His dying prayer was reportedly: "Lord, open the King of England's eyes." Two years later, an English Bible was placed in every parish church in England. What does this teach about the relationship between martyrdom and answered prayer? How does this story challenge your willingness to suffer for the advancement of God's Word?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 5 ══════════════ -->
+<div class="lesson-header" id="unit5">
+  <p class="lesson-tag">Unit 5 of 6</p>
+  <h2>Pietism, Revivals & Evangelical Awakenings (1650–1900)</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The theological recoveries of the Reformation needed to become experiential realities in the hearts of ordinary believers. That transformation came through the great revival movements of the 17th, 18th, and 19th centuries — movements that directly prepared the soil from which Pentecostalism would spring in 1906.</p>
+</div>
+
+<div class="lecture-div" id="lec9">
+  <p class="lnum">Lecture 9</p>
+  <h3>From Pietism to Holiness: The Road to Pentecost</h3>
+</div>
+
+<h3>5.1 Pietism: Warming the Cold Heart of Orthodoxy</h3>
+<p>By the mid-17th century, Lutheran Germany had achieved remarkable theological orthodoxy — and remarkable spiritual deadness. Doctrine was precise; devotion was absent. Into this environment, Philip Jakob Spener (1635–1705) published his landmark work <em>Pia Desideria</em> (Pious Desires, 1675), calling for a renewal of personal Bible study, the priesthood of all believers, practical holiness, ecumenical charity, and the reformation of preaching to produce genuine conversion. He established <em>collegia pietatis</em> — small groups for Bible study and mutual accountability — which became the model for Wesley's Methodist class meetings and ultimately the Pentecostal cell-group system.</p>
+
+<h3>5.2 The Moravians: A Continuous Prayer Meeting</h3>
+<p>The Moravian Brethren, led by Count Nikolaus von Zinzendorf (1700–1760), established the community of Herrnhut in Saxony in 1722. On August 13, 1727, the community experienced an extraordinary outpouring of the Holy Spirit during a communion service — what historians call the "Moravian Pentecost." Out of this experience, they launched what became a continuous prayer meeting lasting 100 years without interruption (24 hours a day, 7 days a week). From that prayer meeting, they sent missionaries to every continent — 300 missionaries in 28 years, from a community of only 300 people — an astonishing ratio of 1:1 (one missionary for every one who stayed home to pray).</p>
+
+<div class="callout">
+  <span class="label">The Moravian Legacy for African Ministry</span>
+  <p>The Moravian movement demonstrates two principles that every African minister needs: (1) extraordinary mission flows from extraordinary prayer — their 100-year prayer meeting was the engine of their global mission; (2) the Church does not need to be large to have global impact — 300 believers sent 300 missionaries and transformed the world. Size is never the measure of impact; Spirit is.</p>
+</div>
+
+<h3>5.3 John Wesley and the Methodist Revival</h3>
+<p>John Wesley (1703–1791) was an Anglican priest who, despite years of religious observance and even missionary work in Georgia, lacked genuine assurance of salvation. On May 24, 1738, at a Moravian society meeting in Aldersgate Street, London, while someone read Luther's preface to the book of Romans, Wesley had his transforming experience: "I felt my heart strangely warmed. I felt I did trust in Christ, Christ alone, for salvation; and an assurance was given me that He had taken away my sins, even mine, and saved me from the law of sin and death."</p>
+<p>From this experience, Wesley launched a revival movement that transformed England — arguably preventing the social revolution that engulfed France in 1789. Key features of Wesley's ministry that directly shaped Pentecostalism:</p>
+<ul>
+  <li><strong>Open-air preaching:</strong> Wesley and Whitefield preached in fields, streets, and marketplaces to audiences of thousands who would never enter a church</li>
+  <li><strong>Class meetings:</strong> Small accountability groups of 8–12 that provided pastoral care, doctrinal instruction, and mutual discipline</li>
+  <li><strong>Entire sanctification:</strong> The doctrine that a second, definable work of grace could cleanse the heart of inbred sin and fill the believer with perfect love — the theological mother of Pentecostal Spirit baptism doctrine</li>
+  <li><strong>An itinerant preaching network:</strong> Wesley organized lay preachers who traveled circuits, planting Methodist societies across Britain and America</li>
+  <li><strong>Ministry to the marginalized:</strong> Wesley preached primarily to the poor, the miners, the factory workers — the forgotten of British society</li>
+</ul>
+
+<h3>5.4 The Great Awakenings in America</h3>
+<p>America experienced two Great Awakenings that transformed its religious and social character. The First Great Awakening (1730s–1740s), associated with Jonathan Edwards (whose <em>Sinners in the Hands of an Angry God</em> remains the most famous sermon in American history) and George Whitefield (the most gifted open-air preacher of the era), produced mass conversions and the founding of universities. The Second Great Awakening (1790s–1840s), associated with Charles Finney, produced the camp meeting tradition — open-air multi-day evangelistic gatherings in which the Spirit moved with extraordinary power, people fell prostrate, wept, cried out, and were converted by the thousands. The physical manifestations of the Second Awakening's camp meetings directly prefigure Pentecostal worship.</p>
+
+<h3>5.5 The Holiness Movement: The Direct Parent of Pentecostalism</h3>
+<p>Out of Methodism and the Second Great Awakening grew the 19th-century Holiness Movement — a constellation of revivals, camp meetings, institutions, and denominations united by their commitment to Wesley's doctrine of entire sanctification as a definite, instantaneous second work of grace. Key figures include Phoebe Palmer (who developed the "shorter way" to entire sanctification through consecration and faith), William Booth (who founded the Salvation Army as a holiness mission to the urban poor), and Amanda Berry Smith (an African American evangelist who carried the holiness message around the world).</p>
+
+<p>The Holiness Movement's theological framework — two distinct post-conversion works of grace (regeneration and entire sanctification) — provided the structural template for Pentecostal theology. The critical shift at Azusa Street would be: identifying the baptism in the Holy Spirit (rather than entire sanctification) as the second definite work, and identifying speaking in tongues as its initial evidence.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 5</div><div class="wb-sub">Revivals & the Road to Pentecost</div></div></div>
+  <div class="wb-q"><p>1. The Moravians sustained a 100-year, 24/7 prayer meeting — and sent one missionary per church member. What would it take to establish a sustained, organized intercession ministry in your church? Write a specific, actionable plan.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. John Wesley's "class meeting" system was the key to consolidating revival fruit into lasting discipleship. How does your church disciple new converts? What is your equivalent of the class meeting, and how effective is it?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Every great revival in Church history was preceded by extraordinary prayer. Survey the revivals in this unit and identify the specific prayer patterns that preceded each one. What does this pattern demand of you as a minister?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 6 ══════════════ -->
+<div class="lesson-header" id="unit6">
+  <p class="lesson-tag">Unit 6 of 6</p>
+  <h2>The Pentecostal Movement & African Christianity (1901–Present)</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The 20th century Pentecostal outpouring is the most remarkable chapter in Church history since the apostolic age. It did not begin with wealth, education, or institutional power — it began with a handful of students, a Black preacher, a rented former stable on Azusa Street, and an outpouring of the Holy Spirit that continues to this day.</p>
+</div>
+
+<div class="lecture-div" id="lec11">
+  <p class="lnum">Lecture 11</p>
+  <h3>From Topeka to Azusa Street: The Birth of the Pentecostal Movement</h3>
+</div>
+
+<h3>6.1 Topeka, Kansas (January 1, 1901)</h3>
+<p>Charles Fox Parham (1873–1929) opened Bethel Bible College in Topeka, Kansas in the autumn of 1900. He assigned his students to study the book of Acts and identify the biblical evidence of the baptism in the Holy Spirit. After intense study and prayer, the students unanimously concluded that speaking in tongues was the initial evidence. On the evening of December 31, 1900, and into the early hours of January 1, 1901, a student named Agnes Ozman asked Parham to pray for her with the laying on of hands, and she began speaking in tongues. The Pentecostal Movement had begun — not with noise and drama, but with a Bible student seeking to know what the Word of God taught and then praying for it.</p>
+
+<h3>6.2 The Azusa Street Revival (1906–1909)</h3>
+<p>One of Parham's students, <strong>William Joseph Seymour</strong> (1870–1922) — a Black preacher who had been born to formerly enslaved parents in Louisiana — heard Parham's teaching in Houston, Texas, and carried it to Los Angeles in February 1906. Initially preaching in a private home, the revival that erupted at 312 Azusa Street beginning in April 1906 quickly outgrew any building. The old Methodist church building on Azusa Street became the epicenter of an outpouring that lasted three years and sent its fire to the nations.</p>
+
+<h4>Characteristics of the Azusa Street Revival</h4>
+<ul>
+  <li><strong>Racial unity:</strong> In the most racially segregated society in American history, Black, White, Hispanic, and Asian believers worshipped together as equals — the "color line was washed away in the blood." The secular Los Angeles Times reporter who came to mock wrote of a "Weird Babel of Tongues" — and inadvertently described a reversal of Genesis 11's Babel division.</li>
+  <li><strong>Gender equality:</strong> Women preached, prophesied, and ministered alongside men — fulfilling Joel 2's promise that sons and daughters would prophesy in the last days.</li>
+  <li><strong>Continuous meetings:</strong> Services ran three times daily, seven days a week, for three years — often lasting 6–8 hours with no planned programme.</li>
+  <li><strong>Supernatural manifestations:</strong> Speaking in tongues, healings, deliverances, prophecies, and falling under the power of the Spirit were regular occurrences.</li>
+  <li><strong>Missionary zeal:</strong> Within two years, hundreds of missionaries had gone from Azusa Street to every continent, carrying the Pentecostal flame.</li>
+  <li><strong>Simple worship:</strong> No musicians initially — the congregation sang a cappella, waiting for the Spirit to lead. Seymour often preached with his head inside a shoe box on the podium, symbolizing his dependence on the Spirit rather than rhetorical skill.</li>
+</ul>
+
+<h3>6.3 The Global Spread of Pentecostalism</h3>
+<table>
+<thead><tr><th>Region</th><th>Key Figures/Movements</th><th>Distinctive Features</th></tr></thead>
+<tbody>
+<tr><td><strong>Latin America</strong></td><td>Willis Hoover (Chile), Manuel de Melo (Brazil), IURD, Assemblies of God Brazil</td><td>Indigenous expressions from early on; extraordinary growth; Brazil now has the largest Pentecostal community in the world</td></tr>
+<tr><td><strong>Africa (West)</strong></td><td>Nicholas Bhengu, Enoch Adeboye (RCCG), William Kumuyi (Deeper Life), Mensa Otabil</td><td>Explosive post-1970s growth; prophetic ministry; healing evangelism; massive megachurches; African apostolic networks</td></tr>
+<tr><td><strong>Africa (East)</strong></td><td>East Africa Revival (Balokole movement from 1930s), Bishop Festo Kivengere</td><td>Strong emphasis on repentance, holiness, and koinonia community; rooted in indigenous African soil</td></tr>
+<tr><td><strong>Korea</strong></td><td>David Yonggi Cho (Yoido Full Gospel Church — largest church in history)</td><td>Extraordinary prayer culture; 24/7 prayer mountain; cell group system</td></tr>
+<tr><td><strong>China</strong></td><td>House church movement; indigenous leadership under persecution</td><td>Explosive growth under communism; miraculous healing and evangelism; no buildings, no institutions — pure Spirit</td></tr>
+<tr><td><strong>North America</strong></td><td>Assemblies of God; Church of God; COGIC; Charismatic Renewal; Third Wave</td><td>Institutionalization; multiple waves; denominational and independent expressions</td></tr>
+</tbody>
+</table>
+
+<h3>6.4 African Christianity and Its Unique Contribution</h3>
+<p>Africa is now the most Christian continent on earth by practicing adherents. The center of global Christianity has shifted decisively from the North Atlantic to the Global South — Africa, Latin America, and Asia. African Christianity is not a pale imitation of Western Christianity — it is an indigenous, Spirit-empowered expression of the Gospel that is making its own distinctive contribution to the global Body of Christ.</p>
+
+<p>The unique contributions of African Christianity include:</p>
+<ul>
+  <li>A communal, relational ecclesiology rooted in the African concept of <em>ubuntu</em> (I am because we are)</li>
+  <li>A robust, biblically grounded engagement with the spiritual world — healing, deliverance, and prophetic ministry understood not as peripheral but as central</li>
+  <li>An oral, narrative approach to theology that communicates truth through story, song, proverb, and lived experience</li>
+  <li>An evangelistic urgency and missional energy that has reversed the historical missionary flow — African missionaries are now being sent to the formerly Christian West</li>
+  <li>A worship culture of extraordinary vitality, physical engagement, and communal participation that reflects the joy of those who have truly been liberated</li>
+</ul>
+
+<div class="lecture-div" id="lec12">
+  <p class="lnum">Lecture 12</p>
+  <h3>Three Waves of the Spirit and Contemporary Issues</h3>
+</div>
+
+<h3>6.5 The Three Waves of the Holy Spirit</h3>
+<p>Missiologist C. Peter Wagner identified three "waves" of the Spirit in the 20th century — a framework that helps map the extraordinary diversity of Spirit-empowered Christianity:</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>The First Wave (1901–1960s)</h5>
+  <p><strong>Classical Pentecostalism.</strong> The Azusa Street outpouring and its denominational fruits — Assemblies of God, Church of God in Christ, Church of God (Cleveland), Foursquare, etc. Characterized by Spirit baptism with tongues, divine healing, eschatological urgency, and holiness ethics.</p>
+</div>
+<div class="card">
+  <h5>The Second Wave (1960s–1980s)</h5>
+  <p><strong>The Charismatic Renewal.</strong> The Spirit's outpouring within mainline Protestant denominations (Episcopal, Lutheran, Presbyterian) and the Catholic Church. Dennis Bennett (Episcopal priest), David du Plessis ("Mr. Pentecost"), and the Catholic Charismatic Renewal beginning at Duquesne University (1967).</p>
+</div>
+<div class="card">
+  <h5>The Third Wave (1980s–Present)</h5>
+  <p><strong>Signs and Wonders / New Apostolic Reformation.</strong> Associated with John Wimber (Vineyard), C. Peter Wagner, and the global apostolic-prophetic movement. Emphasizes power evangelism, miraculous gifts, and the restoration of the fivefold ministry offices. This is the stream in which most contemporary African Pentecostalism operates.</p>
+</div>
+<div class="card">
+  <h5>Contemporary Issues</h5>
+  <p>The Pentecostal movement faces significant challenges: prosperity gospel distortions, false prophets, financial exploitation, lack of theological depth, personality cults around celebrity apostles, and syncretism with traditional religious practices. These must be engaged with biblical clarity and apostolic courage.</p>
+</div>
+</div>
+
+<h3>6.6 Lessons from Pentecostal History for the African Minister</h3>
+<ol>
+  <li><strong>Revival begins in prayer, not programming.</strong> Every major Pentecostal outpouring was preceded by sustained, desperate intercession.</li>
+  <li><strong>The Spirit moves through the margins, not the center.</strong> Azusa Street was a former stable in a poor neighborhood, led by a Black preacher. God delights to use what the world despises (1 Corinthians 1:26–29).</li>
+  <li><strong>Racial and social barriers dissolve in genuine revival.</strong> The multiracial nature of Azusa Street was not a calculated diversity strategy — it was a Spirit-given reality that challenged the sin of racism with the unity of the blood of Christ.</li>
+  <li><strong>Theological depth protects spiritual power.</strong> Where Pentecostal movements have thrived longest and most healthily, they have combined experiential vitality with doctrinal seriousness. Where doctrine has been neglected, excess, abuse, and deviation have followed.</li>
+  <li><strong>The Spirit is still being poured out.</strong> We are not studying history as a museum exhibit — we are understanding our heritage to fuel our future. The same Holy Spirit who fell at Pentecost, who moved at Azusa Street, who is sweeping through Africa today — is ready to fall with fresh power on any community that hungers, humbles itself, and prays.</li>
+</ol>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Final Workbook — Unit 6 & Course Assessment</div><div class="wb-sub">Pentecostal Heritage & Historical Synthesis</div></div></div>
+  <div class="wb-q"><p>1. William Seymour — a Black preacher, son of formerly enslaved parents, partially blind in one eye — became the human instrument of the greatest spiritual outpouring since Pentecost. What does this tell you about the criteria God uses to choose and use His servants? How does this challenge or confirm your own understanding of your calling?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. The Azusa Street Revival produced both extraordinary fruit and significant controversies and divisions within just a few years. What can Pentecostal ministers learn from both the strengths and the failures of Azusa Street for the conduct of revival ministry today?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Identify the three greatest theological or ethical challenges facing Pentecostal Christianity in your specific national context today. For each one: (a) describe the challenge, (b) identify its historical roots in the movements we have studied, and (c) propose a biblically grounded response.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. <em>Final Course Essay (minimum 800 words):</em> Write a history of your own local church or ministry — tracing its theological and spiritual lineage from the apostolic Church through the Reformation, revival movements, and Pentecostal outpouring to its present expression. Where did it receive its theology? Who were the key human instruments? What spiritual heritage shapes its current practice? What should it receive more fully from the tradition, and what should it correct?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<div class="ch-footer">
+  <p>Course 04 — Church History & Pentecostal Heritage</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Next: Course 05 — Biblical Hermeneutics & Exegesis</p>
+</div>
+
+</div>
+</body>
+</html>

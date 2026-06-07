@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course 10 — Eschatology & Missions | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--deep:#0A0A1A;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+.cover{min-height:100vh;background:linear-gradient(150deg,#000005 0%,#050A1A 50%,#0A0510 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 30%,rgba(184,134,11,.22) 0%,transparent 60%),radial-gradient(ellipse 40% 30% at 20% 80%,rgba(123,21,32,.3) 0%,transparent 50%);}
+.stars{position:absolute;inset:0;overflow:hidden;}
+.stars::before,.stars::after{content:'✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦';position:absolute;color:rgba(255,255,255,.06);font-size:12px;letter-spacing:20px;line-height:3;}
+.stars::before{top:10%;width:100%;}
+.stars::after{top:60%;width:100%;}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(0,0,5,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.dark-box{background:linear-gradient(135deg,var(--deep),#050518);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;border:1px solid rgba(184,134,11,.2);}
+.dark-box .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.dark-box p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.88);line-height:1.8;margin:0;}
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+/* TIMELINE */
+.timeline{position:relative;padding:6px 0;margin:22px 0;}
+.timeline::before{content:'';position:absolute;left:16px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--gold),var(--crimson));}
+.tl-item{display:flex;gap:24px;margin-bottom:22px;}
+.tl-dot{width:32px;height:32px;background:var(--navy);border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:10px;font-weight:700;flex-shrink:0;z-index:1;}
+.tl-body h5{margin:0 0 2px;font-family:'Playfair Display',serif;font-size:15.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;font-style:italic;}
+.tl-year{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:3px;text-transform:uppercase;}
+.tl-body p{font-size:15.5px;margin:0;color:#2C2416;}
+/* FINAL COMMISSIONING */
+.commissioning{background:linear-gradient(160deg,var(--navy) 0%,#0D1526 50%,#1A0A10 100%);padding:80px 60px;text-align:center;position:relative;overflow:hidden;margin-top:60px;}
+.commissioning::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% 50%,rgba(184,134,11,.15) 0%,transparent 70%);}
+.commissioning h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,52px);color:white;font-weight:900;position:relative;z-index:1;line-height:1.2;margin-bottom:12px;}
+.commissioning h2 em{color:var(--gold-light);font-style:italic;}
+.commissioning-rule{width:100px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px auto;position:relative;z-index:1;}
+.commissioning p{font-family:'Crimson Pro',serif;font-size:19px;color:rgba(255,255,255,.8);max-width:640px;margin:0 auto 16px;line-height:1.85;position:relative;z-index:1;}
+.commissioning .verse{font-family:'Libre Baskerville',serif;font-size:16px;font-style:italic;color:rgba(255,255,255,.65);margin-top:28px;position:relative;z-index:1;}
+.commissioning .verse-ref{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);display:block;margin-top:8px;}
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}.commissioning{padding:60px 30px;}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="stars"></div>
+  <p class="cover-course">Boyon Leadership Academy University · Course 10 — Final Course</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">🌍</div>
+  <h1>Eschatology &<br><em>World Missions</em></h1>
+  <p class="cover-desc">The Doctrine of Last Things — Individual and Cosmic — and the Great Commission: Theology, Strategy, and Practice of Global Mission from an African Perspective</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta"><span>5 Units · 10 Lectures</span><span>Fivefold Ministry Seminary</span><span>Final Course</span></div>
+</div>
+
+<nav class="sticky-nav">
+  <span class="brand">Course 10 — Final</span>
+  <a href="#unit1">Unit 1: Individual Eschatology</a>
+  <a href="#unit2">Unit 2: Cosmic Eschatology</a>
+  <a href="#unit3">Unit 3: Pentecostal Eschatology</a>
+  <a href="#unit4">Unit 4: Theology of Missions</a>
+  <a href="#unit5">Unit 5: Missional Strategy</a>
+</nav>
+
+<div class="wrap">
+
+<!-- UNIT 1 -->
+<div class="lesson-header" id="unit1">
+  <p class="lesson-tag">Unit 1 of 5</p>
+  <h2>Individual Eschatology: Death, Intermediate State & Resurrection</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Every person who sits in your congregation will die — unless Christ returns first. Eschatology is not a theological curiosity for specialists; it is the framework within which every human life must be understood and the fuel of all genuine urgency in ministry. The minister who has not settled their own eschatology cannot help others face eternity with clarity and confidence.</p>
+</div>
+
+<div class="lecture-div" id="lec1"><p class="lnum">Lecture 1</p><h3>Death, the Intermediate State, and Resurrection of the Body</h3></div>
+
+<h3>1.1 The Reality and Universality of Physical Death</h3>
+<div class="scripture">
+  <p>And just as it is appointed for man to die once, and after that comes judgment, so Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him.</p>
+  <cite>Hebrews 9:27–28 (ESV)</cite>
+</div>
+
+<p>Physical death is the universal human appointment — a consequence of the fall (Genesis 2:17; Romans 5:12) and one of the last enemies that Christ will destroy (1 Corinthians 15:26). It is not the end of human existence but a transition — the separation of soul from body — that ushers the person into an intermediate state until the final resurrection.</p>
+
+<p>The African minister deals with death in a context where it is culturally prominent — large, communal funerals carry enormous social and spiritual significance, and beliefs about the dead, the ancestors, and the afterlife are deeply ingrained. The biblical teaching on death and what follows must be clearly proclaimed and pastorally applied to both comfort the bereaved and correct unbiblical beliefs.</p>
+
+<h3>1.2 The Intermediate State</h3>
+<p>What happens to the soul between physical death and the final resurrection? Scripture teaches an intermediate state — a condition of conscious existence of the soul between the two.</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>The Righteous Dead — Presence with Christ</h5>
+  <p>For those who die in faith, the intermediate state is one of conscious fellowship with Christ — "to depart and be with Christ, for that is far better" (Philippians 1:23); "away from the body and at home with the Lord" (2 Corinthians 5:8); "paradise" (Luke 23:43 — Jesus to the repentant thief on the cross). This is not yet the final state of glory (which requires the resurrection of the body) but it is qualitatively far better than earthly life.</p>
+</div>
+<div class="card">
+  <h5>The Unrighteous Dead — Conscious Separation</h5>
+  <p>For those who die without faith, the intermediate state is one of conscious separation from God — described in Jesus's parable of the rich man and Lazarus (Luke 16:19–31) as a place of torment, with no possibility of transition to a state of blessing. The dead are not in "sleep," not in purgatory (no scriptural basis), and not in unconscious waiting — they are consciously present in their condition.</p>
+</div>
+</div>
+
+<div class="warning-box">
+  <strong>⚠ Errors to Reject</strong>
+  <p><strong>Soul sleep:</strong> The view (held by Jehovah's Witnesses and some Adventists) that the soul is unconscious between death and resurrection — contradicted by Philippians 1:23 and Luke 23:43. <strong>Purgatory:</strong> The Roman Catholic teaching that the dead undergo purification after death — contradicted by Hebrews 9:27 ("once to die, and after that judgment") and by the sufficiency of Christ's atoning work. <strong>Universalism:</strong> The view that all will ultimately be saved — contradicted by Matthew 25:46 and the entire trajectory of New Testament eschatological teaching.</p>
+</div>
+
+<h3>1.3 The Resurrection of the Body</h3>
+<p>The resurrection of the dead is not the immortality of the soul (a Greek philosophical concept) — it is the resurrection of the whole person, body and soul, to a new embodied existence. This is the distinctive Christian hope: not escape from bodily existence into a purely spiritual realm, but the transformation and glorification of the whole person for an eternal embodied life in the new creation.</p>
+
+<div class="scripture">
+  <p>But our citizenship is in heaven, and from it we await a Savior, the Lord Jesus Christ, who will transform our lowly body to be like his glorious body, by the power that enables him even to subject all things to himself.</p>
+  <cite>Philippians 3:20–21 (ESV)</cite>
+</div>
+
+<p>Paul's extended treatment of the resurrection body in 1 Corinthians 15:35–49 is the most detailed description in Scripture. The resurrection body bears continuity with the present body (it is recognizably us) and radical transformation (it is imperishable, glorious, powerful, spiritual — meaning Spirit-animated, not immaterial). The Risen Christ's resurrection body — eating, speaking, being touched, yet also passing through closed doors and ascending to heaven — provides the pattern for what awaits the redeemed.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 1</div><div class="wb-sub">Individual Eschatology</div></div></div>
+  <div class="wb-q"><p>1. In the African context, beliefs about what happens after death are deeply rooted and complex. List three specific beliefs about the dead that are common in your community. For each, write the biblical teaching that addresses it — both what it affirms (if anything) and what it must correct.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Write out the funeral sermon you would preach for a faithful believer who died after a long illness. Include the full outline, key Scripture texts, the Gospel presentation, and the word of comfort for the bereaved family. This sermon should be ready to preach tomorrow.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 2 -->
+<div class="lesson-header" id="unit2">
+  <p class="lesson-tag">Unit 2 of 5</p>
+  <h2>Cosmic Eschatology: The Return of Christ, Judgment & New Creation</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">History is not an endless cycle, nor is it a random sequence of events. It is a story being told by a sovereign God who knows its ending and who is moving all things toward a glorious consummation. The minister who lives under the shadow of eternity will have an urgency and a perspective that time-bound ministers entirely lack.</p>
+</div>
+
+<div class="lecture-div" id="lec3"><p class="lnum">Lecture 3</p><h3>The Second Coming, the Millennium, and the Final Judgment</h3></div>
+
+<h3>2.1 The Second Coming of Christ</h3>
+<div class="scripture">
+  <p>This Jesus, who was taken up from you into heaven, will come in the same way as you saw him go into heaven.</p>
+  <cite>Acts 1:11 (ESV)</cite>
+</div>
+
+<p>The physical, bodily, visible, personal return of Jesus Christ is one of the most consistently affirmed doctrines in the New Testament — mentioned over 300 times, appearing in virtually every major New Testament document. The same Jesus who ascended will return. Not a spiritual influence, not a social transformation of the world, not a mystical inner experience — but the Risen and Glorified Lord arriving in power and great glory (Matthew 24:30; Revelation 1:7).</p>
+
+<h4>Three New Testament Terms for the Second Coming</h4>
+<ul>
+  <li><strong>Parousia (παρουσία):</strong> "Presence" or "arrival" — used in the ancient world for the official state visit of a king or emperor to a city, complete with public reception and civic transformation. Christ's return will be the ultimate royal visit.</li>
+  <li><strong>Apokalypsis (ἀποκάλυψις):</strong> "Unveiling" or "revelation" — what has been hidden (Christ's glory) will be fully unveiled. The same Christ who was veiled in flesh and died in apparent defeat will be fully revealed in overwhelming glory.</li>
+  <li><strong>Epiphaneia (ἐπιφάνεια):</strong> "Appearing" — the visible, manifest appearance of Christ. His First Coming was largely unrecognized except by faith; His Second Coming will be unmistakable and universal.</li>
+</ul>
+
+<h3>2.2 The Millennium: The Major Views</h3>
+
+<table>
+<thead><tr><th>Position</th><th>Description</th><th>Key Argument</th><th>Tradition</th></tr></thead>
+<tbody>
+<tr><td><strong>Historic Premillennialism</strong></td><td>Christ returns before a literal 1,000-year reign on earth. The Church goes through the Great Tribulation before Christ's return. Christ's return initiates the millennial kingdom.</td><td>A natural reading of Revelation 20; continuity with early Church eschatology; takes OT national promises for Israel seriously</td><td>Many Evangelical and charismatic churches; some Pentecostals</td></tr>
+<tr><td><strong>Dispensational Premillennialism</strong></td><td>Christ raptures the Church before a 7-year Tribulation. Then a visible Second Coming initiates a 1,000-year reign on earth with restored Israel.</td><td>Distinction between Israel and the Church; two-stage return of Christ; literal fulfillment of OT national promises</td><td>Most classical Pentecostal denominations (Assemblies of God, COGIC, Foursquare)</td></tr>
+<tr><td><strong>Amillennialism</strong></td><td>The "millennium" is not a future literal 1,000 years but the present age — the period between Christ's First and Second Coming in which He reigns from heaven.</td><td>Revelation is highly symbolic; the number 1,000 represents completeness; OT promises fulfilled spiritually in the Church</td><td>Reformed, Lutheran, Anglican, many evangelical traditions</td></tr>
+<tr><td><strong>Postmillennialism</strong></td><td>The Gospel will progressively Christianize the world; the millennium is the period of Christian flourishing that precedes Christ's return.</td><td>The growth of the Kingdom through the Gospel; the Great Commission mandate to disciple all nations</td><td>Some Reformed, reconstructionist, dominionist traditions</td></tr>
+</tbody>
+</table>
+
+<div class="info-box">
+  <strong>The Pentecostal Eschatological Mainstream</strong>
+  <p>Most classical Pentecostal denominations historically affirm dispensational premillennialism: a pre-tribulation rapture, followed by a 7-year Great Tribulation, followed by Christ's visible return and a literal 1,000-year kingdom. The Pentecostal movement was born with a powerful "Latter Rain" eschatological consciousness — the outpouring of the Spirit is the eschatological sign of the End Times (Acts 2:17, citing Joel 2:28–29), and missions urgency is driven by the nearness of Christ's return.</p>
+</div>
+
+<h3>2.3 The Final Judgment</h3>
+<div class="scripture">
+  <p>For we must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or evil.</p>
+  <cite>2 Corinthians 5:10 (ESV)</cite>
+</div>
+
+<p>Every human being will stand before God in final judgment. Scripture describes two aspects of this judgment:</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>The Judgment Seat of Christ (Bema — for believers)</h5>
+  <p>The evaluation of believers' lives and works — not for salvation (which is secured by faith) but for reward and accountability. Paul uses the image of a fire testing the quality of each builder's work (1 Corinthians 3:12–15). The foundation (Christ) is secure; the quality of what has been built on that foundation will be revealed. The minister's work will be tested with particular thoroughness.</p>
+</div>
+<div class="card">
+  <h5>The Great White Throne Judgment (Revelation 20:11–15)</h5>
+  <p>The final judgment of all unbelievers — those whose names are not found in the Book of Life — resulting in the "second death," which is the lake of fire. This is not a second chance; it is the execution of a verdict already determined by one's response to Christ in life. Its horror is the motivation of every evangelistic urgency.</p>
+</div>
+</div>
+
+<h3>2.4 Eternal States: Heaven, Hell, and New Creation</h3>
+<h4>Hell — Eternal Conscious Punishment</h4>
+<p>Scripture teaches the reality of eternal conscious punishment for those who die without faith in Christ. Jesus spoke about hell (Gehenna) more than any other person in the New Testament — and He spoke about it with profound gravity, not as a theological abstraction but as a real and terrible reality to be avoided at all costs (Matthew 5:29–30; 10:28; 25:41, 46; Mark 9:43–48). The minister who does not preach hell — out of cultural sensitivity, emotional discomfort, or fear of seeming antiquated — is not being kind; they are withholding the warning that might save a soul from the most terrible fate imaginable.</p>
+
+<h4>The New Heaven and New Earth</h4>
+<div class="scripture">
+  <p>Then I saw a new heaven and a new earth, for the first heaven and the first earth had passed away... And I heard a loud voice from the throne saying, "Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God. He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore..."</p>
+  <cite>Revelation 21:1, 3–4 (ESV)</cite>
+</div>
+<p>The final state of the redeemed is not a bodiless existence in a spiritual ethereal realm — it is embodied life in a renewed, glorified creation, in the immediate presence of God, in a community of the redeemed from every nation, in a state of perfect holiness, joy, and love that surpasses everything this present age can offer. This is the hope that sustains the minister through every hardship, every disappointment, and every season of spiritual warfare. Eye has not seen, ear has not heard, what God has prepared for those who love Him (1 Corinthians 2:9).</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 2</div><div class="wb-sub">Cosmic Eschatology</div></div></div>
+  <div class="wb-q"><p>1. What is your personal eschatological position on the millennium, and why? Ground it in at least five specific Scripture references and demonstrate that you understand the strongest arguments of the opposing view.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. When did you last preach explicitly on the reality of hell? What prevents ministers from preaching this doctrine? Write a 200-word reflection on why the doctrine of hell is actually an act of love when proclaimed honestly and pastorally.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. How does the hope of the New Creation — the resurrection of the body, the renewal of all things, the permanent dwelling of God with His people — shape the way you endure hardship in ministry? Write a personal reflection on a specific difficult season in your ministry and how eschatological hope sustained you.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 3 -->
+<div class="lesson-header" id="unit3">
+  <p class="lesson-tag">Unit 3 of 5</p>
+  <h2>Pentecostal Eschatology: The Latter Rain, Signs, and Urgency</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Pentecostalism was born with an eschatological heartbeat. The earliest Pentecostals believed they were living in the Last Days, that the Spirit's outpouring was the final harvest sign before Christ's return, and that every soul won was eternally significant. This urgency must be recovered in every generation.</p>
+</div>
+
+<div class="lecture-div" id="lec5"><p class="lnum">Lecture 5</p><h3>The Latter Rain, Eschatological Signs, and Missions Urgency</h3></div>
+
+<h3>3.1 The Latter Rain Theology</h3>
+<div class="scripture">
+  <p>And it shall come to pass afterward that I will pour out My Spirit on all flesh; your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions. And also on My menservants and on My maidservants I will pour out My Spirit in those days.</p>
+  <cite>Joel 2:28–29 (NKJV)</cite>
+</div>
+
+<p>Peter's application of Joel 2:28–29 to the Pentecostal outpouring at Pentecost (Acts 2:16–21) is the foundational text of Pentecostal eschatology. The agricultural image of "former rain" (early rains that prepare the soil for planting) and "latter rain" (late rains that bring the harvest to maturity) was applied by early Pentecostals to church history: the former rain was the apostolic outpouring; the latter rain is the end-times outpouring that will bring the final harvest of souls before Christ's return (James 5:7–8; Joel 2:23).</p>
+
+<h3>3.2 End-Times Signs</h3>
+<p>Jesus enumerated specific signs that would characterize the period leading up to His return (Matthew 24; Mark 13; Luke 21). Every minister should be familiar with these signs — not for the purpose of date-setting (which Jesus explicitly forbade — Matthew 24:36) but for the purpose of discernment, readiness, and urgency:</p>
+
+<div class="timeline">
+  <div class="tl-item">
+    <div class="tl-dot">1</div>
+    <div class="tl-body">
+      <p class="tl-year">Matthew 24:5, 11</p>
+      <h5>False Christs and False Prophets</h5>
+      <p>A proliferation of those claiming messianic authority or prophetic gifts without genuinely carrying them. In the African context, this sign is vividly present in the explosion of false prophets, miracle-workers, and self-proclaimed apostles who exploit the spiritually hungry.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">2</div>
+    <div class="tl-body">
+      <p class="tl-year">Matthew 24:6–7</p>
+      <h5>Wars, Famines, and Earthquakes</h5>
+      <p>"The beginning of birth pains" — not unique signs that have never occurred before, but intensifying patterns that signal the approaching end. Jesus warns against panic or premature conclusion that "the end is here" based on individual catastrophic events.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">3</div>
+    <div class="tl-body">
+      <p class="tl-year">Matthew 24:9–14</p>
+      <h5>Persecution of the Church</h5>
+      <p>Global persecution of Christians will intensify before the end. The African church — in parts of the Sahel, North Africa, and East Africa — is experiencing exactly this. Persecution does not mean God has abandoned the Church; it has consistently been the context of the Church's most explosive growth.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">4</div>
+    <div class="tl-body">
+      <p class="tl-year">Matthew 24:14</p>
+      <h5>The Gospel to All Nations</h5>
+      <p>"And this gospel of the kingdom will be proclaimed throughout the whole world as a testimony to all nations, and then the end will come." This is not merely a prediction — it is a mandate. The completion of the Great Commission is connected to the return of Christ. Every unreached people group that receives the Gospel hastens His coming.</p>
+    </div>
+  </div>
+</div>
+
+<div class="callout">
+  <span class="label">The African Church's Eschatological Role</span>
+  <p>The African church is positioned at the heart of the final harvest. The remaining unreached people groups are concentrated in the 10/40 Window — a band from West Africa through the Middle East to East Asia. African missionaries, with their cultural proximity to many of these peoples, their experience of supernatural ministry, and their Spirit-empowered witness, are uniquely positioned to complete the Great Commission. The eschatological moment is now. The urgency is real.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 3</div><div class="wb-sub">Pentecostal Eschatology and Urgency</div></div></div>
+  <div class="wb-q"><p>1. How does the "Latter Rain" theology affect the way you lead your church in prayer, missions, and evangelism? Write a specific example of how eschatological urgency has recently shaped a ministry decision.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Matthew 24:14 says the Gospel must be proclaimed to all nations before the end comes. What does your church do to advance this? What specific people group in your region has not yet heard the Gospel, and what would it take for your congregation to reach them?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 4 -->
+<div class="lesson-header" id="unit4">
+  <p class="lesson-tag">Unit 4 of 5</p>
+  <h2>The Theology of World Missions</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Mission is not a department of the Church — it is the very nature of God flowing through the Church into the world. Before the Church had a mission, God was a missionary God. The Missio Dei — the Mission of God — is the framework within which all of human history, all of redemptive history, and all of the Church's activity must be understood.</p>
+</div>
+
+<div class="lecture-div" id="lec7"><p class="lnum">Lecture 7</p><h3>The Missio Dei, the Great Commission, and the Unreached</h3></div>
+
+<h3>4.1 Mission in the Old Testament</h3>
+<p>Missions is not a New Testament innovation — it is the logic of the entire Old Testament. God's election of Abraham was never for Abraham's exclusive benefit: "in you all the families of the earth shall be blessed" (Genesis 12:3). Israel was called to be "a kingdom of priests and a holy nation" (Exodus 19:6) — a mediatorial community through whom God's blessing would flow to all peoples. The Psalms repeatedly call all nations to worship the God of Israel (Psalms 47; 67; 96; 117). Isaiah's servant songs point to the Servant who will be "a light for the nations" (Isaiah 49:6). The Old Testament's mission vision is universal from the beginning.</p>
+
+<h3>4.2 The Great Commission — The Church's Marching Orders</h3>
+<div class="scripture">
+  <p>All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.</p>
+  <cite>Matthew 28:18–20 (ESV)</cite>
+</div>
+
+<p>Every element of the Great Commission is theologically charged and practically demanding:</p>
+<ul>
+  <li><strong>"All authority...":</strong> The mission is grounded in the Risen Lord's universal authority — not in human confidence, cultural advantage, or institutional power. The missionary goes with the authority of the Lord of the universe.</li>
+  <li><strong>"Go therefore...":</strong> The "therefore" connects the mission to the authority claim. Because He has all authority, we go. The going is not optional — it is the consequence of His lordship.</li>
+  <li><strong>"Make disciples of all nations":</strong> The command is not "evangelize" (though evangelism is essential) but "make disciples" — people who have been genuinely converted, baptized, and taught to obey everything Christ commanded. The standard is not decisions but disciples.</li>
+  <li><strong>"Baptizing them...":</strong> Incorporation into the covenant community through the sign of the Trinitarian covenant — water baptism in the Name.</li>
+  <li><strong>"Teaching them to observe all...":</strong> The entire command of Christ — ethical, theological, missional — is the content of discipleship. Not a reduced Gospel but the whole counsel of God.</li>
+  <li><strong>"I am with you always...":</strong> The promise that undergirds all the rest. The mission is not our own project — Christ accompanies His messengers with His presence, power, and authority.</li>
+</ul>
+
+<h3>4.3 The Unreached People Groups</h3>
+<p>A <strong>people group</strong> is the largest group within which the Gospel can spread as a church-planting movement without encountering barriers of understanding or acceptance — typically defined by shared language, culture, and identity. An <strong>unreached people group (UPG)</strong> is one in which less than 2% of the population are evangelical Christians — insufficient to evangelize the group from within without outside missionary assistance.</p>
+
+<div class="dark-box">
+  <span class="label">The Unfinished Task — Current Statistics</span>
+  <p>As of the mid-2020s, approximately 7,000 people groups remain unreached — representing roughly 3 billion people with little to no access to the Gospel. The vast majority are concentrated in the "10/40 Window" — the geographic band from West Africa to East Asia between 10° and 40° North latitude — which includes North Africa, the Middle East, Central Asia, South Asia, and East Asia. The nations with the fewest evangelical Christians per population are predominantly Muslim, Hindu, or Buddhist. The completion of the Great Commission requires a sustained, strategic, Spirit-empowered effort to reach every one of these people groups with the Gospel and plant self-sustaining, reproducing churches among them.</p>
+</div>
+
+<h3>4.4 Contextualization — The Gospel in Every Culture</h3>
+<p>Contextualization is the process of communicating the unchanging Gospel in forms that are culturally appropriate and accessible to the receiving people — without compromising its essential content. It is the principle that the messenger adapts while the message is preserved. Paul modeled this: "I have become all things to all people, that by all means I might save some" (1 Corinthians 9:22).</p>
+
+<h4>The Spectrum of Contextualization</h4>
+<table>
+<thead><tr><th>Approach</th><th>Description</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>Under-contextualization</td><td>Presenting the Gospel in forms entirely foreign to the receiving culture — requiring cultural conversion alongside spiritual conversion</td><td>The Gospel is perceived as a foreign religion; converts must leave their culture to become Christians; significant unnecessary barrier to the Gospel</td></tr>
+<tr><td>Appropriate Contextualization</td><td>Expressing the Gospel in culturally accessible language, stories, music, and social forms while preserving its transformative biblical content</td><td>Requires discernment and theological knowledge to know what can be adapted and what cannot</td></tr>
+<tr><td>Syncretism</td><td>Adapting the Gospel so thoroughly to the host culture that its essential content is compromised — incorporating beliefs or practices that are incompatible with Scripture</td><td>The resulting "Christianity" is not the Gospel but a religious hybrid that cannot save</td></tr>
+</tbody>
+</table>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 4</div><div class="wb-sub">Missions Theology</div></div></div>
+  <div class="wb-q"><p>1. What percentage of your church's annual budget goes to cross-cultural missions? What is your biblical rationale for that figure? What would it need to be to reflect a genuinely missions-minded church, and what is your plan to get there?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Identify the three most significant unreached people groups in your region (Senegal and West Africa specifically). For each, describe: who they are, what their primary spiritual worldview is, and what specific strategy you would recommend for reaching them with the Gospel.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 5 -->
+<div class="lesson-header" id="unit5">
+  <p class="lesson-tag">Unit 5 of 5 — Final Unit</p>
+  <h2>Missional Strategy: Building the Sending Church</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Every local church is called to be not only a receiving church (gathering and growing believers) but a sending church (deploying missionaries, planting churches, and investing in the unfinished task). The church that is not actively sending is not yet fully the Church Christ is building.</p>
+</div>
+
+<div class="lecture-div" id="lec9"><p class="lnum">Lecture 9</p><h3>Building a Sending Church: Missions Culture, Strategy, and Infrastructure</h3></div>
+
+<h3>5.1 Creating a Missions Culture</h3>
+<p>A missions culture is not created by one annual missions Sunday or by displaying a world map in the lobby. It is built through sustained, intentional, multi-channel effort until global mission becomes woven into the DNA of the congregation's identity. Specific practices that create a missions culture:</p>
+<ul>
+  <li><strong>Consistent missions preaching:</strong> Regularly proclaiming the Great Commission mandate, the lostness of the unreached, and the privilege and urgency of missions from the pulpit</li>
+  <li><strong>Prayer for the nations:</strong> Building specific intercession for unreached peoples into every corporate prayer gathering — using tools like Operation World, the Joshua Project, and Prayercast</li>
+  <li><strong>Missionary relationships:</strong> The congregation personally knows and prays for specific missionaries — not abstractions but people whose faces and stories they know</li>
+  <li><strong>Short-term missions experiences:</strong> Sending members on carefully structured short-term missions experiences that expose them to cross-cultural ministry and create long-term missionaries</li>
+  <li><strong>Missions giving:</strong> A defined percentage of the church budget dedicated to missions — typically 10% as a starting point, growing toward 25% for a genuinely missions-passionate church</li>
+  <li><strong>Missions education:</strong> Regular teaching about unreached peoples, world religions, and cross-cultural ministry — equipping every member to be an advocate for the unfinished task</li>
+</ul>
+
+<h3>5.2 The Missionary Sending Process</h3>
+<p>A church that sends missionaries well does not simply pray for someone and wave goodbye. It has a structured process for identifying, developing, deploying, supporting, and caring for the missionaries it sends:</p>
+
+<ol>
+  <li><strong>Identification:</strong> Members who demonstrate cross-cultural gifts, calling, and character are identified early and affirmed in their potential missionary calling — not waiting until they announce their plans to depart</li>
+  <li><strong>Training:</strong> Comprehensive preparation — theological, cross-cultural, linguistic, ministry-practical, and personal — before deployment. This may include formal missions training, language study, and extended field apprenticeship</li>
+  <li><strong>Financial support:</strong> A clear, fully funded support package that covers the missionary's living needs, ministry costs, healthcare, retirement, and home visits. Underfunded missionaries are set up for failure.</li>
+  <li><strong>Spiritual covering:</strong> Ongoing prayer, pastoral care, and accountability for the missionary and their family from the sending church. The sending church does not lose relationship with the missionary at departure — it continues to cover and accompany them</li>
+  <li><strong>Communication and reporting:</strong> Regular two-way communication — the missionary reports to the church; the church reports to the missionary. Connection prevents the isolation that destroys missionaries on the field</li>
+  <li><strong>Crisis response:</strong> A plan for how the church responds when a missionary faces crisis — illness, family emergency, burnout, field evacuation, or moral failure</li>
+</ol>
+
+<h3>5.3 Church-Planting Movements and Multiplication</h3>
+<p>The ultimate goal of missions is not church attendance but church multiplication — the planting of reproducing communities of disciples in every people group. A Church-Planting Movement (CPM) occurs when a critical mass of indigenous disciples begin reproducing the church within their own people group without requiring ongoing external mission input. These movements are characterized by: rapid reproduction of disciples and churches, indigenous leadership, simple reproducible church forms, prayer and dependence on the Holy Spirit, and persecution that accelerates rather than stops the movement.</p>
+
+<p>The African church — with its communal structures, oral communication culture, and supernatural expectation — is fertile ground for CPMs. The minister who understands CPM principles and leads their church in this direction will multiply their impact far beyond what a single congregation can accomplish.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Final Workbook — Course 10 & Complete Seminary Assessment</div><div class="wb-sub">Eschatology, Missions, and the Complete Seminary Journey</div></div></div>
+  <div class="wb-q"><p>1. Write a complete missions policy for your church — including: what percentage of budget goes to missions, how missionaries are identified and trained, how they are supported and covered, what your short-term missions programme looks like, and which unreached peoples your church is specifically committed to reaching.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Who is the most missions-gifted person in your congregation right now? What are you doing to identify, develop, and deploy them for cross-cultural ministry? Write a specific 24-month development plan for them.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. <strong>Seminary Capstone — Final Integration Essay (minimum 1,500 words):</strong> You have now completed a full seminary curriculum covering Prolegomena and Bibliology, Theology Proper and Christology, Pneumatology and Soteriology, Church History and Pentecostal Heritage, Hermeneutics and Exegesis, Apologetics and Ethics, the Fivefold Ministry, Practical Ministry and Leadership Development, Ecclesiology and Family Ministry, and Eschatology and Missions.<br><br>Write a comprehensive capstone essay that integrates all ten courses into a unified vision for your ministry. Address: (1) the theological convictions that now anchor everything you do; (2) the historical heritage you stand in and are responsible to steward faithfully; (3) your specific fivefold calling and how it shapes every aspect of your ministry strategy; (4) the ethical commitments that govern your personal and public life; (5) the missional vision that drives your local church toward both community impact and global reach; and (6) the eschatological urgency that gives every act of ministry its eternal weight. This essay is your personal ministry manifesto — the document that captures who you are, what you believe, what you are building, and why it matters forever.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q">
+    <p style="font-family:'Playfair Display',serif; font-size:18px; color:var(--navy); font-weight:700; font-style:italic;">Seminary Completion Declaration</p>
+    <p style="font-family:'Crimson Pro',serif; font-size:16px; color:var(--ink); margin:12px 0;">I, _________________________________, declare before God and the community of faith that I have completed the full curriculum of the Boyon Leadership Academy University Fivefold Ministry Seminary. I have studied theology, church history, biblical hermeneutics, the fivefold ministry, apologetics, ethics, practical ministry, ecclesiology, and eschatology. I commit to applying these truths faithfully in my calling, to continue growing in knowledge and character, to submit to apostolic authority and accountability, and to invest in the next generation of ministers as I have been invested in.</p>
+    <div style="margin-top:24px; display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+      <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Graduate Signature</p></div>
+      <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Date of Completion</p></div>
+      <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Ordaining/Apostolic Leader</p></div>
+      <div><div style="border-bottom:1px solid var(--ink); min-height:34px; margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--mid);">Seminary Director</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="ch-footer">
+  <p>Course 10 — Eschatology & World Missions</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Seminary Curriculum — Complete</p>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- FINAL COMMISSIONING PAGE -->
+<div class="commissioning">
+  <h2>Go. Preach. Plant.<br><em>Multiply.</em></h2>
+  <div class="commissioning-rule"></div>
+  <p>You have received a sacred deposit. Ten courses. A complete theology. A history of the Church's faithfulness and failures. The deep grammar of biblical interpretation. The full scope of the fivefold ministry. The ethical framework of a holy life. The strategy of global mission. The hope of eternity.</p>
+  <p>Now it is time to give it away — to preach it from pulpits, to teach it in classrooms, to model it in marriages and families, to plant it in cities, and to send it to the nations. The King is returning. Every soul you reach, every leader you raise, every church you plant, every family you strengthen — all of it has eternal weight.</p>
+  <p>Do not waste this training on a small vision. God has prepared you for more than you can ask or imagine. Now go and build — for His glory, for the sake of the lost, for the next generation of ministers who will stand where you stand and go further than you went.</p>
+  <p class="verse">"He who calls you is faithful; He will surely do it."</p>
+  <span class="verse-ref">1 Thessalonians 5:24 · Boyon Leadership Academy University · Église CIEL Sénégal · Red Carpet Emissions</span>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ministry Deployment Guide, Prayer Manual & Completion Portfolio | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;
+  --navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;
+  --warm:#FDFBF7;--mid:#5A4A3A;--sage:#1A3A2A;--deep:#050510;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+
+/* COVERS */
+.cover{min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 45% at 50% 30%,rgba(184,134,11,.18) 0%,transparent 65%);}
+.bg1{background:linear-gradient(150deg,#050810 0%,#1A2340 100%);}
+.bg2{background:linear-gradient(150deg,#051008 0%,#1A3A2A 100%);}
+.bg3{background:linear-gradient(150deg,#050505 0%,#0D0D24 100%);}
+.c-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:12px;}
+.c-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto;}
+.c-icon{font-size:52px;position:relative;z-index:1;margin-bottom:16px;opacity:.88;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(30px,4.5vw,56px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:740px;margin-bottom:8px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.c-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.5);max-width:520px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.c-meta{position:absolute;bottom:36px;left:0;right:0;text-align:center;font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);z-index:1;}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(5,5,16,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 30px;}
+.nb{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:13px 15px 13px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.nav a{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:13px 12px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+
+/* LAYOUT */
+.wrap{max-width:900px;margin:0 auto;padding:0 44px;}
+.sh{padding:58px 0 6px;}
+.sh-label{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:7px;}
+.sh h2{font-family:'Playfair Display',serif;font-size:clamp(26px,3.5vw,40px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:5px;}
+.sh-rule{width:52px;height:3px;background:var(--crimson);margin:14px 0 20px;}
+.sh-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;max-width:720px;margin-bottom:26px;}
+
+/* HEADINGS */
+h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--crimson);font-weight:700;margin:34px 0 11px;padding-bottom:6px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:22px 0 7px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:16px 0 5px;}
+p{margin-bottom:13px;font-size:17px;color:#2C2416;line-height:1.9;}
+ul,ol{padding-left:22px;margin-bottom:13px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:3px;}
+ul li::marker{color:var(--gold);}
+
+/* SCRIPTURE */
+.scr{background:var(--parchment);border-left:4px solid var(--gold);padding:18px 26px;margin:20px 0;border-radius:0 5px 5px 0;position:relative;}
+.scr::before{content:'\201C';position:absolute;top:-8px;left:12px;font-family:'Playfair Display',serif;font-size:62px;color:var(--gold-light);opacity:.2;line-height:1;}
+.scr p{font-family:'Libre Baskerville',serif;font-size:15.5px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scr cite{font-family:'Crimson Pro',serif;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:4px;}
+
+/* CALLOUTS */
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:24px 32px;margin:22px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:20px;top:12px;font-size:40px;color:rgba(184,134,11,.2);}
+.callout .lbl{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:7px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.gold-callout{background:linear-gradient(135deg,#1A1000,#281800);color:white;padding:24px 32px;margin:22px 0;border-radius:4px;}
+.gold-callout .lbl{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:7px;}
+.gold-callout p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.9);line-height:1.8;margin:0;}
+.sage-box{background:linear-gradient(135deg,var(--sage),#0A1A10);color:white;padding:22px 30px;margin:20px 0;border-radius:4px;}
+.sage-box .lbl{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#A0FFC0;display:block;margin-bottom:6px;}
+.sage-box p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.9);line-height:1.8;margin:0;}
+.info{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:16px 22px;margin:18px 0;border-radius:0 5px 5px 0;}
+.info strong{font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);display:block;margin-bottom:4px;}
+.info p{font-size:15.5px;color:#1A2A4A;margin:0;}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin:18px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:11px 15px;text-align:left;font-weight:600;}
+td{padding:9px 15px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+
+/* CARDS */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0;}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:16px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:16px 18px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 6px;font-family:'Playfair Display',serif;font-size:14px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:14.5px;color:#3A2A18;margin:0;}
+
+/* PHASE BLOCKS */
+.phase{background:white;border:1px solid #D4C4A0;border-radius:8px;overflow:hidden;margin-bottom:16px;}
+.ph-head{padding:16px 24px;display:flex;align-items:center;gap:14px;}
+.ph-num{min-width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-family:'Playfair Display',serif;font-size:16px;font-weight:700;flex-shrink:0;}
+.ph-title{font-family:'Playfair Display',serif;font-size:18px;color:white;font-weight:700;}
+.ph-sub{font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.7);}
+.ph-body{padding:18px 24px;}
+.ph-body p{font-size:15.5px;margin-bottom:10px;}
+.ph-body ul{margin:0;}
+.ph-body li{font-size:15.5px;}
+
+/* PRAYER CARDS */
+.prayer-card{background:var(--parchment);border:1px solid #D4C4A0;border-left:4px solid var(--gold);padding:20px 26px;margin-bottom:14px;border-radius:0 6px 6px 0;}
+.prayer-card h5{margin:0 0 6px;font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.prayer-body{font-family:'Libre Baskerville',serif;font-size:15.5px;font-style:italic;color:var(--navy);line-height:1.9;}
+.prayer-ref{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-top:8px;}
+
+/* WORKBOOK */
+.wb{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:28px 36px;margin:28px 0;}
+.wb-head{display:flex;align-items:center;gap:11px;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:34px;height:34px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:15px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:11.5px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wq{margin-bottom:16px;}
+.wq p{font-family:'Crimson Pro',serif;font-size:15.5px;color:var(--navy);font-weight:600;margin-bottom:5px;}
+.wl{border-bottom:1px solid #C9A84C55;min-height:30px;margin-bottom:4px;}
+
+/* PORTFOLIO */
+.portfolio-section{background:white;border:1px solid #D4C4A0;border-radius:8px;padding:24px 30px;margin-bottom:18px;}
+.ps-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid var(--gold);}
+.ps-title{font-family:'Playfair Display',serif;font-size:18px;color:var(--navy);font-weight:700;}
+.ps-status{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);}
+.ps-desc{font-size:15.5px;color:#2C2416;margin-bottom:12px;}
+.ps-checklist{list-style:none;padding:0;}
+.ps-checklist li{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-bottom:1px dotted #D4C4A055;font-family:'Crimson Pro',serif;font-size:15.5px;color:var(--ink);}
+.check-box{width:20px;height:20px;border:2px solid var(--gold);border-radius:3px;flex-shrink:0;margin-top:2px;}
+
+/* FINAL COMMISSIONING */
+.final-page{background:linear-gradient(160deg,var(--deep) 0%,#080820 50%,#050510 100%);padding:90px 60px;text-align:center;position:relative;overflow:hidden;margin-top:40px;}
+.final-page::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 40%,rgba(184,134,11,.2) 0%,transparent 65%);}
+.fp-seal{width:130px;height:130px;border:3px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 30px;position:relative;z-index:1;}
+.fp-seal::before{content:'✦';font-size:52px;color:var(--gold-light);}
+.final-page h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4.5vw,58px);color:white;font-weight:900;position:relative;z-index:1;line-height:1.15;margin-bottom:12px;}
+.final-page h2 em{color:var(--gold-light);}
+.fp-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px auto;position:relative;z-index:1;}
+.final-page .body{font-family:'Crimson Pro',serif;font-size:19px;color:rgba(255,255,255,.78);max-width:660px;margin:0 auto;line-height:1.88;position:relative;z-index:1;}
+.final-page .verse{font-family:'Libre Baskerville',serif;font-size:17px;font-style:italic;color:rgba(255,255,255,.58);margin-top:32px;position:relative;z-index:1;}
+.final-page .ref{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.7);display:block;margin-top:8px;}
+.final-page .footer-meta{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);margin-top:40px;position:relative;z-index:1;}
+
+/* SITE FOOTER */
+.site-footer{background:linear-gradient(135deg,var(--navy),#0D1526);padding:46px 60px;text-align:center;}
+.sf-t{font-family:'Playfair Display',serif;font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:9px;}
+.sf-v{font-family:'Libre Baskerville',serif;font-size:17px;font-style:italic;color:rgba(255,255,255,.65);margin-bottom:7px;}
+.sf-r{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:12px auto;}
+.sf-m{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(184,134,11,.55);}
+
+@media(max-width:700px){.two-col,.three-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:50px 24px;}.final-page{padding:60px 30px;}}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ COVER 1 — DEPLOYMENT GUIDE ══════════════ -->
+<div class="cover bg1">
+  <p class="c-label">Boyon Leadership Academy University — Ministry Strategy</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">🚀</div>
+  <h1>Ministry <em>Deployment</em><br>Guide</h1>
+  <p class="c-desc">From Seminary to the Field — A Complete Strategic Framework for Launching, Sustaining, and Multiplying Your Ministry Calling in the Real World</p>
+  <div class="c-rule"></div>
+  <div class="c-meta">Boyon Leadership Academy University · Post-Graduation Resource</div>
+</div>
+
+<nav class="nav">
+  <span class="nb">Deployment</span>
+  <a href="#launching">Launching Your Ministry</a>
+  <a href="#seasons">The Seasons of Ministry</a>
+  <a href="#health">Ministry Health</a>
+  <a href="#prayer-manual">Prayer Manual</a>
+  <a href="#intercession">Intercession Frameworks</a>
+  <a href="#portfolio">Completion Portfolio</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════ SECTION 1: LAUNCHING YOUR MINISTRY ══════════ -->
+<div class="sh" id="launching">
+  <p class="sh-label">Part One</p>
+  <h2>Launching Your Ministry: The First Five Years</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">The first five years of ministry are the most formative and the most fragile. More ministers leave ministry in the first five years than at any other stage. Understanding what to expect — and how to navigate it — dramatically increases the probability of a lifetime of fruitful service.</p>
+</div>
+
+<h3>1.1 The Gap Between Training and Reality</h3>
+<p>Seminary equips you theologically and practically — but no amount of training fully prepares you for the weight of actual pastoral responsibility, the complexity of real human situations, the loneliness of leadership, or the slow, grinding patience required for genuine church growth. This gap between training and reality is not a sign that the training failed — it is the sign that the real education has begun.</p>
+
+<div class="callout">
+  <span class="lbl">The Most Important Thing No Seminary Can Teach</span>
+  <p>How to maintain your integrity, your joy, and your love for God and people when the work is hard, the fruit is slow, the criticism is sharp, and the temptations are real. That is learned only by those who stay — who choose, again and again, the narrow road of faithful, costly, Spirit-dependent ministry.</p>
+</div>
+
+<h3>1.2 The Five Phases of Ministry Deployment</h3>
+
+<div class="phase">
+  <div class="ph-head" style="background:linear-gradient(135deg,var(--navy),#0D1526);">
+    <div class="ph-num" style="background:rgba(184,134,11,.3);">1</div>
+    <div><div class="ph-title">Months 1–6 — Establishing</div><div class="ph-sub">Foundation building, community entering, listening deeply</div></div>
+  </div>
+  <div class="ph-body">
+    <p>The first six months are not for implementation — they are for understanding. Before you change anything, understand everything. Learn the history of the community. Learn the people's stories. Learn the existing culture of the church or ministry you are entering. Ask more questions than you make statements. Listen more than you speak.</p>
+    <ul>
+      <li><strong>Pastoral priority:</strong> Learn the names, faces, and key life stories of every person under your care. You cannot shepherd what you do not know.</li>
+      <li><strong>Doctrinal priority:</strong> Establish your doctrinal framework clearly through consistent, faithful preaching — not through confrontational reform but through positive proclamation.</li>
+      <li><strong>Relationship priority:</strong> Identify the key relational influencers in the community and invest in those relationships with genuine pastoral presence.</li>
+      <li><strong>Prayer priority:</strong> Begin praying systematically for every member by name. This is the foundation of everything else.</li>
+      <li><strong>Personal priority:</strong> Establish your personal spiritual disciplines now — before the demands of the role make them seem impossible. The patterns you build in the first six months will define your entire ministry tenure.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-head" style="background:linear-gradient(135deg,var(--crimson),#500A14);">
+    <div class="ph-num" style="background:rgba(255,255,255,.15);">2</div>
+    <div><div class="ph-title">Months 7–18 — Confronting</div><div class="ph-sub">Addressing what needs to change, establishing vision, early challenges</div></div>
+  </div>
+  <div class="ph-body">
+    <p>After six months of listening, you now have the relational capital and contextual understanding to begin making meaningful changes. This is the phase where vision becomes concrete, where structural issues must be addressed, and where the inevitable conflicts of leadership begin to emerge.</p>
+    <ul>
+      <li>Cast the vision with clarity and passion — a congregation that does not know where it is going will not follow you there</li>
+      <li>Address the most critical structural or doctrinal issues you identified in Phase 1 — but do so with patience and through relationships, not by decree</li>
+      <li>Begin building your leadership team — identifying, investing in, and deploying developing leaders</li>
+      <li>Establish the non-negotiable governance structures: financial oversight, accountability, and formal eldership</li>
+      <li>Expect and prepare for resistance — change always produces friction. The question is not whether resistance will come but whether it will deter you from necessary faithfulness.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-head" style="background:linear-gradient(135deg,var(--sage),#0A1E10);">
+    <div class="ph-num" style="background:rgba(255,255,255,.15);">3</div>
+    <div><div class="ph-title">Year 2–3 — Growing</div><div class="ph-sub">Systems developing, culture forming, fruit appearing</div></div>
+  </div>
+  <div class="ph-body">
+    <p>If the first eighteen months have been navigated with patience, faithfulness, and genuine pastoral love, this phase begins to see fruit. The culture you have been planting starts to emerge. Leaders you have invested in begin to take genuine responsibility. The vision has moved from words on a wall to lived values in the community.</p>
+    <ul>
+      <li>Small group infrastructure should be fully functional by this point — pastoral care scaled beyond the senior leader's capacity</li>
+      <li>Financial health is established — giving culture developing, budget transparent, financial policies in place</li>
+      <li>Evangelism and community engagement are regular and intentional — not dependent on special events but woven into the congregation's weekly life</li>
+      <li>Leadership pipeline is producing — the first cohort of developed leaders is beginning to serve in significant roles</li>
+      <li>The question shifts from "Can this work?" to "How far can we go?" — which requires renewed prayer and prophetic seeking of God for the next season</li>
+    </ul>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-head" style="background:linear-gradient(135deg,#2A1A00,#180E00);">
+    <div class="ph-num" style="background:rgba(255,255,255,.15);">4</div>
+    <div><div class="ph-title">Year 4–5 — Multiplying</div><div class="ph-sub">Planting, sending, extending, building for the next generation</div></div>
+  </div>
+  <div class="ph-body">
+    <p>The healthy church that has been faithfully built for four to five years should begin to think about multiplication — not just growth in one location but the extension of the Kingdom through church planting, sending missionaries, raising leaders for other ministries, and investing in the broader Body of Christ in the city and region.</p>
+    <ul>
+      <li>Identify and commission the first church-planting team from within the congregation</li>
+      <li>Send your first commissioned missionary — properly supported, covered, and sent with the congregation's genuine investment</li>
+      <li>Begin building what will outlast your tenure — the systems, culture, and leaders that will continue the ministry beyond your personal presence</li>
+      <li>Invest in younger ministers in the region — share your training, your resources, and your apostolic covering generously</li>
+      <li>Ask the most important question: "What will this ministry look like in ten years if I am fully faithful in the next five?" Build toward that vision now.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-head" style="background:linear-gradient(135deg,var(--deep),#080820);">
+    <div class="ph-num" style="background:rgba(184,134,11,.2);">5</div>
+    <div><div class="ph-title">Year 5 and Beyond — Sustaining</div><div class="ph-sub">Legacy building, succession planning, long-term fruitfulness</div></div>
+  </div>
+  <div class="ph-body">
+    <p>The long game of ministry belongs to those who develop what missiologist Ralph Winter called "second-generation faithfulness" — not just planting but sustaining, not just starting but finishing. The minister who is still faithfully, fruitfully, and joyfully serving at year twenty has learned something that no seminary curriculum can teach: how to endure without becoming cynical, how to persevere without becoming mechanical, and how to keep the fire burning when the novelty is long gone and only love and calling remain.</p>
+    <ul>
+      <li>Revisit your original calling regularly — the early clarity of calling is a resource to draw on in the seasons of difficulty and doubt</li>
+      <li>Begin succession planning no later than year ten — identify and develop the person who will one day lead what you have built</li>
+      <li>Maintain the personal spiritual disciplines as fiercely in year twenty as in year one — perhaps more fiercely, because the temptation to coast on experience rather than fresh encounter becomes stronger with each passing year</li>
+      <li>Pour your deepest investment into the people who will build the next generation — the 2 Timothy 2:2 ministry of faithful reproduction</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══════════ SECTION 2: SEASONS OF MINISTRY ══════════ -->
+<div class="sh" id="seasons">
+  <p class="sh-label">Part Two</p>
+  <h2>The Seasons of Ministry — Navigating the Full Arc</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">Ministry does not run in a straight upward line. It moves through seasons — some of fruitfulness and breakthrough, others of wilderness and waiting, still others of suffering and opposition. The minister who understands the seasons will not be destroyed by the difficult ones or complacent in the fruitful ones.</p>
+</div>
+
+<h3>2.1 The Wilderness Season</h3>
+<p>Every minister encounters the wilderness — a period where the fruit is sparse, the direction is unclear, the prayers seem to bounce off the ceiling, and the calling feels distant. Moses spent forty years in the Midian wilderness before the burning bush. David was anointed king as a teenager and waited over a decade through Saul's murderous pursuit before sitting on the throne. Joseph languished in prison between his dream and his destiny.</p>
+<p>The wilderness is not God's absence — it is often His most intense curriculum. The things that can only be learned in the dark, in the quiet, in the place of apparent failure — these are the things that will sustain the ministry for decades. The wilderness strips away what is false (the reliance on gifts, on human approval, on the thrill of novelty) and builds what is real (character, faith, intercession, genuine love for God above the rewards of ministry).</p>
+
+<div class="gold-callout">
+  <span class="lbl">Navigating the Wilderness Season</span>
+  <p>Do not fight the wilderness by manufacturing activity. Receive it as a gift. Intensify your prayer and Scripture intake. Find a spiritual father or mother who has navigated their own wilderness and can speak into yours. Do not make major decisions from a wilderness state. Keep serving faithfully in the small and inglorious acts of ministry. The wilderness always ends — and what you become in it will determine what you can carry in the season that follows.</p>
+</div>
+
+<h3>2.2 The Persecution Season</h3>
+<p>Jesus promised it: "If they persecuted me, they will persecute you" (John 15:20). The minister who has never been persecuted should ask themselves whether they are preaching faithfully enough and living distinctively enough to attract opposition. Persecution comes in many forms: false accusations, public criticism, political opposition, family rejection, financial pressure, and in many parts of Africa and the world, genuine physical danger.</p>
+<p>The biblical posture in persecution is not passive resignation but active faith: "Blessed are you when they revile and persecute you... Rejoice and be exceedingly glad, for great is your reward in heaven" (Matthew 5:11–12). The minister who keeps their joy in persecution is the most powerful testimony of the Gospel's reality that the watching world will ever see.</p>
+
+<h3>2.3 The Success Season</h3>
+<p>Success is perhaps the most dangerous season of all. The wilderness and persecution test and purify; success exposes the deepest idols — the desire for reputation, the addiction to approval, the subtle shift from "for His glory" to "for my name." More ministers have been spiritually ruined by success than by persecution.</p>
+<div class="info">
+  <strong>The Disciplines of Success</strong>
+  <p>When the season of visible fruitfulness arrives: (1) Increase, not decrease, your accountability structures. (2) Maintain the prayer discipline you had when the ministry was small. (3) Keep surrounding yourself with people who will tell you the truth. (4) Resist the expansion of your lifestyle in proportion to your ministry's growth. (5) Deliberately invest in those who are smaller, younger, and less visible than you. (6) Attribute the fruit to God continuously, publicly, and genuinely — because it is His, and the moment you take credit for it, you begin to lose it.</p>
+</div>
+
+<div class="wb">
+  <div class="wb-head"><div class="wb-icon">📓</div><div><div class="wb-title">Deployment Workbook</div><div class="wb-sub">Strategic Planning for Ministry Launch</div></div></div>
+  <div class="wq"><p>1. Which of the five deployment phases are you currently in? What are the specific challenges and opportunities of this phase? What is your most urgent priority in the next 90 days?</p><div class="wl"></div><div class="wl"></div><div class="wl"></div></div>
+  <div class="wq"><p>2. Have you been through a wilderness season in your ministry? If so, describe: what it felt like, what you almost did (quit? compromise? divert?), and what God built in you through it. If you have not yet had a wilderness season, what do you think would be most difficult for you in one?</p><div class="wl"></div><div class="wl"></div><div class="wl"></div></div>
+  <div class="wq"><p>3. Write a ten-year ministry vision — not a hope, but a Spirit-informed expectation of what your ministry will look like if you are fully faithful. Be specific: how many leaders will you have raised? How many churches planted? What will your congregation look like? What missionary investment will you have made?</p><div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div></div>
+</div>
+
+<!-- ══════════ SECTION 3: MINISTRY HEALTH ══════════ -->
+<div class="sh" id="health">
+  <p class="sh-label">Part Three</p>
+  <h2>Ministry Health — Sustaining the Whole Person</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">The minister is not a machine. You are a whole person — body, soul, and spirit — and ministry health requires caring for every dimension. The burned-out, physically depleted, emotionally exhausted, relationally isolated minister is not a martyr for the Gospel; they are a casualty of poor stewardship of the self that God has entrusted to them.</p>
+</div>
+
+<h3>3.1 Physical Health</h3>
+<p>The body is the temple of the Holy Spirit (1 Corinthians 6:19–20) and the instrument through which all ministry is conducted. A minister who neglects their physical health is neglecting the instrument of their calling. This is not vanity — it is stewardship. Specific commitments for physical health in ministry:</p>
+<ul>
+  <li><strong>Sleep:</strong> Minimum 7–8 hours per night. Chronic sleep deprivation impairs judgment, increases emotional reactivity, and undermines every other health discipline. The minister who is always tired is always operating below their best.</li>
+  <li><strong>Exercise:</strong> Minimum 30 minutes of physical activity, 4–5 times per week. Exercise reduces anxiety, improves sleep, increases cognitive function, and extends the years of ministry effectiveness.</li>
+  <li><strong>Diet:</strong> In the context of African ministry hospitality culture — where the minister is constantly offered food and drink — intentional choices about nutrition protect long-term health without dishonouring hospitality.</li>
+  <li><strong>Medical care:</strong> Annual health check-ups, dental care, and prompt attention to health concerns. The minister who avoids medical care out of faith or fear is not trusting God — they are ignoring the stewardship responsibility that faith requires.</li>
+  <li><strong>Sabbath rest:</strong> One full day per week of complete disengagement from ministry responsibilities. This is obedience, not laziness. The minister who cannot take a day off has an idolatry problem — they believe the ministry cannot survive without them for twenty-four hours.</li>
+</ul>
+
+<h3>3.2 Emotional and Relational Health</h3>
+<p>Ministry is emotionally demanding in ways that few professions match. The minister absorbs other people's grief, manages chronic conflict, carries the weight of confidential knowledge about suffering and sin in their community, and must maintain genuine pastoral warmth while managing the loneliness of leadership. Without intentional emotional care, this accumulates into what psychologists call compassion fatigue — the gradual erosion of the capacity to care.</p>
+
+<div class="three-col">
+  <div class="card">
+    <h5>Peer Community</h5>
+    <p>Every minister needs a small group of peers — other ministers of similar calling and stage — with whom they can be completely honest about the joys and struggles of ministry without professional consequences. This is not a network for ministry advancement; it is a community for human survival in ministry.</p>
+  </div>
+  <div class="card">
+    <h5>Spiritual Direction</h5>
+    <p>A trusted spiritual director or senior minister who knows you personally, prays for you consistently, and can speak truth into your inner life without institutional agenda. Schedule at least one substantive meeting quarterly. This relationship can save your ministry and your soul.</p>
+  </div>
+  <div class="card">
+    <h5>Professional Counselling</h5>
+    <p>There is no shame in seeing a trained counsellor for processing the weight of ministry. Many of the greatest ministers of history have benefited from structured psychological support. The minister who refuses help when they need it is not strong — they are proud.</p>
+  </div>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- ══════════ COVER 2 — PRAYER MANUAL ══════════ -->
+<div class="cover bg2" id="prayer-manual" style="margin-top:40px;">
+  <p class="c-label">Boyon Leadership Academy University — Intercession</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">🙏</div>
+  <h1>The Complete Prayer &<br><em>Intercession Manual</em></h1>
+  <p class="c-desc">Comprehensive Frameworks, Prayers, Declarations, and Strategic Intercession Guides for the Minister, the Church, the City, and the Nations</p>
+  <div class="c-rule"></div>
+  <div class="c-meta">Boyon Leadership Academy University · Prayer is the Ministry</div>
+</div>
+
+<div class="wrap">
+
+<div class="sh">
+  <p class="sh-label">Prayer Manual — Introduction</p>
+  <h2>The Theology and Practice of Strategic Intercession</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">Intercession is not a supplement to ministry — it is its engine. The minister who learns to pray effectively will accomplish more in an hour of genuine prayer than in a week of frantic activity. These frameworks are not magic formulas — they are Spirit-empowered disciplines through which the minister participates in God's redemptive work in the world.</p>
+</div>
+
+<div class="scr">
+  <p>The effective, fervent prayer of a righteous man avails much.</p>
+  <cite>James 5:16b (NKJV)</cite>
+</div>
+
+<h3>The ACTS Framework — Daily Personal Prayer</h3>
+<p>The classic ACTS framework (Adoration, Confession, Thanksgiving, Supplication) provides a complete structure for personal daily prayer that ensures all the essential dimensions are covered. The following is an expanded version for the minister's daily use:</p>
+
+<div class="prayer-card">
+  <h5>A — Adoration (10 minutes)</h5>
+  <p class="prayer-body">Holy Father, I come before You not with a list of needs but with worship. You are not primarily my resource — You are my God. Before I bring any request, I declare who You are: You are the eternal, self-existent God — the I AM who was before all things and will be after all things. You are holy — utterly set apart, uncontaminably pure, the definition of all that is good and right and true. You are loving — not occasionally, not conditionally, but essentially and permanently, because love is not merely what You do but who You are. You are faithful — Your covenant commitments have never failed, not in ten thousand years of human history, and they will not fail in the hour ahead. I worship You. Not for what You give but for who You are. You are worthy of all that I am and all that I have.</p>
+  <p class="prayer-ref">Psalm 18:1–3 · Revelation 4:8–11 · Isaiah 6:3</p>
+</div>
+
+<div class="prayer-card">
+  <h5>C — Confession (5–10 minutes)</h5>
+  <p class="prayer-body">Lord, before I stand in Your presence and before I stand before Your people to speak in Your name, I must stand before You in complete honesty. Search me and know me. Is there anything in me — any hidden resentment, any secret sin, any area of compromise, any hardness toward a person, any pride disguised as principle, any fear masquerading as caution — that separates me from You or disqualifies me from speaking for You today? Show me what needs to be confessed. I refuse to cover, minimize, or rationalize anything. Your blood is sufficient for everything I bring before You. I receive Your forgiveness completely — not as permission to continue but as freedom to begin again. Cleanse me, Lord. Restore me. Let me go into this day with a clean conscience and an undivided heart.</p>
+  <p class="prayer-ref">Psalm 139:23–24 · 1 John 1:9 · Psalm 51:10</p>
+</div>
+
+<div class="prayer-card">
+  <h5>T — Thanksgiving (5 minutes)</h5>
+  <p class="prayer-body">Father, I thank You specifically today for: [Name 5–7 specific things — not general spiritual blessings but concrete, particular acts of God's goodness in the past 24 hours]. I name them because they matter, because You deserve to hear my specific gratitude, and because thanksgiving reorients my perspective from what I lack to what You have given. Every good gift comes from You. Let me never mistake Your provision for my achievement or Your grace for my merit.</p>
+  <p class="prayer-ref">Philippians 4:6 · Psalm 100:4 · James 1:17</p>
+</div>
+
+<div class="prayer-card">
+  <h5>S — Supplication (15–20 minutes)</h5>
+  <p class="prayer-body">Lord, I now bring my specific requests — for myself, for my family, for my congregation, and for Your Kingdom purposes. For myself: [specific personal need for today]. For my spouse: [specific prayer for their spiritual life, health, and calling]. For my children: [specific by name and current need]. For my elders and leaders: [specific by name]. For my congregation members: [systematic rotation — today's portion of the list]. For my city and nation: [specific current need or spiritual challenge]. For the unreached: [specific people group or missionary]. Father, I present each of these to You not as demands but as requests from a dependent child to a faithful Father — believing that You hear, that You care, and that Your purposes will be accomplished in Your time and Your way. Let Your Kingdom come. Let Your will be done — in my life, in my ministry, in my city, and to the ends of the earth.</p>
+  <p class="prayer-ref">Matthew 7:7–8 · Philippians 4:6 · 1 Timothy 2:1–2</p>
+</div>
+
+<h3>Strategic Intercession Frameworks</h3>
+
+<h4>The Daniel Fast and Intercession Model (Daniel 10:1–14)</h4>
+<p>Daniel's twenty-one day fast produced one of the most dramatic prophetic encounters in the Old Testament — and revealed the reality of spiritual warfare at the territorial level. The Daniel model of strategic intercession includes: extended fasting (not as a means of manipulating God but as an intensification of spiritual focus), sustained prayer over a specific matter (Daniel continued until the breakthrough came), spiritual tenacity in the face of invisible opposition (the prince of Persia delayed the answer for twenty-one days), and the expectation of angelic intervention in response to persistent prayer.</p>
+
+<div class="sage-box">
+  <span class="lbl">The Minister's 21-Day Intercession Plan</span>
+  <p>Once per year — and in every major spiritual battle — deploy a structured 21-day period of intensified prayer and fasting. Week 1: Personal holiness and consecration — deep examination, repentance, and re-consecration. Week 2: The Church — pray systematically for every leader, every member, every ministry, and every unresolved spiritual challenge in the community. Week 3: The Territory — pray for your city, nation, and the unreached peoples you carry. Document what God says. Test it against Scripture. Act on it with apostolic authority.</p>
+</div>
+
+<h4>The Isaiah 62 Watchman Intercession</h4>
+<div class="scr">
+  <p>On your walls, O Jerusalem, I have set watchmen; all the day and all the night they shall never be silent. You who put the Lord in remembrance, take no rest, and give Him no rest until He establishes Jerusalem and makes it a praise in the earth.</p>
+  <cite>Isaiah 62:6–7 (ESV)</cite>
+</div>
+<p>Watchman intercession involves: taking a specific assignment for your territory (your city, your neighborhood, your nation), maintaining sustained, non-occasional prayer coverage for that territory, declaring God's promises over it, and refusing to rest until what God has promised is manifested. This is not passive waiting — it is aggressive, faith-filled, Scripture-based declaration that holds God to His own word.</p>
+
+<h4>The Warfare Declaration Model (Ephesians 6)</h4>
+<p>Spiritual warfare prayer is not about screaming at demons — it is about asserting the victory of Christ over every spiritual force that opposes the advancement of His Kingdom. The following declaration is designed for daily use as part of the minister's morning armor prayer:</p>
+
+<div class="prayer-card">
+  <h5>Daily Warfare Declaration</h5>
+  <p class="prayer-body">In the name of Jesus Christ of Nazareth — the Risen Lord who has been given all authority in heaven and on earth — I declare that this day belongs to God. I stand in the victory of Calvary where Jesus Christ disarmed all principalities and powers, making a public spectacle of them and triumphing over them in the cross (Colossians 2:15).<br><br>
+  I bind every spirit of deception, division, fear, poverty, witchcraft, false religion, and spiritual blindness that has been assigned against my life, my family, my church, and my city. I bind them in the name of Jesus and command them to yield to the authority of the Son of God.<br><br>
+  I loose the Spirit of God into every situation I will face today. I loose clarity, wisdom, anointing, divine appointments, open doors, and the protective angels of God around my household and congregation.<br><br>
+  I declare that the gates of hell shall not prevail against the Church that Jesus is building through me (Matthew 16:18). I declare that no weapon formed against me shall prosper (Isaiah 54:17). I declare that greater is He who is in me than he who is in the world (1 John 4:4).<br><br>
+  This day — and every day — I serve a King who has already won the war. I go out in His authority, in His name, and for His glory alone. Amen.</p>
+  <p class="prayer-ref">Luke 10:19 · Colossians 2:14–15 · Matthew 16:18–19 · Isaiah 54:17</p>
+</div>
+
+<h3>Intercession for Specific Ministry Situations</h3>
+<table>
+<thead><tr><th>Situation</th><th>Prayer Focus</th><th>Key Scripture</th><th>Frequency</th></tr></thead>
+<tbody>
+<tr><td>A member in medical crisis</td><td>Healing in the atonement; God's sovereign purpose; comfort for the family; miraculous intervention; grace to endure if healing is delayed</td><td>James 5:14–15; Isaiah 53:5; Romans 8:28; 2 Corinthians 1:3–5</td><td>Daily by name until resolution</td></tr>
+<tr><td>A prodigal in the congregation</td><td>The drawing work of the Spirit; removal of spiritual blindness; faithful family members sustained in hope; divine appointments with the Gospel</td><td>Luke 15:20; John 6:44; 2 Corinthians 4:4; Romans 10:1</td><td>Weekly by name; include family in prayer list</td></tr>
+<tr><td>A conflict between leaders</td><td>The spirit of wisdom and humility for both parties; clarity about truth; reconciliation without the silencing of necessary truth; protection of the congregation from collateral damage</td><td>Matthew 5:9; Ephesians 4:3; Philippians 2:1–4; James 3:17–18</td><td>Daily during the conflict; include in fasting if it escalates</td></tr>
+<tr><td>A false teacher entering the community</td><td>Spiritual discernment for leaders and congregation; protection of the vulnerable; God's judgment on the deception; an open door for the truth to prevail</td><td>Acts 20:28–31; 2 Timothy 4:3–4; 1 John 4:1–4; Titus 1:9</td><td>Immediately and sustained</td></tr>
+<tr><td>A breakthrough in evangelism</td><td>The Spirit's preparation of hearts; boldness for witnesses; removal of spiritual blindness; divine appointments and open doors; harvest laborers</td><td>Matthew 9:37–38; Acts 4:29–31; 2 Corinthians 4:4; Colossians 4:2–4</td><td>Weekly in corporate prayer; daily in personal intercession</td></tr>
+<tr><td>Financial provision for ministry</td><td>God as the ultimate provider; specific provision for specific needs; the raising of generous givers; freedom from anxiety; wisdom in stewardship</td><td>Philippians 4:19; Malachi 3:10; Luke 6:38; 2 Corinthians 9:6–11</td><td>Regular; include in congregational prayer</td></tr>
+<tr><td>City or national crisis</td><td>God's intervention; righteous leaders raised up; the Church's prophetic voice; revival; specific protection for the vulnerable; turning the hearts of authorities</td><td>2 Chronicles 7:14; 1 Timothy 2:1–2; Jeremiah 29:7; Isaiah 62:6–7</td><td>Immediately and for the duration of the crisis</td></tr>
+</tbody>
+</table>
+
+</div><!-- end wrap -->
+
+<!-- ══════════ COVER 3 — COMPLETION PORTFOLIO ══════════ -->
+<div class="cover bg3" id="portfolio" style="margin-top:40px;">
+  <p class="c-label">Boyon Leadership Academy University — Final Document</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">🏆</div>
+  <h1>Seminary Completion<br><em>Portfolio</em></h1>
+  <p class="c-desc">The Minister's Complete Personal Portfolio — Documenting the Journey, the Learning, the Commitments, and the Vision of Every Seminary Graduate of the Fivefold Ministry Seminary</p>
+  <div class="c-rule"></div>
+  <div class="c-meta">To be completed, signed, and presented at the Graduation and Ordination Ceremony</div>
+</div>
+
+<div class="wrap">
+
+<div class="sh">
+  <p class="sh-label">Completion Portfolio</p>
+  <h2>The Graduate's Personal Ministry Portfolio</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">This portfolio is your personal testimony of the seminary journey — what you believed when you began, what changed, what you now carry into your ministry, and what you commit before God and this community to be and do. It is not a test to pass but a covenant to make. Keep it. Revisit it. Let it hold you accountable to the minister God is calling you to be.</p>
+</div>
+
+<!-- PORTFOLIO SECTION 1 -->
+<div class="portfolio-section">
+  <div class="ps-header">
+    <div class="ps-title">Section 1 — My Testimony and Calling</div>
+    <div class="ps-status">Personal Narrative</div>
+  </div>
+  <p class="ps-desc">Write your full testimony of calling to ministry — how God captured you, what the call looked and felt like, how it was confirmed, and what you believe God has assigned you to accomplish in your generation.</p>
+  <ul class="ps-checklist">
+    <li><div class="check-box"></div>My conversion testimony — when, where, and how I came to faith in Jesus Christ</li>
+    <li><div class="check-box"></div>My calling testimony — the specific experience(s) through which God called me to ministry</li>
+    <li><div class="check-box"></div>My primary fivefold calling — which office I believe I carry and the evidence that supports it</li>
+    <li><div class="check-box"></div>The key spiritual fathers and mothers who have shaped my ministry calling</li>
+    <li><div class="check-box"></div>The defining challenges I have faced in answering my calling, and how God has used them</li>
+  </ul>
+  <div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+</div>
+
+<!-- PORTFOLIO SECTION 2 -->
+<div class="portfolio-section">
+  <div class="ps-header">
+    <div class="ps-title">Section 2 — Theological Formation Statement</div>
+    <div class="ps-status">Doctrinal Confession</div>
+  </div>
+  <p class="ps-desc">Write a personal theological statement — not a recitation of the seminary's doctrinal statement, but your own articulation of the convictions that now define your ministry. This should be 500–800 words covering your core theological commitments.</p>
+  <ul class="ps-checklist">
+    <li><div class="check-box"></div>My understanding of Scripture — its nature, authority, and role in my ministry</li>
+    <li><div class="check-box"></div>My understanding of God — particularly the Trinity and its implications</li>
+    <li><div class="check-box"></div>My understanding of Christ — His person, work, and present ministry</li>
+    <li><div class="check-box"></div>My understanding of the Holy Spirit — His person and the Pentecostal distinctives I affirm</li>
+    <li><div class="check-box"></div>My understanding of salvation — the full scope of the Gospel I preach</li>
+    <li><div class="check-box"></div>My eschatological framework — what I believe about last things and how it shapes my urgency</li>
+    <li><div class="check-box"></div>The doctrinal conviction that has been most significantly deepened by this seminary training</li>
+  </ul>
+  <div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+</div>
+
+<!-- PORTFOLIO SECTION 3 -->
+<div class="portfolio-section">
+  <div class="ps-header">
+    <div class="ps-title">Section 3 — Ministry Vision and Strategy</div>
+    <div class="ps-status">Strategic Planning</div>
+  </div>
+  <p class="ps-desc">Document your complete ministry vision — what you are building, for whom, with what strategy, and toward what Kingdom goal. This section should be specific enough to function as a ministry plan, not just a statement of aspiration.</p>
+  <ul class="ps-checklist">
+    <li><div class="check-box"></div>My mission statement — one sentence summarizing what I exist to do and for whom</li>
+    <li><div class="check-box"></div>My five-year vision — specific, measurable, Spirit-informed expectation</li>
+    <li><div class="check-box"></div>My target community — who specifically I am called to reach</li>
+    <li><div class="check-box"></div>My primary ministry strategy — how I will pursue the mission</li>
+    <li><div class="check-box"></div>My leadership development plan — who I am investing in and how</li>
+    <li><div class="check-box"></div>My missions and evangelism commitment — how my ministry engages the unreached</li>
+    <li><div class="check-box"></div>My accountability structure — who covers me and how they do it</li>
+  </ul>
+  <div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+</div>
+
+<!-- PORTFOLIO SECTION 4 -->
+<div class="portfolio-section">
+  <div class="ps-header">
+    <div class="ps-title">Section 4 — Personal Formation and Character Commitments</div>
+    <div class="ps-status">Ethical Covenant</div>
+  </div>
+  <p class="ps-desc">Document your personal formation commitments — the specific disciplines, accountability structures, and character commitments that will govern your interior life and public conduct throughout your ministry.</p>
+  <ul class="ps-checklist">
+    <li><div class="check-box"></div>My Rule of Life — daily, weekly, monthly, and annual spiritual rhythms</li>
+    <li><div class="check-box"></div>My accountability structure — specific names and how accountability functions</li>
+    <li><div class="check-box"></div>My financial integrity commitments — including oversight and transparency</li>
+    <li><div class="check-box"></div>My sexual integrity safeguards — specific boundaries and protective practices</li>
+    <li><div class="check-box"></div>My family investment commitments — how I will prioritize my marriage and children</li>
+    <li><div class="check-box"></div>My continuing education plan — what I will study and how I will keep growing</li>
+    <li><div class="check-box"></div>The two character areas I have identified as most needing development — and my specific plan for each</li>
+  </ul>
+  <div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+</div>
+
+<!-- PORTFOLIO SECTION 5 -->
+<div class="portfolio-section">
+  <div class="ps-header">
+    <div class="ps-title">Section 5 — Capstone Essay</div>
+    <div class="ps-status">1,500 Words Minimum</div>
+  </div>
+  <p class="ps-desc">Write the Capstone Essay for the seminary — a comprehensive, integrated reflection on your entire training journey. This is the essay that demonstrates theological depth, personal transformation, and missional vision. It is your most important piece of writing in this programme.</p>
+  <ul class="ps-checklist">
+    <li><div class="check-box"></div>What I believed when I began this seminary and what I believe now — what changed and what was confirmed</li>
+    <li><div class="check-box"></div>The theological insight that has most transformed my understanding of ministry</li>
+    <li><div class="check-box"></div>The historical lesson that has most shaped my sense of calling and heritage</li>
+    <li><div class="check-box"></div>The character challenge that has been most personally confronting — and what I am doing about it</li>
+    <li><div class="check-box"></div>My integrated ministry vision — how theology, calling, strategy, and ethics converge in what I am building</li>
+    <li><div class="check-box"></div>The minister I intend to be — not in aspiration only but in specific, committed intention</li>
+    <li><div class="check-box"></div>A word to the next generation of ministers who will sit where I have sat</li>
+  </ul>
+  <div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+</div>
+
+<!-- PORTFOLIO SECTION 6 — FINAL SIGNATURES -->
+<div class="portfolio-section" style="background:var(--parchment);">
+  <div class="ps-header">
+    <div class="ps-title">Section 6 — Completion Signatures and Attestation</div>
+    <div class="ps-status">Official Record</div>
+  </div>
+  <p class="ps-desc">This portfolio is complete and submitted as the official record of the seminary journey of the person named below. It is hereby attested by the seminary faculty, the ordaining apostolic leader, and the graduate themselves.</p>
+
+  <div style="margin-top:20px;">
+    <div style="background:white;border:1px solid #D4C4A0;border-left:4px solid var(--gold);padding:20px 26px;margin-bottom:14px;border-radius:0 5px 5px 0;">
+      <p style="font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);font-weight:700;margin-bottom:10px;">Graduate's Declaration</p>
+      <p style="font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);line-height:1.9;">I, the undersigned, declare that this portfolio is my own work, representing my genuine theological convictions, authentic personal formation commitments, and honest strategic vision. I present it as the culminating document of my seminary training, with the full intention of living out its commitments to the best of my ability and God's grace, for the glory of Jesus Christ and the advancement of His Kingdom.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px;">
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Graduate Full Name</p></div>
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Fivefold Calling / Ministry Office</p></div>
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Signature of Graduate</p></div>
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Date of Submission</p></div>
+      </div>
+    </div>
+
+    <div style="background:white;border:1px solid #D4C4A0;border-left:4px solid var(--navy);padding:20px 26px;margin-bottom:14px;border-radius:0 5px 5px 0;">
+      <p style="font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);font-weight:700;margin-bottom:10px;">Seminary Director's Attestation</p>
+      <p style="font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);line-height:1.9;">I hereby attest that the above-named graduate has satisfactorily completed all requirements of the Boyon Leadership Academy University Fivefold Ministry Seminary — including all course examinations, workbook submissions, practical ministry requirements, and this Completion Portfolio. I commend them as theologically prepared, personally accountable, and spiritually equipped for the fivefold ministry office to which they have been called.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px;">
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Seminary Director Signature</p></div>
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Date</p></div>
+      </div>
+    </div>
+
+    <div style="background:white;border:1px solid #D4C4A0;border-left:4px solid var(--crimson);padding:20px 26px;margin-bottom:14px;border-radius:0 5px 5px 0;">
+      <p style="font-family:'Playfair Display',serif;font-size:16px;color:var(--crimson);font-weight:700;margin-bottom:10px;">Apostolic Covering Endorsement</p>
+      <p style="font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);line-height:1.9;">I, as the apostolic covering of this minister, hereby endorse their seminary completion portfolio and affirm my ongoing responsibility for their doctrinal oversight, pastoral accountability, and apostolic protection. I release them into their ministerial assignment with blessing, authority, and the assurance of my continuing spiritual investment.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px;">
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Apostolic Leader Signature</p></div>
+        <div><div style="border-bottom:1px solid var(--ink);min-height:36px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Apostolic Network / Church</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- ══════════════════ FINAL COMMISSIONING PAGE ══════════════════ -->
+<div class="final-page">
+  <div class="fp-seal"></div>
+  <h2>The Seminary Is Complete.<br><em>The Mission Has Begun.</em></h2>
+  <div class="fp-rule"></div>
+  <p class="body">
+    You have completed the most comprehensive ministerial training system ever produced for the Boyon Leadership Academy University Fivefold Ministry Seminary. Across seventeen documents, ten courses, fifty units, one hundred lectures, complete workbooks, a Master Index, a Minister's Complete Handbook, a French companion volume, a Church Constitution, a Doctrinal Statement, a Graduation Programme, a Membership Covenant, a Preaching Excellence Manual, a Spiritual Gifts Assessment, Facilitator Lesson Plans, a Ministry Deployment Guide, a Prayer and Intercession Manual, and this Completion Portfolio — you have been equipped.
+    <br><br>
+    But equipment is only as valuable as its deployment. The tool that is never used rusts. The calling that is never answered fades. The vision that is never pursued remains a dream. Everything in these documents exists for one purpose — to produce ministers who actually go, who actually preach, who actually plant, who actually shepherd, who actually intercede, who actually finish.
+    <br><br>
+    The world is waiting. The unreached are waiting. The lost in your city are waiting. The next generation of ministers who need a father or mother in the faith — they are waiting. The Church of Jesus Christ, called to disciple all nations, needs you. Not the polished version of you. Not the perfect version. The real you — full of the Spirit, grounded in the Word, accountable to community, and utterly surrendered to the One who called you.
+    <br><br>
+    Go. And He goes with you.
+  </p>
+  <p class="verse">"Now to him who is able to do far more abundantly than all that we ask or think, according to the power at work within us — to him be glory in the church and in Christ Jesus throughout all generations, forever and ever. Amen."</p>
+  <span class="ref">Ephesians 3:20–21</span>
+  <p class="footer-meta">Boyon Leadership Academy University · Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal</p>
+</div>
+
+<div class="site-footer">
+  <div class="sf-t">Boyon Leadership Academy University · Fivefold Ministry Seminary — Complete System</div>
+  <p class="sf-v">"He who calls you is faithful — He will surely do it."</p>
+  <div class="sf-r"></div>
+  <p class="sf-m">Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal</p>
+  <p style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.3);margin-top:10px;font-style:italic;">1 Thessalonians 5:24 · Ephesians 4:11–13 · 2 Timothy 4:2 · Matthew 28:18–20 · Ephesians 3:20–21</p>
+</div>
+
+</body>
+</html>

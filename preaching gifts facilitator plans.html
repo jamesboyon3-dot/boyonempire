@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preaching Excellence Manual, Gifts Assessment & Facilitator Plans | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;
+  --navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;
+  --warm:#FDFBF7;--mid:#5A4A3A;--sage:#1E3A2E;--teal:#0A3040;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+
+/* COVERS */
+.cover{min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 45% at 50% 30%,rgba(184,134,11,.18) 0%,transparent 65%);}
+.c-bg1{background:linear-gradient(150deg,#080010 0%,#1A1030 55%,#0A0818 100%);}
+.c-bg2{background:linear-gradient(150deg,#001008 0%,#0A2016 55%,#001010 100%);}
+.c-bg3{background:linear-gradient(150deg,#0A0800 0%,#201400 55%,#100800 100%);}
+.c-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:12px;}
+.c-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto;}
+.c-icon{font-size:52px;position:relative;z-index:1;margin-bottom:16px;opacity:.88;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(30px,4.5vw,58px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:740px;margin-bottom:8px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.c-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.5);max-width:520px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.c-meta{position:absolute;bottom:36px;left:0;right:0;text-align:center;font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);z-index:1;}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(5,0,16,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 30px;}
+.nav-brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:13px 15px 13px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.nav a{font-family:'Crimson Pro',serif;font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:13px 12px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+
+/* WRAP */
+.wrap{max-width:900px;margin:0 auto;padding:0 44px;}
+
+/* SECTION HEADERS */
+.sh{padding:58px 0 6px;}
+.sh-label{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:7px;}
+.sh h2{font-family:'Playfair Display',serif;font-size:clamp(26px,3.5vw,40px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:5px;}
+.sh-rule{width:52px;height:3px;background:var(--crimson);margin:14px 0 20px;}
+.sh-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;max-width:720px;margin-bottom:26px;}
+
+/* TYPOGRAPHY */
+h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--crimson);font-weight:700;margin:34px 0 11px;padding-bottom:6px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:22px 0 7px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:16px 0 5px;}
+p{margin-bottom:13px;font-size:17px;color:#2C2416;line-height:1.9;}
+ul,ol{padding-left:22px;margin-bottom:13px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:3px;}
+ul li::marker{color:var(--gold);}
+
+/* BOXES */
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:18px 26px;margin:20px 0;border-radius:0 5px 5px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:12px;font-family:'Playfair Display',serif;font-size:62px;color:var(--gold-light);opacity:.2;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:15.5px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:4px;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:24px 32px;margin:22px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:20px;top:12px;font-size:40px;color:rgba(184,134,11,.2);}
+.callout .lbl{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:7px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.info{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:16px 22px;margin:18px 0;border-radius:0 5px 5px 0;}
+.info strong{font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);display:block;margin-bottom:4px;}
+.info p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warn{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:16px 22px;margin:18px 0;border-radius:0 5px 5px 0;}
+.warn strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:5px;}
+.warn p{font-size:15.5px;color:#5C1A1A;margin:0;}
+.sage-box{background:linear-gradient(135deg,var(--sage),#0A1E10);color:white;padding:22px 30px;margin:20px 0;border-radius:4px;}
+.sage-box .lbl{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#A0FFB8;display:block;margin-bottom:6px;}
+.sage-box p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.9);line-height:1.8;margin:0;}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin:18px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:11px 15px;text-align:left;font-weight:600;}
+td{padding:9px 15px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+
+/* RUBRIC */
+.rubric-row{background:white;border:1px solid #D4C4A0;border-radius:5px;padding:16px 20px;margin-bottom:10px;}
+.rubric-label{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);font-weight:700;margin-bottom:10px;}
+.rubric-scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;}
+.rubric-item{text-align:center;padding:8px 6px;border:1px solid #D4C4A0;border-radius:4px;background:var(--parchment);}
+.rubric-item .score{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--navy);}
+.rubric-item .desc{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);line-height:1.4;}
+
+/* GIFT ASSESSMENT */
+.gift-section{background:white;border:1px solid #D4C4A0;border-radius:6px;overflow:hidden;margin-bottom:16px;}
+.gs-header{background:var(--navy);padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.gs-icon{width:40px;height:40px;border-radius:50%;background:rgba(184,134,11,.2);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.gs-title{font-family:'Playfair Display',serif;font-size:17px;color:white;font-weight:700;}
+.gs-body{padding:18px 22px;}
+.gs-desc{font-size:15.5px;color:#2C2416;margin-bottom:14px;line-height:1.75;}
+.gs-statements{list-style:none;padding:0;}
+.gs-statements li{display:flex;align-items:flex-start;gap:12px;padding:7px 0;border-bottom:1px dotted #D4C4A055;font-family:'Crimson Pro',serif;font-size:15.5px;color:var(--ink);}
+.gs-statements li:last-child{border-bottom:none;}
+.gs-score{display:flex;gap:6px;flex-shrink:0;margin-top:2px;}
+.score-btn{width:22px;height:22px;border:1px solid #D4C4A0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:11px;color:var(--mid);cursor:pointer;flex-shrink:0;}
+
+/* LESSON PLAN */
+.lesson-plan{background:white;border:1px solid #D4C4A0;border-radius:8px;overflow:hidden;margin-bottom:24px;}
+.lp-header{background:linear-gradient(135deg,var(--navy),#0D1526);padding:20px 28px;}
+.lp-course{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);margin-bottom:4px;}
+.lp-title{font-family:'Playfair Display',serif;font-size:20px;color:white;font-weight:700;}
+.lp-meta{display:flex;gap:20px;margin-top:8px;flex-wrap:wrap;}
+.lp-tag{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);background:rgba(255,255,255,.1);padding:3px 10px;border-radius:20px;}
+.lp-body{padding:22px 28px;}
+.lp-section{margin-bottom:18px;}
+.lp-section-title{font-family:'Playfair Display',serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;padding-bottom:5px;border-bottom:1px solid #E8DCC8;}
+.lp-section p,.lp-section li{font-size:15.5px;}
+.lp-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.lp-box{background:var(--parchment);padding:14px 16px;border-radius:4px;border:1px solid #D4C4A0;}
+.lp-box h5{margin:0 0 6px;font-family:'Playfair Display',serif;font-size:13.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.lp-box p{font-size:15px;margin:0;color:#2C2416;}
+
+/* TWO-COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:16px 18px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 6px;font-family:'Playfair Display',serif;font-size:14px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:14.5px;color:#3A2A18;margin:0;}
+
+/* JOURNAL */
+.wb{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:28px 36px;margin:30px 0;}
+.wb-head{display:flex;align-items:center;gap:11px;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:34px;height:34px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:15px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:11.5px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wq{margin-bottom:16px;}
+.wq p{font-family:'Crimson Pro',serif;font-size:15.5px;color:var(--navy);font-weight:600;margin-bottom:5px;}
+.wl{border-bottom:1px solid #C9A84C55;min-height:30px;margin-bottom:4px;}
+
+/* FOOTER */
+.footer{background:linear-gradient(135deg,var(--navy),#0D1526);padding:46px 60px;text-align:center;margin-top:60px;}
+.ft{font-family:'Playfair Display',serif;font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:9px;}
+.fv{font-family:'Libre Baskerville',serif;font-size:17px;font-style:italic;color:rgba(255,255,255,.65);margin-bottom:7px;}
+.fr{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:12px auto;}
+.fm{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(184,134,11,.55);}
+
+@media(max-width:700px){.two-col,.lp-grid,.rubric-scale{grid-template-columns:1fr 1fr;}.wrap{padding:0 20px;}.cover{padding:50px 24px;}}
+</style>
+</head>
+<body>
+
+<!-- ══════════ COVER 1 — PREACHING MANUAL ══════════ -->
+<div class="cover c-bg1">
+  <p class="c-label">Boyon Leadership Academy University — Homiletics</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">📣</div>
+  <h1>Preaching &amp; Teaching<br><em>Excellence Manual</em></h1>
+  <p class="c-desc">The Complete Art and Science of Spirit-Empowered Preaching — from Exegesis to Delivery, from Text to Transformation, from Pulpit to City</p>
+  <div class="c-rule"></div>
+  <div class="c-meta">Boyon Leadership Academy University · Fivefold Ministry Seminary · Homiletics Track</div>
+</div>
+
+<nav class="nav">
+  <span class="nav-brand">Excellence Manual</span>
+  <a href="#theology-preaching">Theology of Preaching</a>
+  <a href="#sermon-types">Sermon Types</a>
+  <a href="#voice-delivery">Voice & Delivery</a>
+  <a href="#african-preaching">African Tradition</a>
+  <a href="#preaching-rubric">Evaluation Rubric</a>
+  <a href="#gifts-assessment">Gifts Assessment</a>
+  <a href="#lesson-plans">Lesson Plans</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════════════════ PART 1: THEOLOGY OF PREACHING ══════════════════════════ -->
+<div class="sh" id="theology-preaching">
+  <p class="sh-label">Section One</p>
+  <h2>The Theology and Calling of Preaching</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">Before the preacher can say anything about technique, they must settle something about identity. What is preaching? Why does it matter? What happens when a fallible human being stands before a congregation and opens an ancient text? The answer to these questions determines everything else.</p>
+</div>
+
+<h3>1.1 Preaching as Divine Event</h3>
+<p>The Swiss theologian Karl Barth, in his magisterial Church Dogmatics, described authentic preaching as nothing less than the Word of God — when the preacher faithfully proclaims what Scripture says and the Holy Spirit illuminates the hearers, the Word of God is genuinely spoken and genuinely heard. This is a high and terrifying claim. It means that preaching is not primarily a human performance but a divine event in which heaven speaks to earth through the mouth of a consecrated messenger.</p>
+
+<div class="scripture">
+  <p>So faith comes from hearing, and hearing through the word of Christ.</p>
+  <cite>Romans 10:17 (ESV)</cite>
+</div>
+<div class="scripture">
+  <p>For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart.</p>
+  <cite>Hebrews 4:12 (ESV)</cite>
+</div>
+
+<p>Hebrews 4:12 does not say "the word of the preacher" — it says "the word of God." The preacher is the channel through which the living Word reaches living hearers. This understanding produces three things simultaneously: deep humility (the preacher is not the source), confident expectation (the Word will do what it promises), and urgent preparation (a channel must be clean to carry pure water).</p>
+
+<h3>1.2 The Four Imperatives of 2 Timothy 4:2</h3>
+<div class="scripture">
+  <p>Preach the word; be ready in season and out of season; reprove, rebuke, and exhort, with complete patience and teaching.</p>
+  <cite>2 Timothy 4:2 (ESV)</cite>
+</div>
+
+<p>This single verse contains the complete job description of the preacher, organized around four imperatives:</p>
+<ol>
+  <li><strong>"Preach the word"</strong> — The content is fixed: not opinions, not cultural commentary, not motivational speaking, not therapeutic advice, but the Word of God. The preacher who substitutes human wisdom for divine revelation has abandoned the task regardless of how eloquently they speak.</li>
+  <li><strong>"Be ready in season and out of season"</strong> — The preacher must be ready when it is convenient and when it is not. Ready when the congregation is enthusiastic and when they are resistant. Ready when the text is encouraging and when it is demanding. Readiness requires a life of continuous preparation — not frantic last-minute production.</li>
+  <li><strong>"Reprove, rebuke, and exhort"</strong> — Three distinct speech acts, each with its own weight and purpose: reprove (establish the truth that challenges wrong thinking), rebuke (confront wrong behavior with authority), and exhort (encourage toward right living with urgency and compassion). A preacher who only exhorts is an encourager; one who only rebukes is a disciplinarian. The full range is required.</li>
+  <li><strong>"With complete patience and teaching"</strong> — These imperatives are governed by patience (the preacher endures with the slow, the resistant, and the difficult) and teaching (the confrontational dimensions of preaching are always grounded in careful, accurate biblical instruction, never in mere human opinion).</li>
+</ol>
+
+<h3>1.3 The Five Marks of Anointed Preaching</h3>
+<div class="two-col">
+  <div class="card"><h5>Biblical Fidelity</h5><p>The sermon accurately represents what the text actually says — the preacher has done the hard exegetical work and is faithfully communicating the author's intended meaning, not their own agenda dressed in biblical language.</p></div>
+  <div class="card"><h5>Christological Centrality</h5><p>Every sermon, from every part of Scripture, finds its ultimate meaning in the person and work of Jesus Christ. The preacher who never gets to Jesus in any sermon has not yet finished interpreting the text.</p></div>
+  <div class="card"><h5>Holy Spirit Dependence</h5><p>The preacher has prayed over the sermon more than they have polished it. They enter the pulpit with genuine expectation of the Spirit's movement — holding the outline loosely enough to respond when God decides to preach through them rather than with them.</p></div>
+  <div class="card"><h5>Congregational Love</h5><p>The preacher loves the people they are addressing. The best preaching comes not from the preacher who has the most impressive technique but from the one who so deeply loves their congregation that every word is chosen with their specific situation, struggles, and needs in mind.</p></div>
+  <div class="card"><h5>Personal Authenticity</h5><p>The preacher is preaching what God has first preached to them. They are not delivering someone else's spiritual experience or recycling another's insights — they are sharing the overflow of a genuine, personal encounter with the living God through the text being proclaimed.</p></div>
+  <div class="card"><h5>Eternal Urgency</h5><p>The preacher preaches as though the eternity of the hearers depends on what is said — because it does. Richard Baxter's dictum: "Preach as a dying man to dying men." This urgency is not manufactured anxiety but the natural consequence of genuinely believing that heaven and hell are real and that the Gospel is the only bridge between them.</p></div>
+</div>
+
+<!-- ══════════════════════════ PART 2: SERMON TYPES ══════════════════════════ -->
+<div class="sh" id="sermon-types">
+  <p class="sh-label">Section Two</p>
+  <h2>Sermon Types and Their Appropriate Uses</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">Not every text calls for the same sermon form. The skilled preacher has a full repertoire of sermon structures and knows how to match the form to the text, the occasion, and the congregation's needs.</p>
+</div>
+
+<h3>2.1 The Expository Sermon — The Gold Standard</h3>
+<p>An expository sermon is one in which the structure, content, and application arise from and are controlled by a specific biblical text or passage. It is not a running commentary on a text (though verse-by-verse exposition is a legitimate and valuable form). It is a focused, unified message in which the Big Idea of the sermon is the Big Idea of the text.</p>
+
+<div class="info">
+  <strong>Why Expository Preaching Produces the Healthiest Congregations</strong>
+  <p>Churches fed primarily on topical preaching develop theologically thin congregations whose faith is built on what the pastor finds interesting rather than on the full counsel of God. Expository preaching systematically covers difficult passages, corrects misunderstandings, and prevents the preacher from avoiding challenging texts. Churches that hear the full Bible preached faithfully over years produce mature, biblically literate disciples who can withstand false teaching and theological challenge.</p>
+</div>
+
+<h3>2.2 Complete Sermon Type Reference</h3>
+<table>
+<thead><tr><th>Type</th><th>Definition</th><th>Strengths</th><th>Best Used For</th><th>Watch Out For</th></tr></thead>
+<tbody>
+<tr><td><strong>Expository</strong></td><td>One text drives the entire sermon's structure, content, and application</td><td>Feeds deeply; produces biblical literacy; prevents cherry-picking; covers all of Scripture systematically</td><td>Regular weekly preaching; book series; doctrinal formation; discipleship</td><td>Can become academic lecture without application and illustration</td></tr>
+<tr><td><strong>Textual</strong></td><td>A specific short text (1–3 verses) is the launch point; the sermon develops its themes in depth</td><td>Focused; memorable; can go very deep into a single concept</td><td>Special services; evangelism; key doctrinal moments</td><td>Can over-impose on the text if not careful about context</td></tr>
+<tr><td><strong>Topical</strong></td><td>A specific topic is addressed by gathering multiple relevant texts around a theme</td><td>Addresses felt needs directly; flexible; can be highly practical</td><td>Thematic series; felt-need topics; apologetics; seasonal messages</td><td>Easy to proof-text; can use Scripture out of context; preacher drives rather than the text</td></tr>
+<tr><td><strong>Narrative</strong></td><td>A biblical story is retold with theological precision and contemporary application woven through</td><td>Highly engaging; memorable; connects emotionally; bridges to oral cultures</td><td>Evangelism; children; cross-cultural contexts; re-engaging lapsed attendees</td><td>Can become entertainment without transforming challenge; easy to over-dramatize</td></tr>
+<tr><td><strong>Biographical</strong></td><td>The life of a biblical character is examined as the vehicle for theological and practical truth</td><td>Concrete; relatable; shows faith as lived experience</td><td>Character formation series; youth ministry; leadership training</td><td>Can become moralistic ("be like Joseph") without pointing to Christ as the true fulfillment</td></tr>
+<tr><td><strong>Doctrinal</strong></td><td>A specific theological doctrine is taught systematically using multiple texts</td><td>Builds theological foundations; addresses misunderstanding; produces doctrinal clarity</td><td>New members; teaching series; responding to theological challenges</td><td>Can be abstract and disconnected from lived experience; needs heavy illustration and application</td></tr>
+</tbody>
+</table>
+
+<!-- ══════════════════════════ PART 3: VOICE AND DELIVERY ══════════════════════════ -->
+<div class="sh" id="voice-delivery">
+  <p class="sh-label">Section Three</p>
+  <h2>Voice, Delivery, and Physical Presence</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">The vessel shapes how the message is received. A preacher with excellent biblical content but poor delivery loses a significant portion of their potential impact. Voice, pace, pause, volume, posture, and physical presence are all communicative elements that either amplify or undermine the message.</p>
+</div>
+
+<h3>3.1 The Voice as Instrument</h3>
+<p>The preacher's voice is their primary instrument — like a musician, they must understand it, develop it, and deploy it with intentionality. Most preachers never receive formal voice training and consequently preach in monotone, rush past important content, or develop habits that undermine their effectiveness.</p>
+
+<h4>The Four Variables of Vocal Delivery</h4>
+<ol>
+  <li><strong>Volume:</strong> Varying volume is one of the most powerful tools available to the preacher. A sudden drop to near-silence creates more attention than a sustained shout. The preacher who preaches at maximum volume throughout loses the ability to use volume for emphasis. Use your full dynamic range — from intimate near-whisper to commanding proclamation.</li>
+  <li><strong>Pace:</strong> Most preachers speak too fast. The average conversational speech rate is 130–150 words per minute. Effective public speaking generally slows to 110–130 words per minute, with further slowing at key points. Practice reading your sermon aloud at the pace you intend to preach it — it should feel slower than normal conversation.</li>
+  <li><strong>Pitch:</strong> Varying the pitch of your voice — higher for excitement, lower for gravity and weight — communicates emotional content and prevents monotone delivery. A statement delivered at a lower pitch carries more authority; a question delivered with rising pitch communicates genuine inquiry.</li>
+  <li><strong>Pause:</strong> The pause is perhaps the most underused tool in preaching. A 3–5 second pause after a key point allows the truth to land, gives the congregation time to process, and communicates that what was just said deserves reflection. Most preachers are afraid of silence and fill it reflexively. Learn to be comfortable with intentional silence.</li>
+</ol>
+
+<h3>3.2 Physical Presence and Non-Verbal Communication</h3>
+<p>Research consistently shows that non-verbal communication carries more weight than verbal content in face-to-face communication. The preacher who says "Jesus loves you" with crossed arms, averted eyes, and a flat affect will be believed less than the one who says the same words with open posture, direct eye contact, and genuine warmth. The preacher's body must reinforce, not contradict, the message.</p>
+
+<div class="two-col">
+  <div class="card"><h5>Eye Contact</h5><p>Preach to people, not to your notes. True eye contact — not the mechanical "scan the room" technique, but genuine individual connection — communicates conviction, authenticity, and care. Your notes are a scaffold, not a script. Know your sermon well enough to look at your congregation 80% of the time.</p></div>
+  <div class="card"><h5>Posture and Movement</h5><p>Stand tall — slouching communicates uncertainty. Move with purpose — pacing nervously undermines authority. Use purposeful movement to mark transitions (moving to a different position signals a new point) and to close the distance with the congregation for moments of intimacy and directness.</p></div>
+  <div class="card"><h5>Gestures</h5><p>Natural, appropriate gestures amplify verbal content. Practiced, artificial gestures distract. The goal is to remove barriers between the preacher and the congregation — to preach with the whole person, not just the voice. Record yourself and evaluate whether your gestures enhance or distract.</p></div>
+  <div class="card"><h5>Facial Expression</h5><p>Your face is preaching before you open your mouth. A preacher with a joyful, engaged, warmly attentive expression creates openness in the congregation. A preacher who looks bored, anxious, or severe closes the congregation before the first word. Practice preaching with a mirror — not to manufacture expression but to eliminate unintended ones.</p></div>
+</div>
+
+<!-- ══════════════════════════ PART 4: AFRICAN PREACHING TRADITION ══════════════════════════ -->
+<div class="sh" id="african-preaching">
+  <p class="sh-label">Section Four</p>
+  <h2>The African Oral Tradition and Homiletical Excellence</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">The African preaching tradition is not a deviation from proper homiletics — it is often a recovery of it. The oral, participatory, narrative, rhythmic, and communal dimensions of African communication are frequently more consistent with the biblical text's own communicative strategies than the formal academic lecture of Western homiletics.</p>
+</div>
+
+<h3>4.1 The Genius of African Preaching</h3>
+<p>The great African preachers — from the church fathers of North Africa through the revival preachers of East Africa to the contemporary apostolic voices of West Africa — have consistently displayed communicative gifts that Western homiletics has often suppressed:</p>
+
+<ul>
+  <li><strong>Call and response:</strong> The congregation's active participation in the sermon — through verbal affirmations, responsive phrases, and audible engagement — is not a distraction from the message but a form of it. The congregation co-creates the sermon event with the preacher, producing a corporate act of proclamation rather than a passive lecture reception.</li>
+  <li><strong>Narrative as primary vehicle:</strong> African communication historically privileges story over proposition, narrative over argument. This is not primitive — it is profoundly consistent with the Bible's own primary literary genre (narrative is the largest single genre in Scripture). The African preacher who tells the story with theological precision is doing something the Western academic tradition has often had to relearn.</li>
+  <li><strong>Rhythmic repetition:</strong> The use of repeated phrases, cadences, and refrains — building toward a climax through rhythmic accumulation — is a mnemonic and liturgical device of great power. The congregation leaves with the refrain lodged in their memory, carrying the sermon's central truth into the week.</li>
+  <li><strong>Embodied delivery:</strong> Movement, physical expressiveness, and the full engagement of the preacher's body communicates that the Gospel is not merely an idea but a living reality that has transformed the one proclaiming it.</li>
+  <li><strong>Communal imagination:</strong> The African preacher draws on shared cultural memory, proverbs, and communal experience in ways that connect the ancient text to the living community in an immediate and powerful way.</li>
+</ul>
+
+<div class="sage-box">
+  <span class="lbl">The Integration for the African Minister</span>
+  <p>The great African minister of the 21st century integrates: deep biblical content (the Reformation's contribution — serious exegesis, doctrinal precision, textual fidelity), passionate Spirit-empowered proclamation (the Pentecostal contribution — anointing, expectation, supernatural power), and the communal oral dynamism of African communication culture (the indigenous contribution — story, rhythm, participation, proverb). This integration produces something extraordinary — and it is precisely what God has placed in the African church as its unique contribution to global Christianity.</p>
+</div>
+
+<h3>4.2 Preaching in Cross-Cultural Contexts</h3>
+<p>The African minister increasingly preaches in cross-cultural contexts — urban churches with multiple linguistic and ethnic backgrounds, international gatherings, and diaspora communities. Key principles for cross-cultural preaching:</p>
+<ul>
+  <li>Use illustrations that are accessible across cultural backgrounds — avoid exclusively local references in a multicultural gathering</li>
+  <li>Acknowledge cultural diversity without making it the sermon's primary focus — the text is the common ground</li>
+  <li>Be sensitive to cultural differences in communication style — direct confrontation that is normal in some cultures may feel aggressive in others</li>
+  <li>Use translation-friendly language and structure — if simultaneous interpretation is being provided, shorter, clearer sentences aid the interpreter without dumbing down the content</li>
+  <li>Stories of individuals from the receiving culture's background create immediate connection and demonstrate that the Gospel is not culturally foreign</li>
+</ul>
+
+<!-- ══════════════════════════ PART 5: PREACHING EVALUATION RUBRIC ══════════════════════════ -->
+<div class="sh" id="preaching-rubric">
+  <p class="sh-label">Section Five</p>
+  <h2>The Complete Preaching Evaluation Rubric</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">This rubric is used by faculty evaluators when observing student sermons, and by students for self-evaluation. Rate each dimension on a scale of 1–5. A total score of 70/100 represents satisfactory competency; 85/100 represents excellent; 95+/100 represents exceptional.</p>
+</div>
+
+<h3>5.1 Rubric — Biblical Content (30 points)</h3>
+
+<div class="rubric-row">
+  <div class="rubric-label">A. Exegetical Accuracy (10 pts) — Does the sermon faithfully represent what the text actually says and means?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">Text is misrepresented or used as pretext; eisegesis evident</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Text is correctly interpreted but with significant gaps in understanding</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Text is correctly and clearly interpreted; context is respected</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Exegetically precise; original language noted; context fully integrated</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div class="rubric-row">
+  <div class="rubric-label">B. Canonical Integration (10 pts) — Does the sermon connect the text to the broader biblical narrative and ultimately to Christ?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">No connection to broader Scripture or to Christ; isolated text treatment</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Some connection to related texts but canonical context under-developed</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Good use of cross-references; Christ clearly present in the sermon</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Masterful canonical integration; the text's place in redemptive history illuminated</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div class="rubric-row">
+  <div class="rubric-label">C. Doctrinal Soundness (10 pts) — Is the theological content of the sermon accurate and consistent with the Church's confessional heritage?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">Theological errors present; doctrine misrepresented or distorted</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Theologically sound but superficial; key doctrinal dimensions not developed</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Theologically solid and carefully expressed</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Doctrinally rich; engages the depth of the text's theological contribution</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<h3>5.2 Rubric — Structure and Communication (30 points)</h3>
+
+<div class="rubric-row">
+  <div class="rubric-label">D. Unity and Focus (10 pts) — Does the sermon have one clear Big Idea to which all parts contribute?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">No clear central idea; multiple competing themes; congregation cannot summarize the sermon</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">A central idea is present but not consistently maintained throughout</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Clear Big Idea that the sermon consistently develops</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Crystalline unity; every element serves the central idea; memorable proposition</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div class="rubric-row">
+  <div class="rubric-label">E. Illustration and Engagement (10 pts) — Are illustrations used effectively to illuminate truth and maintain engagement?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">No illustrations; or illustrations that distract, confuse, or undermine the message</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Some effective illustrations but inconsistently deployed</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Well-chosen illustrations that genuinely illuminate key points</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Masterful illustrative use; stories remembered; truth embodied in concrete image</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div class="rubric-row">
+  <div class="rubric-label">F. Application (10 pts) — Does the sermon make specific, concrete, actionable demands on the congregation?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">No application; or application so vague as to be meaningless ("trust God more")</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Application present but general; not specific to the congregation's actual situation</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Specific, relevant application arising naturally from the text</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Highly specific, pastoral, and courageous application; congregation knows exactly what to do</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<h3>5.3 Rubric — Delivery and Anointing (40 points)</h3>
+
+<div class="rubric-row">
+  <div class="rubric-label">G. Vocal Delivery (10 pts) — Voice variation, pace, pause, clarity, and projection</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">Monotone, too fast, inaudible, or vocal habits that significantly distract</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Generally clear with some intentional variation</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Good variation; effective use of pause; clear and well-projected</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Voice used as masterful instrument; every pause and inflection serves the message</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div class="rubric-row">
+  <div class="rubric-label">H. Physical Presence (10 pts) — Eye contact, posture, movement, gesture, and facial expression</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">Primarily reading notes; closed posture; minimal eye contact; distracting mannerisms</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Adequate presence with frequent note dependence; some effective eye contact</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Confident presence; good eye contact; purposeful movement</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Preaches to the people, not the notes; full physical engagement; commanding yet approachable</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div class="rubric-row">
+  <div class="rubric-label">I. Passion and Authenticity (10 pts) — Does the preacher genuinely believe what they are saying? Is the message coming from their heart?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">Flat affect; disconnected from the content; feels performed rather than lived</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Genuine but inconsistent passion; some moments of authentic engagement</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Consistently genuine; clearly believes the message; congregation feels the preacher's conviction</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Burning conviction; preaching what God has first preached to them; unmistakably authentic</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div class="rubric-row">
+  <div class="rubric-label">J. Spiritual Anointing and Fruit (10 pts) — Is there evidence of the Holy Spirit's specific movement through this sermon?</div>
+  <div class="rubric-scale">
+    <div class="rubric-item"><div class="score">1–2</div><div class="desc">No apparent Spirit movement; feels like information transfer only</div></div>
+    <div class="rubric-item"><div class="score">3</div><div class="desc">Some moments of Spirit movement; limited observable fruit</div></div>
+    <div class="rubric-item"><div class="score">4</div><div class="desc">Clear anointing evident; congregation visibly moved; fruit observed</div></div>
+    <div class="rubric-item"><div class="score">5</div><div class="desc">Extraordinary anointing; the congregation has encountered God, not just heard information</div></div>
+    <div class="rubric-item"><div class="score">Score</div><div class="desc">____ / 10</div></div>
+  </div>
+</div>
+
+<div style="background:white;border:2px solid var(--gold);border-radius:6px;padding:20px 26px;margin:20px 0;text-align:center;">
+  <p style="font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin-bottom:8px;">TOTAL SCORE: _____ / 100</p>
+  <p style="font-family:'Crimson Pro',serif;font-size:14px;color:var(--mid);margin:0;">70–79 = Satisfactory Competency · 80–89 = Good · 90–94 = Excellent · 95+ = Exceptional</p>
+  <div style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+    <div><div style="border-bottom:1px solid var(--ink);min-height:32px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Evaluator</p></div>
+    <div><div style="border-bottom:1px solid var(--ink);min-height:32px;margin-bottom:5px;"></div><p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;">Date · Sermon Text</p></div>
+  </div>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- ══════════ COVER 2 — GIFTS ASSESSMENT ══════════ -->
+<div class="cover c-bg2" id="gifts-assessment" style="margin-top:40px;">
+  <p class="c-label">Boyon Leadership Academy University — Spiritual Formation</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">🎁</div>
+  <h1>Complete Spiritual<br><em>Gifts Assessment</em></h1>
+  <p class="c-desc">A Comprehensive, Biblically Grounded Tool for Identifying, Confirming, and Deploying Spiritual Gifts in the Life and Ministry of Every Believer</p>
+  <div class="c-rule"></div>
+  <div class="c-meta">Based on 1 Corinthians 12, Romans 12, and Ephesians 4 · Boyon Leadership Academy University</div>
+</div>
+
+<div class="wrap">
+<div class="sh">
+  <p class="sh-label">Gifts Assessment Introduction</p>
+  <h2>Understanding Your Spiritual Gifts Profile</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">Spiritual gifts are not personal achievements or natural talents — they are grace-empowered abilities given by the Holy Spirit for the purpose of serving others and building the Body of Christ. This assessment helps you identify the gifts most active in your life, confirm them through reflection and community, and deploy them for maximum Kingdom impact.</p>
+</div>
+
+<h3>Instructions</h3>
+<p>For each statement below, rate your experience on a scale of 1–5: <strong>1</strong> = Never or almost never, <strong>2</strong> = Rarely, <strong>3</strong> = Sometimes, <strong>4</strong> = Often, <strong>5</strong> = Consistently and frequently. Answer honestly based on actual experience, not wishful thinking. After completing all sections, add your scores for each gift and review the interpretation guide.</p>
+
+<div class="gift-section">
+  <div class="gs-header">
+    <div class="gs-icon">⚓</div>
+    <div class="gs-title">Apostolic Gift (Ephesians 4:11; 1 Corinthians 12:28)</div>
+  </div>
+  <div class="gs-body">
+    <p class="gs-desc">The apostolic gift involves pioneering new ministry, establishing churches and ministries, providing translocal oversight, and building foundational structures. Apostolic people are visionary, pioneering, and carry authority that produces lasting fruit across multiple communities.</p>
+    <ul class="gs-statements">
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I feel a strong pull toward establishing new churches, ministries, or outreach efforts in places where they do not yet exist</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I am comfortable going into unfamiliar territory — spiritually, geographically, or culturally — to advance the Gospel</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>Other leaders seek my input and covering — I carry a recognized authority that extends beyond my local church</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I think strategically about the big picture of the Kingdom, not just the immediate needs of my local congregation</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I have a track record of raising up and releasing leaders who go on to establish their own fruitful ministries</li>
+    </ul>
+    <p style="font-family:'Crimson Pro',serif;font-size:14px;color:var(--gold);margin:10px 0 0;font-style:italic;">Apostolic Score: _____ / 25</p>
+  </div>
+</div>
+
+<div class="gift-section">
+  <div class="gs-header" style="background:linear-gradient(135deg,#2A1A00,#1A1000);">
+    <div class="gs-icon">🔥</div>
+    <div class="gs-title">Prophetic Gift (Ephesians 4:11; 1 Corinthians 12:10; 14:1–5)</div>
+  </div>
+  <div class="gs-body">
+    <p class="gs-desc">The prophetic gift involves hearing God's voice clearly and communicating it to others for edification, exhortation, and comfort. Prophetic people often receive specific impressions, words of knowledge, and directional words — and carry a burden to call the Church to alignment with God's purposes.</p>
+    <ul class="gs-statements">
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I frequently sense specific things about people or situations that I could not have known by natural means — and these impressions are confirmed</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>When I speak what I believe the Lord is saying, people are consistently edified, encouraged, or corrected in ways that bear visible fruit</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I carry a strong burden for the Church's holiness and alignment with God's purposes — I feel deeply grieved by spiritual compromise</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I receive clear and specific words in prayer for individuals, communities, or situations that prove accurate</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I am often the first to sense a spiritual atmosphere in a room — and can discern the difference between the Spirit's movement and other spiritual activity</li>
+    </ul>
+    <p style="font-family:'Crimson Pro',serif;font-size:14px;color:var(--gold);margin:10px 0 0;font-style:italic;">Prophetic Score: _____ / 25</p>
+  </div>
+</div>
+
+<div class="gift-section">
+  <div class="gs-header" style="background:linear-gradient(135deg,var(--sage),#0A1E10);">
+    <div class="gs-icon">🌾</div>
+    <div class="gs-title">Evangelistic Gift (Ephesians 4:11; Acts 8:4–8; 2 Timothy 4:5)</div>
+  </div>
+  <div class="gs-body">
+    <p class="gs-desc">The evangelistic gift produces a burning love for the lost, extraordinary ability to communicate the Gospel clearly and compellingly, and a consistent harvest of souls. Evangelists are often restless unless they are reaching new people — they are uncomfortable in a context where the same Christians hear the same message indefinitely.</p>
+    <ul class="gs-statements">
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I find conversations with unbelievers to be energizing rather than uncomfortable — I naturally look for opportunities to share my faith</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I lead people to Christ more regularly than most believers I know — and this produces the greatest joy in my ministry</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I am passionate about equipping other believers to share their faith — I want everyone to experience the joy of leading someone to Christ</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I feel a deep grief and urgency about the eternal destiny of those who do not know Christ — this motivates rather than paralyzes me</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>When I preach or speak in evangelistic contexts, there is frequently a supernatural harvest — people respond to Christ</li>
+    </ul>
+    <p style="font-family:'Crimson Pro',serif;font-size:14px;color:var(--gold);margin:10px 0 0;font-style:italic;">Evangelistic Score: _____ / 25</p>
+  </div>
+</div>
+
+<div class="gift-section">
+  <div class="gs-header" style="background:linear-gradient(135deg,var(--navy),#0A1020);">
+    <div class="gs-icon">🐑</div>
+    <div class="gs-title">Pastoral Gift (Ephesians 4:11; John 10:11–18; 1 Peter 5:2–4)</div>
+  </div>
+  <div class="gs-body">
+    <p class="gs-desc">The pastoral gift produces a deep, sustained love for the people of God, a desire to know and care for them individually over the long term, and a protective instinct against spiritual threats. Pastors find their greatest fulfillment not in large events or new conquests but in the quiet, sustained work of walking with people through the whole arc of their lives.</p>
+    <ul class="gs-statements">
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I know my congregation members individually — their names, their struggles, their family situations, and their spiritual condition</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I find deep satisfaction in long-term relationships with the same people — watching them grow, helping them through crises, and celebrating their milestones over years</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>When someone in my congregation is in crisis, I feel a strong and immediate pull to be present with them — physically, prayerfully, and pastorally</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I feel a strong protective instinct about the doctrinal and moral health of the people under my care — I am alert to influences that could harm them</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>My most meaningful ministry experiences are not the large events but the individual conversations — the hospital bed, the kitchen table, the long phone call</li>
+    </ul>
+    <p style="font-family:'Crimson Pro',serif;font-size:14px;color:var(--gold);margin:10px 0 0;font-style:italic;">Pastoral Score: _____ / 25</p>
+  </div>
+</div>
+
+<div class="gift-section">
+  <div class="gs-header" style="background:linear-gradient(135deg,#2A1A00,#181000);">
+    <div class="gs-icon">📚</div>
+    <div class="gs-title">Teaching Gift (Ephesians 4:11; Romans 12:7; James 3:1; 2 Timothy 2:2)</div>
+  </div>
+  <div class="gs-body">
+    <p class="gs-desc">The teaching gift produces a deep love for biblical truth, an ability to explain and apply it with unusual clarity, and a desire to see others come to mature doctrinal understanding. Teachers find their greatest satisfaction when complex truth becomes simple and accessible — and when that simplicity produces transformation rather than confusion.</p>
+    <ul class="gs-statements">
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I love studying the Bible in depth — I naturally want to understand every word, every background detail, and every theological connection</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>When I teach, people consistently tell me that they understood something they had never understood before — my teaching produces clarity, not confusion</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I am passionate about producing disciples who can think theologically for themselves — not dependent on me but on their own developed understanding of Scripture</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I naturally organize my thoughts into structured frameworks, outlines, and progressive arguments — I think in teachable categories</li>
+      <li><div class="gs-score"><div class="score-btn">1</div><div class="score-btn">2</div><div class="score-btn">3</div><div class="score-btn">4</div><div class="score-btn">5</div></div>I have written, am writing, or feel strongly called to write teaching materials — books, curricula, or training resources — that extend my teaching beyond my immediate context</li>
+    </ul>
+    <p style="font-family:'Crimson Pro',serif;font-size:14px;color:var(--gold);margin:10px 0 0;font-style:italic;">Teaching Score: _____ / 25</p>
+  </div>
+</div>
+
+<div style="background:var(--parchment);border:2px solid var(--gold);border-radius:6px;padding:26px 34px;margin:24px 0;">
+  <h4 style="font-family:'Playfair Display',serif;font-size:19px;color:var(--navy);margin-bottom:14px;">Score Summary and Interpretation</h4>
+  <table>
+    <thead><tr><th>Gift</th><th>Your Score (/ 25)</th><th>Interpretation</th></tr></thead>
+    <tbody>
+      <tr><td>Apostolic</td><td>_____</td><td rowspan="5" style="vertical-align:middle;font-family:'Crimson Pro',serif;font-size:15px;color:#2C2416;">20–25: Strong primary gift · 15–19: Significant secondary gift · 10–14: Supporting gift · Below 10: Not a primary area</td></tr>
+      <tr><td>Prophetic</td><td>_____</td></tr>
+      <tr><td>Evangelistic</td><td>_____</td></tr>
+      <tr><td>Pastoral</td><td>_____</td></tr>
+      <tr><td>Teaching</td><td>_____</td></tr>
+    </tbody>
+  </table>
+  <p style="font-family:'Crimson Pro',serif;font-size:15.5px;color:#2C2416;margin-top:14px;">Your highest score is most likely your primary calling. Your second highest indicates your most significant secondary gift. Remember: this assessment is a starting point for reflection — confirm with trusted spiritual leaders who know your ministry, and with the observable fruit of your life. The Spirit distributes gifts as He wills (1 Corinthians 12:11), not according to assessment scores.</p>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- ══════════ COVER 3 — LESSON PLANS ══════════ -->
+<div class="cover c-bg3" id="lesson-plans" style="margin-top:40px;">
+  <p class="c-label">Boyon Leadership Academy University — Facilitator Resources</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">🗒️</div>
+  <h1>Seminary <em>Facilitator</em><br>Lesson Plans</h1>
+  <p class="c-desc">Complete Session-by-Session Teaching Plans for Every Course — Objectives, Methods, Discussion Questions, and Assessment Criteria for Seminary Instructors and Small-Group Facilitators</p>
+  <div class="c-rule"></div>
+  <div class="c-meta">All 10 Courses · Full Facilitator Toolkit · Boyon Leadership Academy University</div>
+</div>
+
+<div class="wrap">
+<div class="sh">
+  <p class="sh-label">Facilitator Toolkit</p>
+  <h2>How to Use These Lesson Plans</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">Each lesson plan provides the facilitator with a complete session guide — learning objectives, teaching outline, discussion questions, practical exercises, workbook assignments, and assessment criteria. These plans are designed for 90-minute sessions but can be adapted for 60 or 120-minute formats.</p>
+</div>
+
+<div class="info">
+  <strong>Session Format Recommendation</strong>
+  <p><strong>60 min session:</strong> 10 min review + 30 min lecture/teaching + 15 min discussion + 5 min workbook + 5 min prayer/close. <strong>90 min session (recommended):</strong> 10 min review + 40 min lecture + 20 min discussion + 15 min workbook + 5 min prayer. <strong>120 min session:</strong> 15 min review + 50 min lecture + 25 min discussion + 20 min workbook + 10 min prayer/ministry time.</p>
+</div>
+
+<!-- LESSON PLAN 1 -->
+<div class="lesson-plan">
+  <div class="lp-header">
+    <div class="lp-course">Course 01 · Unit 1 · Session 1</div>
+    <div class="lp-title">What Is Theology and Why Does It Matter?</div>
+    <div class="lp-meta">
+      <span class="lp-tag">90 Minutes</span>
+      <span class="lp-tag">Prolegomena</span>
+      <span class="lp-tag">Opening Session</span>
+    </div>
+  </div>
+  <div class="lp-body">
+    <div class="lp-section">
+      <div class="lp-section-title">Session Objectives</div>
+      <p>By the end of this session, students will be able to: (1) define theology and explain its relevance to ministry; (2) identify the six branches of theology and describe each one's contribution; (3) articulate the goal of theological study as doxology; and (4) begin articulating their own theological method.</p>
+    </div>
+    <div class="lp-grid">
+      <div class="lp-box">
+        <h5>Key Texts</h5>
+        <p>2 Timothy 2:15; 1 Timothy 4:16; Acts 20:27–28; Romans 12:2</p>
+      </div>
+      <div class="lp-box">
+        <h5>Core Resources</h5>
+        <p>Course 01 notes (Unit 1); Millard Erickson's <em>Christian Theology</em> Ch.1 (if available); Wayne Grudem's <em>Systematic Theology</em> Ch.1</p>
+      </div>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Teaching Outline</div>
+      <ol>
+        <li><strong>(0–10 min) Opening Prayer and Icebreaker:</strong> Ask each student: "What is one theological question you have never been able to fully answer?" Note responses on a whiteboard — these become the curriculum's agenda in miniature.</li>
+        <li><strong>(10–30 min) Lecture — What Is Theology?</strong> Present the definition (theos + logos), the analogy of a foundation (theology as what every minister builds on whether they know it or not), the branches table, and the goal of doxology. Use the illustration: "A surgeon who doesn't know anatomy will kill patients with the best intentions."</li>
+        <li><strong>(30–45 min) Case Study Discussion:</strong> Present this scenario: "A popular pastor in your city says: 'I don't waste time on theology — I just preach Jesus and let the Spirit move.' Discuss in pairs: (a) What is admirable in this statement? (b) What is dangerous about it? (c) How would you respond to him?" Debrief with the full group.</li>
+        <li><strong>(45–60 min) The Wesleyan Quadrilateral — Interactive Lecture:</strong> Present the four sources (Scripture, Tradition, Reason, Experience) and their hierarchy. Use a live example: take a contemporary ministry controversy and walk through how each source addresses it, with Scripture as the norming norm.</li>
+        <li><strong>(60–80 min) Workbook Exercise:</strong> Students complete Workbook Question 1 (define theology) and Question 4 (essay: knowing about God vs. knowing God). Encourage writing in full sentences — this is the beginning of their theological writing practice.</li>
+        <li><strong>(80–90 min) Closing Prayer and Preview:</strong> Lead in a prayer of consecration — dedicating the entire seminary journey to God's glory. Preview the next session: the doctrine of Scripture.</li>
+      </ol>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Discussion Questions</div>
+      <ul>
+        <li>If theology is "what everyone does whether they know it or not," what are the theological assumptions most commonly held — and most frequently unexamined — by ministers in your context?</li>
+        <li>How has your understanding of God changed since you began in ministry? What changed it — Scripture, experience, suffering, community?</li>
+        <li>Where do you see theology and doxology coming apart in ministry? What produces that separation — and what is its fruit?</li>
+      </ul>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Assessment Criteria</div>
+      <p>Students demonstrate mastery by: accurately defining theology and its branches; correctly explaining the Wesleyan Quadrilateral and the primacy of Scripture; and completing the workbook essay question with genuine personal engagement (minimum 300 words).</p>
+    </div>
+  </div>
+</div>
+
+<!-- LESSON PLAN 2 -->
+<div class="lesson-plan">
+  <div class="lp-header">
+    <div class="lp-course">Course 02 · Unit 3 · Session 5</div>
+    <div class="lp-title">The Trinity: One God, Three Persons — and Why It Matters for Ministry</div>
+    <div class="lp-meta">
+      <span class="lp-tag">90 Minutes</span>
+      <span class="lp-tag">Theology Proper</span>
+      <span class="lp-tag">Apologetics Application</span>
+    </div>
+  </div>
+  <div class="lp-body">
+    <div class="lp-section">
+      <div class="lp-section-title">Session Objectives</div>
+      <p>By the end of this session, students will be able to: (1) state the doctrine of the Trinity with precision; (2) identify and refute Arianism, Modalism, and Tritheism from Scripture; (3) explain the economic and immanent Trinity; and (4) articulate two practical ministry implications of Trinitarian theology.</p>
+    </div>
+    <div class="lp-grid">
+      <div class="lp-box">
+        <h5>Key Texts</h5>
+        <p>Matthew 3:16–17; Matthew 28:19; John 17:21; 2 Corinthians 13:14; Acts 5:3–4</p>
+      </div>
+      <div class="lp-box">
+        <h5>Teaching Aids</h5>
+        <p>Whiteboard diagram: the three heresies and the orthodox position; the Nicene Creed (printed for students); a JW New World Translation of John 1:1 for comparison exercise</p>
+      </div>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Teaching Outline</div>
+      <ol>
+        <li><strong>(0–10 min) Review Quiz:</strong> Five rapid-fire questions reviewing the previous session's content on the divine attributes. Use as accountability tool — students should be reviewing between sessions.</li>
+        <li><strong>(10–35 min) Lecture — The Trinity:</strong> Present the paradox (one God, three Persons), key biblical texts, and the distinction between immanent and economic Trinity. Use the baptism of Jesus (Matthew 3:16–17) as the clearest single biblical demonstration of three distinct simultaneous Persons.</li>
+        <li><strong>(35–50 min) Heresy Chart Exercise:</strong> Students work in pairs to complete a three-column chart: Heresy | What it teaches | Key Scripture Refutation. Cover: Arianism, Modalism, Tritheism. Debrief together.</li>
+        <li><strong>(50–65 min) Apologetics Role Play:</strong> Facilitator plays a Jehovah's Witness presenting the standard Arian argument from John 14:28. Students practice responding using the texts from the session. Rotate partners — each student both presents the challenge and defends the orthodox position.</li>
+        <li><strong>(65–82 min) Ministry Application Discussion:</strong> "How does Trinitarian theology change the way you pray, worship, preach, and build community?" Guide the discussion toward: prayer as participation in the Trinitarian life; the Church as imaging the Trinitarian community; the perichoresis as the model for Christian unity.</li>
+        <li><strong>(82–90 min) Memorization Assignment:</strong> Assign the Nicene Creed for memorization by next session. Lead a reading of it together as a closing act of worship.</li>
+      </ol>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Discussion Questions</div>
+      <ul>
+        <li>How does the eternal community of the Trinity reframe the African concept of ubuntu ("I am because we are")? What does this say about human personhood, created in the image of a Triune God?</li>
+        <li>Modalism (Oneness Pentecostalism) is active in West Africa. How would you engage a Oneness Pentecostal minister pastorally and theologically — disagreeing without being dismissive?</li>
+        <li>If God is inherently relational (Father, Son, Spirit in eternal community), what does this say about a church culture that values individualistic spirituality over genuine Christian community?</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- LESSON PLAN 3 -->
+<div class="lesson-plan">
+  <div class="lp-header">
+    <div class="lp-course">Course 03 · Unit 3 · Session 6</div>
+    <div class="lp-title">The Baptism of the Holy Spirit — Theology, Experience, and Community</div>
+    <div class="lp-meta">
+      <span class="lp-tag">120 Minutes</span>
+      <span class="lp-tag">Pneumatology</span>
+      <span class="lp-tag">Personal Formation</span>
+    </div>
+  </div>
+  <div class="lp-body">
+    <div class="lp-section">
+      <div class="lp-section-title">Session Objectives</div>
+      <p>By the end of this session, students will be able to: (1) articulate the Pentecostal doctrine of Spirit baptism with biblical grounding; (2) engage the cessationist objection with charity and precision; (3) share their own Spirit baptism testimony; and (4) explain the purpose of Spirit baptism as empowerment for witness.</p>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Teaching Outline (120-minute version)</div>
+      <ol>
+        <li><strong>(0–15 min) Testimony Circle:</strong> Each student shares in 2 minutes: their Spirit baptism experience (or their current seeking). This session opens with experience because the doctrine is meant to explain and ground what students have lived — not substitute for it.</li>
+        <li><strong>(15–45 min) Lecture — The Biblical Case:</strong> Present Acts 1:8 (purpose), Acts 2:4 (initial evidence), and the five Acts narratives (2, 8, 9, 10, 19). Develop the subsequence and initial evidence arguments carefully. Present the cessationist objection and the Pentecostal response.</li>
+        <li><strong>(45–65 min) Acts Study — Group Work:</strong> Divide into five groups, each assigned one of the five Acts Spirit-baptism narratives. Each group answers: Who were the recipients? What was their prior spiritual state? How did they receive? What was the evidence? What does this teach about Spirit baptism? Groups present to the full class.</li>
+        <li><strong>(65–85 min) Theological Debate Exercise:</strong> Facilitator divides class in half. One half is assigned the cessationist position; the other, the continuationist. Each side has 8 minutes to prepare their best arguments from Scripture. Then a structured 12-minute debate. This exercise builds both conviction and the ability to engage respectfully with those who disagree.</li>
+        <li><strong>(85–105 min) Workbook and Personal Application:</strong> Students complete Workbook Questions 1–3. Facilitator circulates to engage students individually who have not yet received Spirit baptism — this is a pastoral as much as a pedagogical moment.</li>
+        <li><strong>(105–120 min) Prayer Ministry Time:</strong> For students who are seeking Spirit baptism or a fresh filling, the facilitator leads a time of corporate prayer and laying on of hands. This is not manufactured emotionalism — it is a genuine invitation for the Spirit to do what only He can do. The classroom is also a place for encounter.</li>
+      </ol>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Facilitator Notes</div>
+      <p>This session carries significant pastoral weight. Some students may be theologically trained but have not personally experienced Spirit baptism. Handle this with pastoral sensitivity — not pressure, but genuine invitation and expectation. The prayer ministry time at the end should be genuine, Spirit-led, and not fabricated. If the Spirit moves powerfully, let Him — the lesson plan is a servant of the Spirit, not His master.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LESSON PLAN 4 -->
+<div class="lesson-plan">
+  <div class="lp-header">
+    <div class="lp-course">Course 05 · Unit 4 · Session 8</div>
+    <div class="lp-title">The Seven-Step Exegetical Process — Live Workshop</div>
+    <div class="lp-meta">
+      <span class="lp-tag">120 Minutes</span>
+      <span class="lp-tag">Hermeneutics</span>
+      <span class="lp-tag">Hands-On Workshop</span>
+    </div>
+  </div>
+  <div class="lp-body">
+    <div class="lp-section">
+      <div class="lp-section-title">Session Objectives</div>
+      <p>By the end of this session, students will have completed a full exegetical exercise on Romans 8:1–11 using all seven steps, identified at least three new insights from their exegetical work that were not in their prior understanding, and produced a sermon outline that arises naturally from the exegetical conclusions.</p>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Workshop Format</div>
+      <ol>
+        <li><strong>(0–10 min) Introduction:</strong> Review the seven steps. Distribute multiple Bible translations and reference tools (Strong's, commentaries). The facilitator models Step 1–2 on a different text (e.g., Philippians 4:6–7) to demonstrate the observation process.</li>
+        <li><strong>(10–35 min) Steps 1–3 — Observation and Grammatical Work:</strong> Students work individually on Romans 8:1–11 for Steps 1–3. Facilitator circulates, coaching observation technique and language tool use. At 35 minutes, each student shares their single most significant observation with the group.</li>
+        <li><strong>(35–60 min) Steps 4–5 — Background and Synthesis:</strong> Students complete Steps 4–5 using available resources. Facilitator provides brief input on the historical context of Paul's letter to Rome. Group discussion: "How does this passage fit into Paul's argument in Romans 1–8? Where is Christ the ultimate answer to what the text is addressing?"</li>
+        <li><strong>(60–75 min) Step 6 — Commentary Consultation:</strong> Students access one commentary (physical or digital) on Romans 8:1–11. They note: three things the commentary confirmed, one thing it added, and one thing they had found in their own work that the commentary missed or underemphasized. Debrief: "Your observations matter — the scholars don't always see everything."</li>
+        <li><strong>(75–100 min) Step 7 — Application and Sermon Outline:</strong> Students develop their application section and produce a full sermon outline: Big Idea, main points from the text, illustrations (placeholder), and applications specific to their congregation. Pairs share their Big Idea sentences and receive feedback.</li>
+        <li><strong>(100–120 min) Presentations and Coaching:</strong> Three volunteers present their full sermon outline in 5 minutes each. The class and facilitator provide feedback using the Preaching Evaluation Rubric categories. Close with prayer over each person's upcoming preaching.</li>
+      </ol>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Facilitator Notes</div>
+      <p>This is a workshop, not a lecture. The facilitator's primary role is to circulate, coach, and ask good questions — not to deliver more content. Resist the temptation to turn the workshop back into a lecture. The students learn exegesis by doing exegesis — not by watching someone else do it perfectly. Celebrate good observations, even small ones. Build the culture of careful reading.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LESSON PLAN 5 -->
+<div class="lesson-plan">
+  <div class="lp-header">
+    <div class="lp-course">Course 06 · Unit 5 · Session 9</div>
+    <div class="lp-title">The Character of the Minister — 1 Timothy 3 in Practice</div>
+    <div class="lp-meta">
+      <span class="lp-tag">90 Minutes</span>
+      <span class="lp-tag">Ministry Ethics</span>
+      <span class="lp-tag">Personal Formation</span>
+    </div>
+  </div>
+  <div class="lp-body">
+    <div class="lp-section">
+      <div class="lp-section-title">Session Objectives</div>
+      <p>By the end of this session, students will have: conducted an honest self-assessment against the 1 Timothy 3 qualifications; identified at least two character areas requiring intentional growth; and committed to specific, accountable steps for growth in those areas.</p>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Teaching Outline</div>
+      <ol>
+        <li><strong>(0–10 min) Opening — The Graveyard of Gifted People:</strong> Read 1 Timothy 3:1–7 aloud slowly. Then present this statement: "The graveyard of ministry is filled with gifted people who knew doctrine but lacked character. Every qualification in this list is a character qualification, not a competency qualification." Invite immediate reactions.</li>
+        <li><strong>(10–30 min) Lecture — The 1 Timothy 3 Standard:</strong> Work through each qualification with its Greek term and pastoral implication. Emphasize: "above reproach" does not mean perfect, but it means no credible accusation of character failure can stick. The marriage and family qualifications as the primary proving ground of the ministry calling.</li>
+        <li><strong>(30–55 min) Personal Assessment Exercise — Silent, Written:</strong> Students complete the 1 Timothy 3 self-assessment individually — rating each qualification and writing an honest comment. The facilitator must create genuine psychological safety for honesty: "What you write here is between you and God. You will share only what you choose to share." No one's assessment is collected by the facilitator.</li>
+        <li><strong>(55–70 min) Accountability Pairs:</strong> Students form pairs (ideally with someone they trust) and share: "The two qualifications where I most need to grow are... Here is what I commit to doing about each in the next 30 days." They write their partner's commitments down and agree to follow up in 30 days.</li>
+        <li><strong>(70–85 min) The Three Great Dangers — Case Studies:</strong> Present the three most common ministry character failures (sexual immorality, financial corruption, abuse of authority). For each, the group discusses: What creates the conditions for this failure? What specific preventive measures would guard against it? What accountability structures should every minister have in place?</li>
+        <li><strong>(85–90 min) Closing — The Minister's Character Covenant:</strong> Students sign their personal Ethics Charter (from the Master Index document). This is not presented as a legal document but as a sacred act of consecration. Close in prayer, asking God to do in each minister the character work that will sustain their calling for a lifetime.</li>
+      </ol>
+    </div>
+    <div class="lp-section">
+      <div class="lp-section-title">Facilitator Notes</div>
+      <p>This session requires the highest level of pastoral skill from the facilitator. The assessment exercise will surface real pain, genuine vulnerability, and in some cases, undisclosed failures. The facilitator must neither minimize the weight of the qualifications nor create shame-based condemnation. The goal is honest self-knowledge in the presence of grace — the same grace that called imperfect people into ministry is the grace that will sustain their growth. Create space for prayer ministry at the end for anyone who needs it.</p>
+    </div>
+  </div>
+</div>
+
+<div class="wb">
+  <div class="wb-head"><div class="wb-icon">📓</div><div><div class="wb-title">Facilitator Reflection Workbook</div><div class="wb-sub">For use after each teaching session</div></div></div>
+  <div class="wq"><p>1. What evidence did I see of genuine learning and transformation in today's session? Describe two specific student moments.</p><div class="wl"></div><div class="wl"></div></div>
+  <div class="wq"><p>2. Where did I feel the Holy Spirit directing the session beyond my planned outline? Did I follow or resist that leading?</p><div class="wl"></div><div class="wl"></div></div>
+  <div class="wq"><p>3. Which student(s) seem to be struggling or disengaged? What is my pastoral response to them this week?</p><div class="wl"></div><div class="wl"></div></div>
+  <div class="wq"><p>4. What would I do differently in this session if I taught it again? What specific improvement will I make to my next session?</p><div class="wl"></div><div class="wl"></div></div>
+  <div class="wq"><p>5. What did God teach me personally in preparing and delivering this session?</p><div class="wl"></div><div class="wl"></div></div>
+</div>
+
+</div><!-- end wrap -->
+
+<div class="footer">
+  <div class="ft">Boyon Leadership Academy University · Complete Seminary System</div>
+  <p class="fv">"He who calls you is faithful — He will surely do it."</p>
+  <div class="fr"></div>
+  <p class="fm">Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal · Fivefold Ministry Seminary</p>
+  <p style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.3);margin-top:10px;font-style:italic;">1 Thessalonians 5:24 · Ephesians 4:11–13 · 2 Timothy 4:2 · Matthew 28:18–20</p>
+</div>
+
+</body>
+</html>

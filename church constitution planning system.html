@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Church Constitution, Statement of Faith & Annual Planning System | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#B8860B;--gold-light:#DAA520;--gold-pale:#F5EDD0;
+  --crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;
+  --parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+
+/* COVER */
+.cover{min-height:100vh;background:linear-gradient(160deg,#020208 0%,#0A0A20 45%,#050012 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 45% at 50% 30%,rgba(184,134,11,.2) 0%,transparent 65%);}
+.c-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.c-rule{width:160px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.c-icon{font-size:58px;position:relative;z-index:1;margin-bottom:18px;opacity:.88;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,64px);color:#fff;font-weight:900;line-height:1.1;position:relative;z-index:1;max-width:780px;margin-bottom:8px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.c-sub{font-family:'Playfair Display',serif;font-size:19px;color:rgba(255,255,255,.5);font-style:italic;position:relative;z-index:1;margin-bottom:18px;}
+.c-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.45);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.c-footer{position:absolute;bottom:38px;left:0;right:0;text-align:center;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);z-index:1;}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(5,5,16,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.nav-brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 16px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.nav a{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 13px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+
+/* WRAP */
+.wrap{max-width:900px;margin:0 auto;padding:0 44px;}
+
+/* SECTION */
+.sec-head{padding:64px 0 8px;}
+.sec-label{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:7px;}
+.sec-head h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,42px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:5px;}
+.sec-rule{width:52px;height:3px;background:var(--crimson);margin:15px 0 22px;}
+.sec-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;max-width:720px;margin-bottom:28px;}
+
+/* HEADINGS */
+h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--crimson);font-weight:700;margin:34px 0 11px;padding-bottom:6px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:16.5px;color:var(--navy);font-weight:700;margin:22px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:16px 0 5px;}
+p{margin-bottom:13px;font-size:17px;color:#2C2416;line-height:1.9;}
+ul,ol{padding-left:24px;margin-bottom:13px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:3px;}
+ul li::marker{color:var(--gold);}
+
+/* DOCUMENT */
+.document{background:white;border:1px solid #D4C4A0;border-radius:6px;padding:48px 56px;margin:28px 0;position:relative;}
+.doc-watermark{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-35deg);font-family:'Playfair Display',serif;font-size:80px;color:rgba(184,134,11,.04);font-weight:900;pointer-events:none;white-space:nowrap;}
+.doc-header{text-align:center;border-bottom:2px solid var(--gold);padding-bottom:28px;margin-bottom:32px;}
+.doc-church-name{font-family:'Playfair Display',serif;font-size:26px;color:var(--navy);font-weight:900;margin-bottom:6px;}
+.doc-title{font-family:'Playfair Display',serif;font-size:16px;letter-spacing:4px;text-transform:uppercase;color:var(--crimson);font-weight:600;margin-bottom:8px;}
+.doc-date{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);}
+.doc-seal{width:80px;height:80px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:14px auto;color:var(--gold);font-size:30px;opacity:.5;}
+
+/* ARTICLE */
+.article{margin-bottom:28px;}
+.article-num{font-family:'Playfair Display',serif;font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.article h4{margin-top:0;font-size:18px;color:var(--navy);}
+.article-body{font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);line-height:1.9;}
+.article-body p{font-size:16px;margin-bottom:10px;}
+.article-body ol,.article-body ul{font-size:16px;}
+
+/* SIGNATURE BLOCK */
+.sig-block{margin-top:40px;padding-top:28px;border-top:1px solid var(--gold);}
+.sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:20px;}
+.sig-item{text-align:center;}
+.sig-line{border-bottom:1px solid var(--ink);min-height:48px;margin-bottom:6px;}
+.sig-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);}
+
+/* DOCTRINE ARTICLE */
+.doctrine-article{background:var(--parchment);border:1px solid #D4C4A0;border-left:4px solid var(--navy);padding:18px 24px;margin-bottom:14px;border-radius:0 5px 5px 0;}
+.da-num{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:3px;}
+.da-title{font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);font-weight:700;margin-bottom:6px;}
+.da-body{font-family:'Crimson Pro',serif;font-size:15.5px;color:var(--ink);line-height:1.8;margin-bottom:5px;}
+.da-ref{font-family:'Crimson Pro',serif;font-size:12.5px;color:var(--gold);font-style:italic;}
+
+/* PLANNING */
+.plan-card{background:white;border:1px solid #D4C4A0;border-radius:6px;overflow:hidden;margin-bottom:16px;}
+.plan-header{background:linear-gradient(135deg,var(--navy),#0D1526);padding:16px 22px;display:flex;justify-content:space-between;align-items:center;}
+.plan-title{font-family:'Playfair Display',serif;font-size:17px;color:white;font-weight:700;}
+.plan-period{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-light);}
+.plan-body{padding:18px 22px;}
+.plan-body p{font-size:15.5px;margin:0 0 8px;}
+.plan-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px;}
+.pg-item{background:var(--parchment);border:1px solid #D4C4A0;padding:12px 14px;border-radius:4px;}
+.pg-item h5{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:13px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.pg-item p{font-size:14px;color:var(--ink);margin:0;}
+.pg-blank{border-bottom:1px solid #D4C4A055;min-height:28px;margin-bottom:3px;}
+
+/* CALENDAR */
+.cal-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:20px 0;}
+.cal-month{background:var(--navy);color:white;text-align:center;padding:8px 4px;border-radius:3px;font-family:'Playfair Display',serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:default;}
+.cal-month.active{background:var(--crimson);}
+.cal-month.special{background:var(--gold);}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin:18px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:11px 15px;text-align:left;font-weight:600;}
+td{padding:9px 15px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+
+/* SCRIPTURE */
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:18px 26px;margin:20px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:14px;font-family:'Playfair Display',serif;font-size:64px;color:var(--gold-light);opacity:.2;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 3px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:5px;}
+
+/* CALLOUT */
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:24px 32px;margin:22px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:20px;top:14px;font-size:40px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:7px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:17.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+
+/* INPUT LINES */
+.input-line{border-bottom:1px solid #C9A84C55;min-height:30px;margin-bottom:4px;}
+.label-sm{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin-bottom:3px;}
+
+/* FOOTER */
+.site-footer{background:linear-gradient(135deg,var(--navy),#0D1526);padding:48px 60px;text-align:center;margin-top:60px;}
+.sf-title{font-family:'Playfair Display',serif;font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:10px;}
+.sf-verse{font-family:'Libre Baskerville',serif;font-size:17px;font-style:italic;color:rgba(255,255,255,.65);margin-bottom:8px;}
+.sf-rule{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:14px auto;}
+.sf-meta{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(184,134,11,.55);}
+
+@media(max-width:700px){.wrap{padding:0 20px;}.document{padding:28px 22px;}.plan-grid{grid-template-columns:1fr;}.sig-grid{grid-template-columns:1fr;}.cal-grid{grid-template-columns:repeat(6,1fr);}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <p class="c-label">Boyon Leadership Academy University — Institutional Documents</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">📋</div>
+  <h1>Church Constitution,<br><em>Statement of Faith</em><br>&amp; Annual Planning System</h1>
+  <p class="c-sub">Complete Templates for Every Local Church</p>
+  <p class="c-desc">A fully customizable Church Constitution, a comprehensive Doctrinal Statement of Faith, and a complete Annual Ministry Planning System — ready to adopt, adapt, and implement in your local church.</p>
+  <div class="c-rule"></div>
+  <div class="c-footer">Boyon Leadership Academy University · Église CIEL Sénégal · Red Carpet Emissions</div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <span class="nav-brand">Church Documents</span>
+  <a href="#constitution">Church Constitution</a>
+  <a href="#doctrines">Statement of Faith</a>
+  <a href="#covenant">Church Covenant</a>
+  <a href="#annual">Annual Planning</a>
+  <a href="#quarterly">Quarterly Reviews</a>
+  <a href="#dashboard">Ministry Dashboard</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════════════════════════
+     PART 1 — CHURCH CONSTITUTION
+══════════════════════════════════ -->
+<div class="sec-head" id="constitution">
+  <p class="sec-label">Document One</p>
+  <h2>Church Constitution Template</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">This constitution template provides the complete legal and ecclesiastical framework for a local church. Customize every bracketed field for your specific congregation. Have it reviewed by a qualified legal advisor in your country before official adoption.</p>
+</div>
+
+<div class="document">
+  <div class="doc-watermark">TEMPLATE</div>
+  <div class="doc-header">
+    <div class="doc-seal">✦</div>
+    <div class="doc-church-name">[NAME OF YOUR CHURCH]</div>
+    <div class="doc-title">Church Constitution & Bylaws</div>
+    <div class="doc-date">Adopted: _________________ · Revised: _________________</div>
+    <p style="font-family:'Crimson Pro',serif; font-size:14px; color:var(--mid); margin-top:8px; font-style:italic;">[City, Country] · Affiliated with: [Apostolic Network / Denomination if applicable]</p>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article I</div>
+    <h4>Name and Identity</h4>
+    <div class="article-body">
+      <p><strong>Section 1.1 — Name:</strong> This church shall be known as [FULL LEGAL NAME OF CHURCH], hereinafter referred to as "the Church."</p>
+      <p><strong>Section 1.2 — Legal Status:</strong> The Church is a non-profit religious organization incorporated under the laws of [Country/Province/Region], Registration Number: _________________.</p>
+      <p><strong>Section 1.3 — Location:</strong> The principal place of worship and ministry shall be located at [Full Address]. The Church may establish additional locations as the Lord directs.</p>
+      <p><strong>Section 1.4 — Affiliation:</strong> The Church is affiliated with [Apostolic Network / Denomination] while maintaining its own legal identity, doctrinal integrity, and local governance.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article II</div>
+    <h4>Mission, Vision, and Core Values</h4>
+    <div class="article-body">
+      <p><strong>Section 2.1 — Mission Statement:</strong> [ONE SENTENCE — What does this church exist to do, for whom, and for what ultimate purpose?]</p>
+      <div class="input-line"></div>
+      <div class="input-line"></div>
+      <p style="margin-top:12px;"><strong>Section 2.2 — Vision Statement:</strong> [WHERE IS THIS CHURCH GOING IN 5–10 YEARS? Be specific about what will be built, planted, and released.]</p>
+      <div class="input-line"></div>
+      <div class="input-line"></div>
+      <p style="margin-top:12px;"><strong>Section 2.3 — Core Values:</strong> The following values are the non-negotiable convictions that govern every decision, programme, and relationship in this church:</p>
+      <ol>
+        <li>[Core Value 1]: _______________________________________________</li>
+        <li>[Core Value 2]: _______________________________________________</li>
+        <li>[Core Value 3]: _______________________________________________</li>
+        <li>[Core Value 4]: _______________________________________________</li>
+        <li>[Core Value 5]: _______________________________________________</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article III</div>
+    <h4>Doctrinal Standards</h4>
+    <div class="article-body">
+      <p><strong>Section 3.1:</strong> The doctrinal basis of this church is the Holy Scripture — the 66 books of the Old and New Testament — as the inspired, inerrant, and sufficient Word of God, the supreme and final authority in all matters of faith and practice.</p>
+      <p><strong>Section 3.2:</strong> The complete Doctrinal Statement of Faith adopted by this church is found in Appendix A of this Constitution and constitutes the binding doctrinal standard for all leaders, members, and ministry workers.</p>
+      <p><strong>Section 3.3:</strong> Any teaching, practice, or doctrine that contradicts the Statement of Faith shall be subject to pastoral correction and, if unrepented, grounds for removal from leadership or membership.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article IV</div>
+    <h4>Membership</h4>
+    <div class="article-body">
+      <p><strong>Section 4.1 — Qualifications for Membership:</strong> Any person may become a member of this church who:</p>
+      <ol>
+        <li>Has made a credible public profession of personal faith in Jesus Christ as Lord and Savior</li>
+        <li>Has received water baptism by immersion following their conversion</li>
+        <li>Has completed the church's membership class (minimum [X] sessions)</li>
+        <li>Has signed the Church Covenant (Appendix B)</li>
+        <li>Is in agreement with the Statement of Faith</li>
+      </ol>
+      <p><strong>Section 4.2 — Membership Responsibilities:</strong> Members are expected to:</p>
+      <ul>
+        <li>Attend corporate worship regularly and participate in a small group</li>
+        <li>Give systematically and generously (minimum tithe encouraged)</li>
+        <li>Serve in at least one area of ministry according to their gifts</li>
+        <li>Live in accordance with Scripture and the Church Covenant</li>
+        <li>Submit to the pastoral leadership of the church</li>
+        <li>Support the church's mission through prayer, giving, and witness</li>
+      </ul>
+      <p><strong>Section 4.3 — Termination of Membership:</strong> Membership may be terminated by: (a) voluntary withdrawal, (b) transfer to another church with a letter of transfer, (c) death, (d) removal for unrepented sin following the Matthew 18 process, or (e) sustained unexplained absence exceeding [12] months.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article V</div>
+    <h4>Leadership Structure and Governance</h4>
+    <div class="article-body">
+      <p><strong>Section 5.1 — Senior Pastor/Apostolic Leader:</strong> The Senior Pastor is the primary spiritual and visionary leader of the church, responsible for: the doctrinal and spiritual direction of the congregation; the ministry of preaching and teaching; the oversight of all pastoral staff; and the execution of the church's mission and vision. The Senior Pastor shall be appointed by the Elders Council with the affirmation of the congregation, and shall serve indefinitely subject to annual review and character assessment.</p>
+      <p><strong>Section 5.2 — The Elders Council:</strong> The Church shall be governed by a plurality of qualified elders (minimum [3]) who share in the oversight, governance, and pastoral responsibility. Elders shall: (a) meet the qualifications of 1 Timothy 3:1–7 and Titus 1:6–9; (b) be appointed by the Senior Pastor with congregational affirmation; (c) serve for renewable [2]-year terms; (d) meet at minimum monthly for governance and prayer.</p>
+      <p><strong>Section 5.3 — Deacons:</strong> The Church shall appoint deacons who meet the qualifications of 1 Timothy 3:8–13, responsible for the practical, logistical, and welfare ministry of the congregation. Deacons are appointed by the Elders Council and serve for renewable [2]-year terms.</p>
+      <p><strong>Section 5.4 — Apostolic Covering:</strong> This church voluntarily submits to the apostolic oversight of [Name of Apostolic Leader / Network], receiving spiritual covering, accountability, and wisdom while maintaining its own legal identity and local governance.</p>
+      <p><strong>Section 5.5 — Decision-Making:</strong> Ordinary decisions of ministry and administration are made by the Senior Pastor. Significant decisions (purchase or sale of property, budget approval, appointment or removal of elders, changes to this constitution) require Elder Council approval. Extraordinary decisions (merger, dissolution, major theological change) require Elder Council approval plus congregational affirmation by [two-thirds] majority.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article VI</div>
+    <h4>Financial Governance</h4>
+    <div class="article-body">
+      <p><strong>Section 6.1 — Fiscal Year:</strong> The fiscal year of the Church shall run from [January 1] to [December 31] of each year.</p>
+      <p><strong>Section 6.2 — Budget Process:</strong> The Senior Pastor and Finance Committee shall prepare an annual budget for Elder Council approval before [November 30] of each year. The approved budget governs all expenditures for the following fiscal year.</p>
+      <p><strong>Section 6.3 — Financial Controls:</strong> All church funds shall be: (a) received and counted by a minimum of two authorized persons simultaneously; (b) deposited into the church's institutional bank account within [3] business days of receipt; (c) disbursed only with dual authorization for all amounts above [amount]; (d) reviewed monthly by the Finance Committee; (e) audited annually by an independent qualified reviewer.</p>
+      <p><strong>Section 6.4 — Pastoral Compensation:</strong> The compensation of the Senior Pastor and all staff shall be determined by the Elder Council — not by the Senior Pastor — based on the local cost of living, the church's financial capacity, and the principle of honoring those who labor in Word and prayer (1 Timothy 5:17–18). All pastoral compensation shall be documented in writing and reviewed annually.</p>
+      <p><strong>Section 6.5 — Financial Transparency:</strong> A summary financial report shall be presented to the congregation at least annually. All members have the right to request to review financial records through the Elder Council.</p>
+      <p><strong>Section 6.6 — Missions Commitment:</strong> A minimum of [10]% of all general church income shall be allocated to cross-cultural missions and church planting beyond the local congregation.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article VII</div>
+    <h4>Ordinances</h4>
+    <div class="article-body">
+      <p><strong>Section 7.1 — Water Baptism:</strong> The Church practices believer's baptism by full immersion following personal conversion, following the New Testament pattern (Matthew 28:19; Acts 2:38; Romans 6:3–5).</p>
+      <p><strong>Section 7.2 — The Lord's Supper:</strong> Holy Communion shall be observed at a minimum of [monthly] as a memorial of Christ's sacrifice, a proclamation of His death, and an anticipation of His return (1 Corinthians 11:23–26). Participation is open to all who have personally trusted in Jesus Christ as Savior and Lord.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article VIII</div>
+    <h4>Church Discipline</h4>
+    <div class="article-body">
+      <p><strong>Section 8.1 — Purpose:</strong> Church discipline is exercised for the restoration of the individual, the protection of the community, and the honor of God — following the Matthew 18 process (Matthew 18:15–17; 1 Corinthians 5:1–13; Galatians 6:1).</p>
+      <p><strong>Section 8.2 — Process:</strong> (1) Private pastoral confrontation; (2) Witnessed confrontation with one or two elders; (3) Elder Council determination and formal pastoral action; (4) Removal from fellowship as a last resort for unrepented, ongoing serious sin. The door of restoration is always open upon genuine repentance (2 Corinthians 2:6–8).</p>
+      <p><strong>Section 8.3 — Confidentiality:</strong> All disciplinary proceedings shall be conducted with appropriate confidentiality, protecting the dignity of all involved while addressing the spiritual welfare of the community.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article IX</div>
+    <h4>Amendments</h4>
+    <div class="article-body">
+      <p>This Constitution may be amended by a [two-thirds] vote of the Elder Council, provided that: (a) the proposed amendment has been submitted in writing at least [30] days prior to the vote; (b) all elders have been notified; and (c) the amendment does not contradict the Statement of Faith. Major amendments shall be presented to the congregation for affirmation within [30] days of Elder Council approval.</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="article-num">Article X</div>
+    <h4>Dissolution</h4>
+    <div class="article-body">
+      <p>In the event of dissolution of this church, all assets remaining after payment of liabilities shall be transferred to [Name of Apostolic Network / charitable organization with similar purposes], and shall under no circumstances inure to the benefit of any individual member or leader.</p>
+    </div>
+  </div>
+
+  <div class="sig-block">
+    <p style="font-family:'Playfair Display',serif; font-size:15px; font-style:italic; color:var(--navy); text-align:center; margin-bottom:24px;">This Constitution was adopted by the Elder Council of [Church Name] on the _____ day of ____________, _______, and affirmed by the congregation.</p>
+    <div class="sig-grid">
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Senior Pastor / Apostolic Leader</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Elder Council Chairman</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Elder</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Elder</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     PART 2 — STATEMENT OF FAITH
+══════════════════════════════════ -->
+<div class="sec-head" id="doctrines">
+  <p class="sec-label">Document Two — Appendix A</p>
+  <h2>Complete Statement of Faith</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">This Statement of Faith represents the core doctrinal convictions of the church — derived from the whole counsel of Scripture, consistent with the historic Christian faith, and expressing the distinctive Pentecostal-charismatic theological tradition. Every leader, staff member, and ministry worker is required to affirm this statement in good conscience.</p>
+</div>
+
+<div class="document">
+  <div class="doc-watermark">STATEMENT OF FAITH</div>
+  <div class="doc-header">
+    <div class="doc-church-name">[NAME OF YOUR CHURCH]</div>
+    <div class="doc-title">Statement of Faith — Appendix A</div>
+    <div class="doc-date">Based on the Holy Scriptures — The Inspired, Inerrant, and Sufficient Word of God</div>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 1</div>
+    <div class="da-title">The Holy Scriptures</div>
+    <p class="da-body">We believe that the Holy Bible — the sixty-six books of the Old and New Testaments — is the verbally inspired, plenary, and inerrant Word of God in its original manuscripts. It is the supreme and final authority in all matters of Christian faith and practice, profitable for doctrine, reproof, correction, and instruction in righteousness. Scripture is sufficient for salvation, godliness, and faithful ministry. No other writing, tradition, or prophetic word may be placed on equal authority with Scripture.</p>
+    <p class="da-ref">2 Timothy 3:16–17 · 2 Peter 1:20–21 · Psalm 119:105, 160 · Hebrews 4:12</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 2</div>
+    <div class="da-title">The Triune God</div>
+    <p class="da-body">We believe in one God — eternal, infinite, and perfect in all His attributes — who exists in three co-equal, co-eternal, co-distinct Persons: Father, Son, and Holy Spirit. Each Person is fully and completely God. The Trinity is not three Gods (tritheism) nor one God appearing in three successive modes (modalism), but one divine Being in three Persons. This Triune God is the Creator, Sustainer, and Sovereign Ruler of all creation.</p>
+    <p class="da-ref">Deuteronomy 6:4 · Matthew 28:19 · 2 Corinthians 13:14 · John 10:30 · Acts 5:3–4</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 3</div>
+    <div class="da-title">The Lord Jesus Christ</div>
+    <p class="da-body">We believe that Jesus Christ is the eternal Son of God — co-equal and co-eternal with the Father. He was conceived by the Holy Spirit, born of the Virgin Mary, and is therefore both fully God and fully man in one undivided Person (the hypostatic union). He lived a sinless life, performed miracles, was crucified as our substitute bearing the punishment for our sins (penal substitution), was bodily raised from the dead on the third day, ascended to the Father's right hand where He intercedes for His people, and will return visibly and bodily to judge the living and the dead and to consummate His Kingdom.</p>
+    <p class="da-ref">John 1:1, 14 · Isaiah 53:4–6 · 1 Corinthians 15:3–4 · Hebrews 1:1–3 · Acts 1:11 · Revelation 19:11–16</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 4</div>
+    <div class="da-title">The Holy Spirit</div>
+    <p class="da-body">We believe that the Holy Spirit is the third Person of the Trinity — fully God, possessing all divine attributes, with intellect, will, and emotion. He inspired the Scriptures, convicts the world of sin, regenerates the believer, indwells every born-again Christian permanently, and progressively sanctifies the believer into Christ's image. We believe in the Baptism of the Holy Spirit as an experience distinct from and subsequent to regeneration, available to every believer, the initial physical evidence of which is speaking in other tongues as the Spirit gives utterance. We affirm the ongoing operation of all spiritual gifts described in the New Testament until Christ's return.</p>
+    <p class="da-ref">Acts 1:8 · 2:4 · John 16:8–11 · Romans 8:9–11 · 1 Corinthians 12:4–11 · Galatians 5:22–23 · Ephesians 4:30</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 5</div>
+    <div class="da-title">Humanity, Sin, and the Fall</div>
+    <p class="da-body">We believe that God created humanity — male and female — in His own image (imago Dei), with dignity, rationality, and spiritual capacity. Through Adam's sin, the entire human race fell into spiritual death, moral corruption, and separation from God. Every human being is born with a sinful nature (original sin) and is personally guilty before God. Total depravity — the corruption of every dimension of human nature by sin — renders every person incapable of saving themselves and wholly dependent on divine grace for salvation.</p>
+    <p class="da-ref">Genesis 1:26–27 · 3:1–24 · Romans 3:10–23 · 5:12 · Psalm 51:5 · Ephesians 2:1–3</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 6</div>
+    <div class="da-title">Salvation</div>
+    <p class="da-body">We believe that salvation is the free gift of God's grace, received through repentance and personal faith in Jesus Christ alone — not by works, sacraments, or human merit (sola gratia, sola fide, solus Christus). Salvation includes: regeneration (new birth by the Spirit), justification (being declared righteous in God's sight on the basis of Christ's imputed righteousness), adoption (entering the family of God), and glorification (final and complete redemption at the resurrection). We affirm the Full Gospel: Christ as Savior, Sanctifier, Spirit-Baptizer, Healer, and Coming King.</p>
+    <p class="da-ref">Ephesians 2:8–9 · Romans 3:24 · 10:9–10 · John 3:3 · Titus 3:5 · Acts 20:21 · 1 Thessalonians 4:16–17</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 7</div>
+    <div class="da-title">The Church</div>
+    <p class="da-body">We believe in one holy, catholic (universal), and apostolic Church — the Body of Christ, comprising all who have been genuinely born again through faith in Jesus Christ. The universal Church is expressed in local congregations — visible, gathered communities of baptized believers organized for worship, teaching, fellowship, sacraments, discipline, and mission. The Church is governed under the lordship of Christ through Spirit-qualified leaders — a plurality of elders, supported by deacons — accountable to apostolic oversight. We affirm the fivefold ministry gifts of Ephesians 4:11 as continuing until Christ's return.</p>
+    <p class="da-ref">Matthew 16:18 · Ephesians 1:22–23 · 4:11–13 · Acts 14:23 · 1 Timothy 3:1–13 · Hebrews 10:24–25</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 8</div>
+    <div class="da-title">The Ordinances</div>
+    <p class="da-body">We believe in two ordinances commanded by Christ: (1) Water Baptism — believer's baptism by full immersion as a public declaration of faith and enacted proclamation of death, burial, and resurrection with Christ; and (2) The Lord's Supper — a memorial of Christ's sacrifice, a proclamation of His death, and an anticipation of His return, to be observed regularly by the gathered church. Neither ordinance saves; both are acts of obedience and worship commanded by Christ.</p>
+    <p class="da-ref">Matthew 28:19 · Romans 6:3–5 · 1 Corinthians 11:23–26 · Acts 2:38–41</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 9</div>
+    <div class="da-title">Divine Healing</div>
+    <p class="da-body">We believe that divine physical healing is provided in the atonement of Christ (Isaiah 53:5; Matthew 8:16–17) and is available to believers through faith and prayer. We practice the laying on of hands and anointing with oil for the sick in accordance with James 5:14–15 and Mark 16:18. We affirm that God heals sovereignly — through miraculous divine intervention, through medical means, or through endurance in suffering — and that healing is not guaranteed in every case in this present age, though it is fully available in the age to come.</p>
+    <p class="da-ref">Isaiah 53:5 · Matthew 8:16–17 · James 5:14–15 · Mark 16:17–18 · 2 Corinthians 12:7–10</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 10</div>
+    <div class="da-title">Last Things</div>
+    <p class="da-body">We believe in the personal, physical, and imminent return of Jesus Christ. We affirm the bodily resurrection of all the dead — the redeemed to eternal life in glory, the unrighteous to eternal conscious punishment (hell). We believe in the Final Judgment of all humanity before the throne of God. We affirm the reality of heaven (eternal conscious fellowship with God in a renewed creation) and hell (eternal conscious separation from God). We believe in a personal devil (Satan) and the reality of the angelic and demonic spirit world. All dates and specifics of end-times events are held with appropriate humility.</p>
+    <p class="da-ref">Acts 1:11 · 1 Thessalonians 4:16–17 · Revelation 20:11–15 · 21:1–5 · Matthew 25:41–46 · Hebrews 9:27</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 11</div>
+    <div class="da-title">Marriage and Family</div>
+    <p class="da-body">We believe that marriage, as designed by God in Genesis 2:18–24, is the covenantal union of one man and one woman for life — a reflection of the relationship between Christ and His Church (Ephesians 5:22–33). We believe in the sanctity of human life from conception to natural death. We believe that human sexuality is a gift from God to be expressed exclusively within the covenant of biblical marriage, and that all sexual activity outside this covenant — including fornication, adultery, pornography, and same-sex sexual practice — is contrary to God's design and requires repentance and redemptive grace.</p>
+    <p class="da-ref">Genesis 1:27 · 2:18–24 · Ephesians 5:22–33 · Hebrews 13:4 · Romans 1:26–27 · 1 Corinthians 6:18–20</p>
+  </div>
+
+  <div class="doctrine-article">
+    <div class="da-num">Article 12</div>
+    <div class="da-title">The Christian Life and Stewardship</div>
+    <p class="da-body">We believe that every Christian is called to a life of holiness, discipleship, and sacrificial service — pursuing the character of Christ through the spiritual disciplines, submission to Scripture, and fellowship within the Body. We believe in biblical stewardship — the faithful management of time, talents, and finances as gifts from God — including systematic giving (the tithe as a biblical starting point), generous support of the church's mission, and care for the poor and vulnerable in our community and world.</p>
+    <p class="da-ref">1 Peter 1:15–16 · Romans 12:1–2 · Galatians 5:22–25 · Malachi 3:10 · 2 Corinthians 9:6–7 · Matthew 25:31–46</p>
+  </div>
+
+  <div class="sig-block">
+    <p style="font-family:'Playfair Display',serif; font-size:15px; font-style:italic; color:var(--navy); text-align:center; margin-bottom:24px;">I have read, understood, and sincerely affirm the above Statement of Faith as consistent with my personal convictions and with the teaching of Holy Scripture.</p>
+    <div class="sig-grid">
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Name (Print)</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Signature & Date</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Ministry Role / Office</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Witnessed By</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     PART 3 — CHURCH COVENANT
+══════════════════════════════════ -->
+<div class="sec-head" id="covenant">
+  <p class="sec-label">Document Three — Appendix B</p>
+  <h2>The Church Covenant</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">The Church Covenant is the mutual commitment that every member makes to God and to one another. It is not a legal contract — it is a sacred promise. It defines the culture and character of the community. Read it at every membership ceremony, revisit it annually as a congregation.</p>
+</div>
+
+<div class="document">
+  <div class="doc-watermark">COVENANT</div>
+  <div class="doc-header">
+    <div class="doc-church-name">[NAME OF YOUR CHURCH]</div>
+    <div class="doc-title">Church Covenant — Appendix B</div>
+    <div class="doc-date">"As iron sharpens iron, so one person sharpens another." — Proverbs 27:17</div>
+  </div>
+
+  <p style="font-family:'Libre Baskerville',serif; font-style:italic; font-size:16.5px; color:var(--navy); line-height:2; margin-bottom:24px;">Having been led by the grace of God to repent of our sins and place our faith in the Lord Jesus Christ — having been baptized in His name and received into this congregation of His Church — we solemnly and joyfully covenant with God and with one another to walk together in Christian love, to strive for the advancement of this church in knowledge, holiness, and comfort, and to promote its prosperity and spirituality. We will sustain its worship, ordinances, discipline, and doctrines.</p>
+
+  <p style="font-family:'Crimson Pro',serif; font-size:16.5px; color:var(--ink); line-height:1.9; margin-bottom:16px;"><strong>In the Pursuit of Holiness:</strong> We will exercise a Christian care and watchfulness over each other, and faithfully warn, rebuke, and encourage one another as the need arises. We will remember each other in prayer. We will walk circumspectly in the world, denying ungodliness and worldly lusts, being honest and just in our dealings with all people, and showing kindness and charity to those in need.</p>
+
+  <p style="font-family:'Crimson Pro',serif; font-size:16.5px; color:var(--ink); line-height:1.9; margin-bottom:16px;"><strong>In the Gathered Life of the Church:</strong> We will not neglect to meet together as the body of Christ. We will bring our families, if we have them, to the house of God. We will endeavor to raise our children in the nurture and admonition of the Lord. We will submit ourselves to the biblical oversight of the elders who watch over our souls.</p>
+
+  <p style="font-family:'Crimson Pro',serif; font-size:16.5px; color:var(--ink); line-height:1.9; margin-bottom:16px;"><strong>In Financial Stewardship:</strong> We will cheerfully and regularly contribute of our means to support the ministry of the Gospel, the relief of the poor, and the spread of the Kingdom of Christ throughout the world. We will honor God with our finances as an act of worship and trust.</p>
+
+  <p style="font-family:'Crimson Pro',serif; font-size:16.5px; color:var(--ink); line-height:1.9; margin-bottom:16px;"><strong>In Mission:</strong> We will work and pray for the unity of the Spirit among us and the peace and purity of the Church universal. We will be zealous in our efforts to advance the mission of Christ — in our community, our nation, and to the ends of the earth — bearing witness through the way we live and the Gospel we proclaim.</p>
+
+  <p style="font-family:'Crimson Pro',serif; font-size:16.5px; color:var(--ink); line-height:1.9; margin-bottom:24px;"><strong>In Departure:</strong> When we remove from this place, we will as soon as possible unite with some other church where we can carry out the spirit of this covenant and the principles of God's Word.</p>
+
+  <div style="text-align:center; padding:20px; background:var(--parchment); border:1px solid var(--gold); border-radius:5px; margin-bottom:24px;">
+    <p style="font-family:'Playfair Display',serif; font-size:16px; font-style:italic; color:var(--navy); margin:0;">May the grace of the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit be with us all. Amen.</p>
+  </div>
+
+  <div class="sig-grid">
+    <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Member Signature</div></div>
+    <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Date of Covenant</div></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     PART 4 — ANNUAL PLANNING SYSTEM
+══════════════════════════════════ -->
+<div class="sec-head" id="annual">
+  <p class="sec-label">Document Four</p>
+  <h2>Annual Ministry Planning System</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">The minister who fails to plan, plans to fail. This planning system gives the local church a complete annual framework — from prophetic vision to practical calendar, from budget to metrics — ensuring that every activity serves the mission and no resource is wasted.</p>
+</div>
+
+<div class="callout">
+  <span class="label">The Order of Ministry Planning</span>
+  <p>Pray before you plan. Hear before you strategize. The annual plan is not a corporate projection — it is a prophetically informed stewardship of the resources God has entrusted. Always begin with extended prayer, then vision, then strategy, then calendar, then budget. Never in reverse order.</p>
+</div>
+
+<h3>Step 1 — Prophetic Foundation (December / Early January)</h3>
+<div class="plan-card">
+  <div class="plan-header"><div class="plan-title">Annual Prophetic Seeking</div><div class="plan-period">Extended Prayer Season — Before Planning Begins</div></div>
+  <div class="plan-body">
+    <p>Before any planning meeting is convened, the senior leader and eldership should spend at minimum [2–3] days in extended prayer and fasting — seeking God's specific heart for the coming year. This is not planning time; it is listening time.</p>
+    <div class="plan-grid">
+      <div class="pg-item"><h5>Questions to Bring to God</h5><p>What is God's word for this church this year? What territory is He calling us to take? What must we build? What must we release?</p></div>
+      <div class="pg-item"><h5>What to Record</h5><p>Scriptures that arrest you, prophetic impressions, themes that recur across multiple prayer sessions, burdens that persist.</p></div>
+      <div class="pg-item"><h5>The Year's Theme</h5><p>A single word, phrase, or Scripture that captures God's emphasis for the year — to be communicated to the whole congregation.</p></div>
+    </div>
+    <p style="margin-top:12px;"><strong>Annual Theme for [Year]:</strong></p>
+    <div class="pg-blank"></div>
+    <p style="margin-top:10px;"><strong>Key Scripture:</strong></p>
+    <div class="pg-blank"></div>
+    <p style="margin-top:10px;"><strong>Primary Prophetic Direction:</strong></p>
+    <div class="pg-blank"></div><div class="pg-blank"></div>
+  </div>
+</div>
+
+<h3>Step 2 — Annual Goals (January)</h3>
+<div class="plan-card">
+  <div class="plan-header"><div class="plan-title">Annual Ministry Goals</div><div class="plan-period">Set by January 31 Each Year</div></div>
+  <div class="plan-body">
+    <p>Every goal must be SMART: Specific, Measurable, Achievable, Relevant, and Time-bound. Set goals in each of the five ministry dimensions:</p>
+    <table>
+      <thead><tr><th>Dimension</th><th>Annual Goal</th><th>Measurement</th><th>By When</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Worship & Spiritual Life</strong></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td><strong>Evangelism & Growth</strong></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td><strong>Discipleship & Leadership</strong></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td><strong>Community & Mercy</strong></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td><strong>Missions & Planting</strong></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<h3>Step 3 — Annual Calendar</h3>
+<div class="plan-card">
+  <div class="plan-header"><div class="plan-title">12-Month Ministry Calendar</div><div class="plan-period">Complete for the Full Year</div></div>
+  <div class="plan-body">
+    <div class="cal-grid">
+      <div class="cal-month">JAN</div><div class="cal-month">FEB</div><div class="cal-month">MAR</div>
+      <div class="cal-month active">APR</div><div class="cal-month">MAY</div><div class="cal-month special">JUN</div>
+      <div class="cal-month">JUL</div><div class="cal-month">AUG</div><div class="cal-month active">SEP</div>
+      <div class="cal-month">OCT</div><div class="cal-month special">NOV</div><div class="cal-month">DEC</div>
+    </div>
+    <p style="font-size:13px; color:var(--mid); margin-top:8px;">■ Active = Major Ministry Events &nbsp;■ Special = Annual Milestones (Ordination, AGM, etc.)</p>
+    <table style="margin-top:16px;">
+      <thead><tr><th>Month</th><th>Major Events</th><th>Preaching Series</th><th>Special Focus</th></tr></thead>
+      <tbody>
+        <tr><td>January</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>February</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>March</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>April</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>May</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>June</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>July</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>August</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>September</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>October</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>November</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+        <tr><td>December</td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td><td><div class="pg-blank"></div></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<h3>Step 4 — Annual Budget Framework</h3>
+<div class="plan-card">
+  <div class="plan-header"><div class="plan-title">Annual Ministry Budget</div><div class="plan-period">Approved by Elder Council Before Year-End</div></div>
+  <div class="plan-body">
+    <table>
+      <thead><tr><th>Budget Category</th><th>% Allocation</th><th>Annual Amount</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Pastoral Staff & Leadership</strong></td><td>_____%</td><td>___________</td><td>Salaries, benefits, development</td></tr>
+        <tr><td><strong>Facilities & Operations</strong></td><td>_____%</td><td>___________</td><td>Rent, utilities, maintenance</td></tr>
+        <tr><td><strong>Worship & Technology</strong></td><td>_____%</td><td>___________</td><td>Sound, media, instruments</td></tr>
+        <tr><td><strong>Children & Youth Ministry</strong></td><td>_____%</td><td>___________</td><td>Curriculum, events, staff</td></tr>
+        <tr><td><strong>Evangelism & Outreach</strong></td><td>_____%</td><td>___________</td><td>Crusades, materials, media</td></tr>
+        <tr><td><strong>Discipleship & Training</strong></td><td>_____%</td><td>___________</td><td>Seminary, small groups, resources</td></tr>
+        <tr><td><strong>Missions & Church Planting</strong></td><td>≥10%</td><td>___________</td><td>Cross-cultural missions support</td></tr>
+        <tr><td><strong>Benevolence & Mercy</strong></td><td>_____%</td><td>___________</td><td>Care for the poor and vulnerable</td></tr>
+        <tr><td><strong>Administration & Legal</strong></td><td>_____%</td><td>___________</td><td>Accounting, compliance, insurance</td></tr>
+        <tr><td><strong>Reserve Fund</strong></td><td>≥5%</td><td>___________</td><td>Emergency and opportunity fund</td></tr>
+        <tr style="background:var(--parchment); font-weight:700;"><td><strong>TOTAL</strong></td><td>100%</td><td>___________</td><td>Approved by Elder Council: ___/___/___</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     PART 5 — QUARTERLY REVIEWS
+══════════════════════════════════ -->
+<div class="sec-head" id="quarterly">
+  <p class="sec-label">Document Five</p>
+  <h2>Quarterly Ministry Review System</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">What gets reviewed gets improved. A quarterly review discipline keeps the ministry on track, surfaces problems before they become crises, celebrates progress, and recalibrates the plan to current reality.</p>
+</div>
+
+<div class="plan-card">
+  <div class="plan-header"><div class="plan-title">Q1 Review — January to March</div><div class="plan-period">Conducted in April</div></div>
+  <div class="plan-body">
+    <div class="plan-grid">
+      <div class="pg-item"><h5>Worship & Attendance</h5><p>Average Sunday attendance Q1:</p><div class="pg-blank"></div><p>New members received:</p><div class="pg-blank"></div><p>Baptisms performed:</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Evangelism Fruit</h5><p>Conversions recorded:</p><div class="pg-blank"></div><p>Gospel presentations made:</p><div class="pg-blank"></div><p>Visitors received:</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Financial Health</h5><p>Income vs. Budget:</p><div class="pg-blank"></div><p>Expenditure vs. Budget:</p><div class="pg-blank"></div><p>Missions given:</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Leadership Development</h5><p>Leaders in training:</p><div class="pg-blank"></div><p>Leaders deployed:</p><div class="pg-blank"></div><p>Small groups active:</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Top 3 Wins</h5><div class="pg-blank"></div><div class="pg-blank"></div><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Top 3 Concerns</h5><div class="pg-blank"></div><div class="pg-blank"></div><div class="pg-blank"></div></div>
+    </div>
+    <p style="margin-top:14px;"><strong>Q2 Adjustments Required:</strong></p>
+    <div class="pg-blank"></div><div class="pg-blank"></div>
+  </div>
+</div>
+
+<div class="plan-card">
+  <div class="plan-header"><div class="plan-title">Q2 Review — April to June</div><div class="plan-period">Conducted in July</div></div>
+  <div class="plan-body">
+    <div class="plan-grid">
+      <div class="pg-item"><h5>Worship & Attendance</h5><p>Average Sunday attendance Q2:</p><div class="pg-blank"></div><p>New members received:</p><div class="pg-blank"></div><p>Baptisms performed:</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Evangelism Fruit</h5><p>Conversions recorded:</p><div class="pg-blank"></div><p>Gospel presentations made:</p><div class="pg-blank"></div><p>Outreach events held:</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Financial Health</h5><p>Mid-year income vs. Budget:</p><div class="pg-blank"></div><p>Mid-year expenditure:</p><div class="pg-blank"></div><p>Budget revision needed? Y/N:</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Half-Year Goal Progress</h5><p>Goal 1 Progress (%):</p><div class="pg-blank"></div><p>Goal 2 Progress (%):</p><div class="pg-blank"></div><p>Goal 3 Progress (%):</p><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>Top 3 Wins</h5><div class="pg-blank"></div><div class="pg-blank"></div><div class="pg-blank"></div></div>
+      <div class="pg-item"><h5>H2 Priorities</h5><div class="pg-blank"></div><div class="pg-blank"></div><div class="pg-blank"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     PART 6 — MINISTRY DASHBOARD
+══════════════════════════════════ -->
+<div class="sec-head" id="dashboard">
+  <p class="sec-label">Document Six</p>
+  <h2>Ministry Health Dashboard</h2>
+  <div class="sec-rule"></div>
+  <p class="sec-intro">The Ministry Health Dashboard is a single-page snapshot of the church's key health indicators — reviewed monthly by the senior pastor and quarterly by the full elder council. What you measure, you manage. What you manage, you can improve.</p>
+</div>
+
+<div class="document">
+  <div class="doc-watermark">DASHBOARD</div>
+  <div class="doc-header">
+    <div class="doc-church-name">[CHURCH NAME] — Ministry Health Dashboard</div>
+    <div class="doc-title">Monthly Snapshot</div>
+    <div class="doc-date">Month: _______________ · Year: _______________</div>
+  </div>
+
+  <table>
+    <thead><tr><th>Metric</th><th>Target</th><th>This Month</th><th>YTD</th><th>Trend</th></tr></thead>
+    <tbody>
+      <tr><td colspan="5" style="background:var(--navy); color:var(--gold-light); font-family:'Playfair Display',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; padding:8px 16px;">ATTENDANCE & GROWTH</td></tr>
+      <tr><td>Sunday Service Attendance (avg)</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>First-Time Visitors</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Second-Time Visitors</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>New Commitments to Christ</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Baptisms</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>New Members Received</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td colspan="5" style="background:var(--navy); color:var(--gold-light); font-family:'Playfair Display',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; padding:8px 16px;">DISCIPLESHIP & COMMUNITY</td></tr>
+      <tr><td>Active Small Groups</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>% Members in Small Groups</td><td>≥70%</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Corporate Prayer Attendance</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Leaders in Active Development</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Seminary Students Enrolled</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td colspan="5" style="background:var(--navy); color:var(--gold-light); font-family:'Playfair Display',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; padding:8px 16px;">FINANCIAL HEALTH</td></tr>
+      <tr><td>Total Income</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Budget Variance (Income)</td><td>±5%</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Total Expenditure</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Missions Giving (% of income)</td><td>≥10%</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Reserve Fund Balance</td><td>≥3 months opex</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td colspan="5" style="background:var(--navy); color:var(--gold-light); font-family:'Playfair Display',serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; padding:8px 16px;">PASTORAL & MISSION</td></tr>
+      <tr><td>Pastoral Visits Made</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Counselling Appointments</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Benevolence Cases Served</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Missionaries Supported</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+      <tr><td>Community Outreach Events</td><td>_______</td><td>_______</td><td>_______</td><td>↑ ↓ →</td></tr>
+    </tbody>
+  </table>
+
+  <div style="margin-top:20px; display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+    <div>
+      <h5>This Month's Greatest Win</h5>
+      <div class="pg-blank"></div><div class="pg-blank"></div>
+    </div>
+    <div>
+      <h5>This Month's Greatest Concern</h5>
+      <div class="pg-blank"></div><div class="pg-blank"></div>
+    </div>
+    <div>
+      <h5>Next Month's Top Priority</h5>
+      <div class="pg-blank"></div><div class="pg-blank"></div>
+    </div>
+    <div>
+      <h5>Prayer Focus for Next Month</h5>
+      <div class="pg-blank"></div><div class="pg-blank"></div>
+    </div>
+  </div>
+
+  <div class="sig-block" style="margin-top:24px;">
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px;">
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Senior Pastor Review</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Elder Council Chair</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Date Reviewed</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="scripture" style="margin-top:40px;">
+  <p>Unless the LORD builds the house, those who build it labor in vain. Unless the LORD watches over the city, the watchman stays awake in vain.</p>
+  <cite>Psalm 127:1 (ESV)</cite>
+</div>
+
+<div class="callout" style="margin-bottom:48px;">
+  <span class="label">The Final Word on Planning</span>
+  <p>Plans are servants, not masters. The minister who cannot deviate from the plan when the Spirit redirects is serving the plan rather than the God of the plan. Hold your plans firmly enough to give them structure, and loosely enough to release them when the Lord says otherwise. Habakkuk 2:2 — write the vision; Proverbs 19:21 — but the Lord's purpose prevails.</p>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- FOOTER -->
+<div class="site-footer">
+  <div class="sf-title">Boyon Leadership Academy University · Complete Institutional Documents</div>
+  <p class="sf-verse">"Commit your work to the LORD, and your plans will be established." — Proverbs 16:3</p>
+  <div class="sf-rule"></div>
+  <p class="sf-meta">Church Constitution · Statement of Faith · Church Covenant · Annual Planning System · Ministry Dashboard</p>
+  <p style="font-family:'Crimson Pro',serif; font-size:13px; color:rgba(255,255,255,.35); margin-top:10px; font-style:italic;">Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal</p>
+</div>
+
+</body>
+</html>

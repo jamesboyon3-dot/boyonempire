@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses 07 & 08 — Fivefold Ministry & Practical Leadership | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--sage:#1E3A2E;--royal:#1A1A50;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+.cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover-c07{background:linear-gradient(150deg,#100020 0%,#1A0A40 55%,#0A1A30 100%);}
+.cover-c08{background:linear-gradient(150deg,#001A10 0%,#0A2A1A 55%,#1A1A30 100%);}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 25%,rgba(184,134,11,.18) 0%,transparent 65%);}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;opacity:.85;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(16,0,32,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+/* MINISTRY PROFILE */
+.office-section{background:white;border:1px solid #D4C4A0;border-radius:8px;overflow:hidden;margin:30px 0;}
+.office-header{padding:22px 28px;display:flex;align-items:center;gap:16px;}
+.office-icon{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0;}
+.office-title{font-family:'Playfair Display',serif;font-size:24px;color:white;font-weight:800;}
+.office-ref{font-family:'Crimson Pro',serif;font-size:14px;color:rgba(255,255,255,.75);}
+.office-body{padding:24px 28px;}
+.office-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px;}
+.og-box{background:var(--parchment);padding:16px 18px;border-radius:5px;}
+.og-box h5{margin:0 0 8px;font-family:'Playfair Display',serif;font-size:14px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.og-box ul{list-style:none;padding:0;margin:0;}
+.og-box ul li{font-family:'Crimson Pro',serif;font-size:15px;color:var(--ink);padding:3px 0;border-bottom:1px dotted #D4C4A055;display:flex;gap:7px;}
+.og-box ul li::before{content:'◆';color:var(--gold);font-size:8px;margin-top:7px;flex-shrink:0;}
+.office-warning{background:#FFF5F5;border:1px solid #E8AAAA;border-radius:5px;padding:14px 18px;margin-top:10px;}
+.office-warning p{font-size:15px;color:#5C1A1A;margin:0;}
+.office-warning strong{color:var(--crimson);}
+/* PRACTICAL STEPS */
+.step-block{background:white;border:1px solid #D4C4A0;border-radius:6px;padding:20px 24px;margin-bottom:14px;display:flex;gap:18px;}
+.step-num{min-width:44px;height:44px;background:var(--navy);color:var(--gold-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:16px;font-weight:700;flex-shrink:0;}
+.step-body h5{margin:0 0 5px;font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.step-body p{font-size:15.5px;color:#2C2416;margin:0;}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+.part-banner{text-align:center;padding:60px 40px;margin:40px 0 0;}
+.part-banner h2{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,48px);color:var(--navy);font-weight:900;margin-bottom:8px;}
+.part-banner h2 em{color:var(--crimson);font-style:italic;}
+.part-banner p{font-family:'Libre Baskerville',serif;font-size:17px;color:var(--mid);font-style:italic;max-width:560px;margin:0 auto;}
+.part-rule{width:80px;height:3px;background:linear-gradient(90deg,var(--gold),var(--crimson));margin:20px auto;}
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+@media(max-width:700px){.two-col,.office-grid{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<!-- COURSE 07 COVER -->
+<div class="cover cover-c07">
+  <p class="cover-course">Boyon Leadership Academy University · Course 07</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">⚓</div>
+  <h1>The <em>Fivefold Ministry</em><br>in Depth</h1>
+  <p class="cover-desc">A Complete Theological and Practical Study of Each Office — Apostle, Prophet, Evangelist, Pastor, and Teacher — with Calling Identification, Training Frameworks, and Ministry Deployment</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta"><span>5 Units · 10 Lectures</span><span>Fivefold Ministry Seminary</span><span>Ministry Track</span></div>
+</div>
+
+<nav class="sticky-nav">
+  <span class="brand">Courses 07–08</span>
+  <a href="#c07u1">Fivefold Foundation</a>
+  <a href="#apostle">The Apostle</a>
+  <a href="#prophet">The Prophet</a>
+  <a href="#evangelist">The Evangelist</a>
+  <a href="#pastor">The Pastor</a>
+  <a href="#teacher">The Teacher</a>
+  <a href="#c08">Practical Leadership</a>
+  <a href="#church-plant">Church Planting</a>
+  <a href="#prayer-warfare">Prayer & Warfare</a>
+  <a href="#leadership-dev">Leadership Dev</a>
+</nav>
+
+<div class="wrap">
+
+<!-- C07 UNIT 1 -->
+<div class="lesson-header" id="c07u1">
+  <p class="lesson-tag">Course 07 · Unit 1</p>
+  <h2>The Biblical Foundation of the Fivefold Ministry</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">God's design for the equipping of the Church is not a single gifted leader doing everything while the congregation watches. It is five distinct graces flowing through five distinct ministry offices — each carrying a different dimension of Christ's own ministry into the Body — working together until every member is fully equipped for the work of ministry.</p>
+</div>
+
+<div class="lecture-div"><p class="lnum">Lecture 1</p><h3>Ephesians 4:11–16 — The Architecture of the Fivefold Ministry</h3></div>
+
+<div class="scripture">
+  <p>And He Himself gave some to be apostles, some prophets, some evangelists, and some pastors and teachers, for the equipping of the saints for the work of ministry, for the edifying of the body of Christ, till we all come to the unity of the faith and of the knowledge of the Son of God, to a perfect man, to the measure of the stature of the fullness of Christ.</p>
+  <cite>Ephesians 4:11–13 (NKJV)</cite>
+</div>
+
+<h3>1.1 Christ as the Source</h3>
+<p>The five ministry gifts are not institutional positions invented by the Church — they are ascension gifts given by the triumphant Christ to His Body (Ephesians 4:7–8, citing Psalm 68:18). The ascended Lord, having defeated sin, death, and the powers of darkness, now pours out His own ministry on the Church through these five offices. Each fivefold minister carries a specific dimension of Christ's own ministry: apostles carry His sending authority, prophets carry His prophetic voice, evangelists carry His harvest anointing, pastors carry His shepherding heart, and teachers carry His teaching grace.</p>
+
+<h3>1.2 The Three-Part Purpose</h3>
+<p>Ephesians 4:12–13 gives the specific purpose of the fivefold gifts in three successive clauses:</p>
+<ol>
+  <li><strong>"For the equipping of the saints"</strong> — The primary purpose is not to do ministry for the saints but to equip the saints to do ministry. The fivefold minister is a trainer and developer of the whole congregation. Success is measured not by how much the minister does but by how much the saints can do.</li>
+  <li><strong>"For the work of ministry"</strong> — Every member of the Body is called to ministry. The congregation is not an audience for a professional performer — it is an army equipped for battle by its officers.</li>
+  <li><strong>"For the edifying of the body of Christ"</strong> — The final goal is the building up of the whole Body into maturity — "to the measure of the stature of the fullness of Christ" (v.13). The Church should be continuously growing more like Jesus in every dimension — doctrinally, morally, missionally, and spiritually.</li>
+</ol>
+
+<h3>1.3 The Five Offices as Christ's Five Dimensions</h3>
+<table>
+<thead><tr><th>Office</th><th>Dimension of Christ</th><th>Primary Focus</th><th>Key Gift Characteristic</th></tr></thead>
+<tbody>
+<tr><td><strong>Apostle</strong></td><td>Christ as Sent One — the original Apostle (Hebrews 3:1)</td><td>Foundation, mission, church planting, translocal leadership</td><td>Authority, pioneering, strategic vision, supernatural confirmation</td></tr>
+<tr><td><strong>Prophet</strong></td><td>Christ as Prophet — the Word of God incarnate</td><td>Hearing and declaring God's word, intercession, revelation, forthtelling</td><td>Sensitivity to the Spirit, prophetic insight, courage to speak</td></tr>
+<tr><td><strong>Evangelist</strong></td><td>Christ as Preacher — "The Spirit of the Lord is upon Me to preach..." (Luke 4:18)</td><td>Proclaiming the Gospel, harvesting souls, equipping the Church for witness</td><td>Burning love for the lost, clarity of Gospel proclamation, harvest anointing</td></tr>
+<tr><td><strong>Pastor</strong></td><td>Christ as Good Shepherd — "I am the Good Shepherd" (John 10:11)</td><td>Shepherding, caring, feeding, protecting, sustaining the flock</td><td>Compassion, patience, long-term nurture, protective discernment</td></tr>
+<tr><td><strong>Teacher</strong></td><td>Christ as Teacher — "You call Me Teacher and Lord, and you say well" (John 13:13)</td><td>Systematic doctrine, discipleship, biblical depth, training leadership</td><td>Love of truth, clarity, patience with learners, doctrinal precision</td></tr>
+</tbody>
+</table>
+
+<h3>1.4 Identifying Your Fivefold Calling</h3>
+<p>Not every minister has a primary fivefold calling in every office — but every minister operates in multiple gifts in secondary ways. Identifying your primary calling is one of the most important acts of self-knowledge for effective ministry. The markers of a genuine fivefold calling:</p>
+<ul>
+  <li><strong>Internal witness:</strong> A deep, settled sense of divine appointment that persists through discouragement, opposition, and doubt</li>
+  <li><strong>Observable fruit:</strong> The specific fruit associated with the office — apostles plant churches, prophets hear accurately, evangelists see conversions, pastors produce mature disciples, teachers produce doctrinally grounded believers</li>
+  <li><strong>External confirmation:</strong> Trusted spiritual fathers and peers who recognize and affirm the calling — calling without external confirmation is not yet ready to be deployed at the highest levels</li>
+  <li><strong>A grace for the burdens:</strong> Every office carries specific burdens — the apostle bears the burden of many churches, the prophet bears the weight of unpopular truth, the evangelist bears the anguish for the lost. If you don't feel those burdens, you may not carry that office primarily.</li>
+</ul>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — C07 Unit 1</div><div class="wb-sub">Fivefold Foundation & Calling Identification</div></div></div>
+  <div class="wb-q"><p>1. Which of the five offices do you believe is your primary calling? What specific fruit, internal witness, and external confirmations support this? Be as specific as possible.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Which secondary office most consistently operates through your ministry? Give three recent examples of it operating.</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Read Ephesians 4:11–16 in its entirety. What specific thing would need to change in your current ministry for the fivefold gifting to fulfill its purpose in Ephesians 4:12 — "for the equipping of the saints for the work of ministry"?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- THE APOSTLE -->
+<div id="apostle">
+<div class="office-section">
+  <div class="office-header" style="background:linear-gradient(135deg,#1A2340,#0D1526);">
+    <div class="office-icon" style="background:rgba(184,134,11,.2);">⚓</div>
+    <div>
+      <div class="office-title">The Apostle — Foundation & Mission</div>
+      <div class="office-ref">Ephesians 2:20; 4:11 · 1 Corinthians 12:28 · Acts 13:1–4 · Romans 15:20</div>
+    </div>
+  </div>
+  <div class="office-body">
+    <div class="office-grid">
+      <div class="og-box">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Church planting in unreached territories</li>
+          <li>Establishing doctrinal foundations in new works</li>
+          <li>Translocal oversight of multiple congregations</li>
+          <li>Breaking spiritual ground in new regions</li>
+          <li>Raising up and releasing fivefold ministers</li>
+          <li>Confirming churches through laying on of hands</li>
+          <li>Apostolic signs and wonders (2 Cor 12:12)</li>
+          <li>Strategic Kingdom vision and architecture</li>
+        </ul>
+      </div>
+      <div class="og-box">
+        <h5>Character Requirements</h5>
+        <ul>
+          <li>Extraordinary sacrificial commitment</li>
+          <li>Willingness to suffer for the Gospel (2 Cor 11:23–28)</li>
+          <li>Fatherly nurture toward spiritual children</li>
+          <li>Apostolic authority that produces lasting fruit</li>
+          <li>Freedom from financial exploitation</li>
+          <li>Team-building rather than solo ministry</li>
+          <li>Ability to govern without controlling</li>
+          <li>Long-term perseverance in hostile soil</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>The Apostolic Calling in the African Context</h4>
+    <p>The African apostle operates in one of the most spiritually and missionally dynamic contexts in human history. The continent that was the world's most mission-receiving region for two centuries is now one of its most mission-sending regions. African apostolic ministry today is characterized by: extraordinary spiritual authority and supernatural confirmation, a communal rather than individualistic model of church, apostolic networks built on genuine relationship rather than institutional structure, and an eschatological urgency that drives missionary expansion.</p>
+
+    <h4>The Pauline Model of Apostolic Ministry</h4>
+    <p>Paul's apostolic method in Acts and his letters provides the permanent template for apostolic ministry:</p>
+    <ol>
+      <li><strong>Divine commissioning:</strong> "Separate to Me Barnabas and Saul for the work to which I have called them" (Acts 13:2) — apostolic ministry begins with clear divine call, confirmed by community and leadership</li>
+      <li><strong>Team formation:</strong> Paul never planted churches alone; his teams varied by assignment, but he consistently worked apostolically through community</li>
+      <li><strong>Urban strategic centers:</strong> Ephesus, Corinth, Philippi, Rome — Paul targeted cities from which the Gospel would radiate to the surrounding region</li>
+      <li><strong>Establishing and entrusting:</strong> He planted, taught, appointed elders, and moved on — never creating permanent dependency</li>
+      <li><strong>Ongoing apostolic relationship:</strong> Letters, emissaries, and return visits maintained the apostolic relationship without micromanagement</li>
+    </ol>
+
+    <div class="office-warning">
+      <p><strong>⚠ Apostolic Abuse Patterns to Avoid:</strong> Demanding unconditional loyalty from churches in the network; using "apostolic covering" language to extract financial tribute; refusing to release churches or leaders into full independence; building an empire of personal loyalty rather than a genuine Kingdom network; claiming special revelation that contradicts Scripture; using apostolic title without apostolic fruit.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- THE PROPHET -->
+<div id="prophet">
+<div class="office-section">
+  <div class="office-header" style="background:linear-gradient(135deg,#2A1A00,#1A1000);">
+    <div class="office-icon" style="background:rgba(184,134,11,.2);">🔥</div>
+    <div>
+      <div class="office-title">The Prophet — Voice & Vision</div>
+      <div class="office-ref">Ephesians 4:11 · 1 Corinthians 14:3 · Acts 2:17–18 · Amos 3:7</div>
+    </div>
+  </div>
+  <div class="office-body">
+    <div class="office-grid">
+      <div class="og-box">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Hearing and declaring the word of the Lord</li>
+          <li>Edification, exhortation, and comfort (1 Cor 14:3)</li>
+          <li>Calling the Church to repentance and alignment</li>
+          <li>Revealing hidden things by the Spirit</li>
+          <li>Prophetic intercession and spiritual mapping</li>
+          <li>Confirming divine direction for apostolic leaders</li>
+          <li>Equipping the congregation for prophetic ministry</li>
+          <li>Standing as a watchman for the community and nation</li>
+        </ul>
+      </div>
+      <div class="og-box">
+        <h5>Character Requirements</h5>
+        <ul>
+          <li>Deep intimacy with God above all public ministry</li>
+          <li>Sensitivity to the Spirit's movement and voice</li>
+          <li>Boldness to speak uncomfortable truth in love</li>
+          <li>Willingness to be tested and to submit prophecy to accountability</li>
+          <li>Freedom from approval-seeking and people-pleasing</li>
+          <li>Humility that acknowledges when one has missed it</li>
+          <li>Love as the governing motivation of all prophetic delivery</li>
+          <li>Theological grounding in Scripture to test the spirit's voice</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Developing a Prophetic Culture in Your Church</h4>
+    <p>1 Corinthians 14:1 commands us to "earnestly desire the spiritual gifts, especially that you may prophesy." The prophetic ministry is not reserved for specialists — it is available to every Spirit-filled believer in measure (Acts 2:17). The church that does not have a prophetic culture is operating below New Covenant capacity. The church that has prophetic activity without accountability and order is dangerous. The goal is a biblically structured, pastorally governed, Spirit-empowered prophetic culture.</p>
+
+    <h4>The Seven Tests of Prophetic Accuracy</h4>
+    <ol>
+      <li><strong>Does it align with Scripture?</strong> (Deuteronomy 13:1–3; Isaiah 8:20) — Any word that contradicts Scripture is false, regardless of the power that accompanied it</li>
+      <li><strong>Does it exalt Christ?</strong> (Revelation 19:10) — The spirit of prophecy is the testimony of Jesus; true prophecy always glorifies Him, never the prophet</li>
+      <li><strong>Does it produce life or manipulation?</strong> (1 Corinthians 14:3) — Edification, exhortation, and comfort are the marks of genuine prophecy; control, fear, and coercion are the marks of the counterfeit</li>
+      <li><strong>Does predictive content come to pass?</strong> (Deuteronomy 18:22) — For dated or specific predictions, the test of fulfillment applies</li>
+      <li><strong>Is the prophet's life consistent with the word?</strong> (Matthew 7:15–20) — False prophets are known by their fruit; personal holiness and prophetic accuracy are connected</li>
+      <li><strong>Does it bear witness with the elders?</strong> (1 Corinthians 14:29; 2 Corinthians 13:1) — Significant prophetic direction is confirmed by the community, not unilaterally acted upon</li>
+      <li><strong>Does it create independence from the Body or deeper engagement?</strong> — True prophetic words draw people more deeply into community, accountability, and the Church; false words create elitist independence</li>
+    </ol>
+
+    <div class="office-warning">
+      <p><strong>⚠ Prophetic Abuse Patterns to Avoid:</strong> Charging money for prophetic ministry; prophesying in ways that create financial obligation ("give this seed or this judgment will fall"); predicting specific deaths, divorces, or catastrophes for individuals; using prophetic words to control marriage, ministry decisions, or financial choices of others; refusing to submit prophetic words to pastoral accountability; claiming prophetic authority while refusing prophetic testing.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- THE EVANGELIST -->
+<div id="evangelist">
+<div class="office-section">
+  <div class="office-header" style="background:linear-gradient(135deg,#1E3A2E,#0A2018);">
+    <div class="office-icon" style="background:rgba(30,200,100,.15);">🌾</div>
+    <div>
+      <div class="office-title">The Evangelist — Harvest & Proclamation</div>
+      <div class="office-ref">Ephesians 4:11 · Acts 8:4–8 · Acts 21:8 · 2 Timothy 4:5</div>
+    </div>
+  </div>
+  <div class="office-body">
+    <div class="office-grid">
+      <div class="og-box">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Proclamation of the Gospel to the unsaved</li>
+          <li>Leading people to personal faith in Christ</li>
+          <li>Mass evangelism and crusade ministry</li>
+          <li>Signs and wonders confirming the Gospel message</li>
+          <li>Equipping the whole church for personal witness</li>
+          <li>Cross-cultural and frontier evangelism</li>
+          <li>Media evangelism — radio, TV, digital platforms</li>
+          <li>Harvesting in spiritually prepared fields</li>
+        </ul>
+      </div>
+      <div class="og-box">
+        <h5>Character Requirements</h5>
+        <ul>
+          <li>Burning, non-negotiable love for the lost</li>
+          <li>Doctrinal clarity on the Gospel message</li>
+          <li>Expectation of the Spirit's convicting power</li>
+          <li>Relational bridge-building with unbelievers</li>
+          <li>Urgency without manipulation</li>
+          <li>Cultural intelligence and adaptability</li>
+          <li>Willingness to go where others won't</li>
+          <li>Dependence on the Holy Spirit for supernatural confirmation</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Philip the Evangelist — The Biblical Model (Acts 8)</h4>
+    <p>Philip provides the most detailed portrait of the evangelist's ministry in the New Testament. Three dimensions of his ministry at Samaria (Acts 8:4–8): he <em>proclaimed Christ</em> (the content — uncompromising Gospel proclamation), the crowds <em>paid attention</em> as they heard and saw the signs (miraculous confirmation creating openness), and there was <em>great joy</em> (the emotional and social fruit of genuine conversion). Then Acts 8:26–40: the same Philip who had just overseen mass revival immediately responds to a divine directive to minister to one individual — the Ethiopian eunuch — demonstrating that the evangelistic anointing operates equally in crowd and conversation, in stadium and desert road.</p>
+
+    <h4>The Evangelist's Complete Gospel</h4>
+    <p>The evangelist must be able to articulate a clear, complete, biblically faithful Gospel presentation. Every element matters:</p>
+    <ol>
+      <li><strong>God:</strong> Creator, holy, loving, righteous Judge — the standard from which we have fallen</li>
+      <li><strong>Man:</strong> Created in God's image, fallen through sin, spiritually dead, guilty before God, unable to save himself</li>
+      <li><strong>Christ:</strong> The eternal Son of God who became man, lived sinlessly, died as our substitute bearing God's just judgment against sin, rose bodily from the dead, and ascended to the Father's right hand</li>
+      <li><strong>Response:</strong> Repentance (turning from sin and self-government) and faith (personal trust in Christ alone for forgiveness and new life) — resulting in justification, new birth, and the indwelling Holy Spirit</li>
+      <li><strong>Promise:</strong> Eternal life, forgiveness of all sin, adoption as God's child, the gift of the Holy Spirit, and the hope of resurrection and glory</li>
+    </ol>
+
+    <div class="office-warning">
+      <p><strong>⚠ Evangelistic Pitfalls to Avoid:</strong> High-pressure manipulation that produces false conversions; promise of material blessings as the primary motivation for conversion; mass baptism without adequate discipleship infrastructure; neglecting to hand converts to local churches for ongoing care; spectacular ministry that builds the evangelist's name rather than the local Church.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- THE PASTOR -->
+<div id="pastor">
+<div class="office-section">
+  <div class="office-header" style="background:linear-gradient(135deg,#1A2340,#0A1030);">
+    <div class="office-icon" style="background:rgba(184,134,11,.2);">🐑</div>
+    <div>
+      <div class="office-title">The Pastor — Shepherding & Care</div>
+      <div class="office-ref">Ephesians 4:11 · John 10:11–18 · 1 Peter 5:2–4 · Acts 20:28–31</div>
+    </div>
+  </div>
+  <div class="office-body">
+    <div class="office-grid">
+      <div class="og-box">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Feeding the flock through consistent Word ministry</li>
+          <li>Protecting from false teaching and spiritual predators</li>
+          <li>Pastoral counselling and soul care</li>
+          <li>Walking with people through crisis, grief, and illness</li>
+          <li>Creating cultures of genuine belonging and family</li>
+          <li>Administering the sacraments</li>
+          <li>Overseeing the community's spiritual health</li>
+          <li>Developing small-group pastoral infrastructure</li>
+        </ul>
+      </div>
+      <div class="og-box">
+        <h5>Character Requirements (1 Timothy 3)</h5>
+        <ul>
+          <li>Above reproach in all observable conduct</li>
+          <li>Genuine love for people — not ministry position</li>
+          <li>Patience with the slow process of spiritual growth</li>
+          <li>Ability and willingness to teach the Word</li>
+          <li>Stable, well-governed home and marriage</li>
+          <li>Hospitable — opens home and table freely</li>
+          <li>Not greedy or financially compromised</li>
+          <li>Good reputation with outsiders (non-Christians)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>The Three Pastoral Metaphors</h4>
+    <div class="two-col">
+      <div class="card">
+        <h5>Shepherd (John 10; 1 Peter 5)</h5>
+        <p>Knows each sheep by name; goes before to lead; guards the flock from wolves; seeks the one that is lost; lays down his life. The model is sacrificial, relational, and protective. The shepherd who does not know their sheep is managing an institution, not pastoring a community.</p>
+      </div>
+      <div class="card">
+        <h5>Physician (Luke 4:23; James 5:14–15)</h5>
+        <p>Diagnoses the spiritual condition of individual believers with discernment; applies the remedies of Word, prayer, sacrament, and community; follows up to confirm healing; knows when to refer to a specialist. The pastor is a physician of souls.</p>
+      </div>
+      <div class="card">
+        <h5>Father (1 Corinthians 4:15; 1 Thessalonians 2:11)</h5>
+        <p>Paul's maternal and paternal language for his pastoral relationships is striking: he describes himself as both a nursing mother and a father to his congregations. Pastoral care is parental care — investing deeply in spiritual children until they come to full stature.</p>
+      </div>
+      <div class="card">
+        <h5>Steward (1 Corinthians 4:1–2; Titus 1:7)</h5>
+        <p>The pastor is not the owner of the flock — Christ is. The pastor is the steward, entrusted with what belongs to another. Stewardship demands fidelity, transparency, and accountability. The flock is never "my sheep" in an absolute sense; they are always "His sheep, entrusted to my care."</p>
+      </div>
+    </div>
+
+    <div class="office-warning">
+      <p><strong>⚠ Pastoral Pitfalls to Avoid:</strong> Building the congregation's emotional dependence on the pastor rather than on Christ; using pastoral access to manipulate or control; building a congregation so dependent on the pastor's personality that it cannot function in their absence; neglecting the Word ministry for administrative busyness; failure to build a pastoral team that extends care beyond what one person can provide.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- THE TEACHER -->
+<div id="teacher">
+<div class="office-section">
+  <div class="office-header" style="background:linear-gradient(135deg,#2A1A00,#301E00);">
+    <div class="office-icon" style="background:rgba(184,134,11,.2);">📚</div>
+    <div>
+      <div class="office-title">The Teacher — Doctrine & Discipleship</div>
+      <div class="office-ref">Ephesians 4:11 · Romans 12:7 · James 3:1 · 2 Timothy 2:2 · Titus 2:1</div>
+    </div>
+  </div>
+  <div class="office-body">
+    <div class="office-grid">
+      <div class="og-box">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Systematic teaching of biblical doctrine</li>
+          <li>Training and discipling ministry leaders</li>
+          <li>Developing educational curricula and resources</li>
+          <li>Clarifying complex theological questions</li>
+          <li>Grounding the Church in theological foundations</li>
+          <li>Refuting false doctrine with precision and grace</li>
+          <li>Long-form exposition of Scripture</li>
+          <li>Written resources — books, manuals, curricula</li>
+        </ul>
+      </div>
+      <div class="og-box">
+        <h5>Character Requirements</h5>
+        <ul>
+          <li>Deep, consistent love for Scripture</li>
+          <li>Accuracy and precision in handling the Word</li>
+          <li>Patience with learners at every level</li>
+          <li>Humility that acknowledges the limits of one's knowledge</li>
+          <li>Accountability for the influence of teaching on others</li>
+          <li>Living consistently with what one teaches</li>
+          <li>Willingness to be corrected when wrong</li>
+          <li>Making truth accessible without making it shallow</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>The Teacher's Accountability — James 3:1</h4>
+    <div class="scripture">
+      <p>Not many of you should become teachers, my brothers, for you know that we who teach will be judged with greater strictness.</p>
+      <cite>James 3:1 (ESV)</cite>
+    </div>
+    <p>Teaching carries unique spiritual accountability because its influence is multiplied — the teacher who gets it wrong injures not one person but many, and not once but repeatedly, as the error is passed on. This is why James warns against the rush to the teaching office. It is also why the teacher must be the most rigorously self-examining of all the fivefold ministers — regularly asking: "Am I teaching what the text actually says? Am I living what I am teaching? Am I open to correction when I have missed the mark?"</p>
+
+    <div class="office-warning">
+      <p><strong>⚠ Teaching Pitfalls to Avoid:</strong> Teaching what you have not first personally practiced; using technical theological knowledge to impress rather than edify; building disciples who are dependent on the teacher rather than on Christ and His Word; refusing correction with intellectual arrogance; teaching truth without love (producing pride rather than transformation).</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Course 07 Final</div><div class="wb-sub">Fivefold Ministry in Depth — Personal Deployment Plan</div></div></div>
+  <div class="wb-q"><p>1. Write a one-page personal statement of your fivefold calling — your primary office, its biblical basis, the confirmations you have received, and how it is currently being expressed in your ministry.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. For your primary office, identify: (a) three specific strengths you currently operate in powerfully, (b) three specific growth areas that must be developed, and (c) three people in your life who can speak truthfully into both.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. How does your church currently make room for all five offices to function? Which offices are underrepresented? What would you do to bring the missing offices into expression in your congregation?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+</div><!-- end C07 wrap -->
+
+<!-- ═══════════ COURSE 08 ═══════════ -->
+<div class="cover cover-c08" style="min-height:50vh;">
+  <p class="cover-course">Boyon Leadership Academy University · Course 08</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">🏛️</div>
+  <h1>Practical Ministry &<br><em>Leadership Development</em></h1>
+  <p class="cover-desc">Church Planting, Preaching Excellence, Prayer & Spiritual Warfare, Marriage Ministry, Deliverance, and Building the Next Generation of Leaders</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta"><span>6 Units · 12 Lectures</span><span>Practical Ministry Track</span><span>Fivefold Ministry Seminary</span></div>
+</div>
+
+<div class="wrap">
+
+<div class="part-banner" id="c08">
+  <h2>Course 08: <em>Practical Ministry</em></h2>
+  <div class="part-rule"></div>
+  <p>Theology must become practice. This course is your field manual — the tools, frameworks, and workbooks you carry into the daily reality of ministry. Every section is immediately applicable.</p>
+</div>
+
+<!-- CHURCH PLANTING -->
+<div class="lesson-header" id="church-plant">
+  <p class="lesson-tag">Course 08 · Unit 1</p>
+  <h2>Church Planting: From Vision to Congregation</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Church planting is not a program — it is a redemptive act. Every new local church is a new embassy of the Kingdom, a new outpost of heaven in enemy-occupied territory. It is the most strategic and most costly act of apostolic ministry.</p>
+</div>
+
+<div class="lecture-div"><p class="lnum">Lecture 1</p><h3>The Complete Church Planting Process — Vision to Launch</h3></div>
+
+<h3>Phase 1 — The Preparation Season (6–18 months before launch)</h3>
+
+<div class="step-block">
+  <div class="step-num">1</div>
+  <div class="step-body"><h5>Receive and Test the Vision</h5>
+  <p>Before doing anything else, spend extended time in prayer and fasting seeking clarity on: the specific location or people group, the particular expression of church you are called to build, and the timing of God. Write the vision with specificity (Habakkuk 2:2). Submit it to your apostolic covering for affirmation. Do not proceed on enthusiasm alone — wait for settled clarity and external confirmation.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">2</div>
+  <div class="step-body"><h5>Research Your Community</h5>
+  <p>Know the territory before you enter it: What is the religious landscape? How many existing churches? What are the major spiritual strongholds (historically documented patterns of sin, oppression, or poverty)? What are the demographic needs — age, language, socioeconomic status? What is the cultural communication style? What existing community structures could be bridges for the Gospel? This research shapes your strategy, your communication style, and your prayer priorities.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">3</div>
+  <div class="step-body"><h5>Build the Core Team</h5>
+  <p>A healthy church plant begins with a healthy core team. Identify 8–25 committed believers who share the vision, bring complementary gifts, and demonstrate genuine covenant commitment. Look for: at least one person with pastoral gifts (for care), one with evangelistic gifts (for outreach), one with administrative gifts (for governance), and one with intercessory gifts (for prayer). A team that covers the fivefold spectrum is stronger than any single gifted individual.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">4</div>
+  <div class="step-body"><h5>Define Your DNA</h5>
+  <p>Before you launch public services, crystallize the church's DNA in writing: mission statement (one sentence — why does this church exist?), vision statement (where is it going in 5–10 years?), core values (5–7 non-negotiable convictions that will shape every decision), doctrinal statement (what we believe), and community covenant (what members commit to). These documents prevent drift, resolve conflicts, and communicate identity to new people.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">5</div>
+  <div class="step-body"><h5>Establish Financial and Legal Foundation</h5>
+  <p>Register the church legally in your country's framework. Open a dedicated institutional bank account. Establish a financial oversight committee with at least two signatories required for all expenditures. Set a preliminary budget covering: rent or facilities, basic ministry materials, the planting team's needs, and initial outreach. Raise at least 6 months of operating budget before launch — financial stress in the first year is one of the most common causes of church plant failure.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">6</div>
+  <div class="step-body"><h5>Prayer-Walk and Spiritual Warfare Preparation</h5>
+  <p>Walk the territory systematically in prayer. Research its spiritual history: What patterns of sin, occult activity, false religion, poverty, or violence have historically dominated? Identify the strongholds. Engage in targeted, informed intercessory warfare. Establish a weekly intercession gathering within your core team specifically for the territory. This spiritual preparation is not supplementary — it is foundational. Churches planted without serious intercession are built on sand.</p></div>
+</div>
+
+<h3>Phase 2 — Launch and First Year</h3>
+
+<div class="step-block">
+  <div class="step-num">7</div>
+  <div class="step-body"><h5>Launch Public Services Strategically</h5>
+  <p>Do not launch prematurely — when the core team is prepared, the finances are secured, the spiritual preparation is complete, and the apostolic covering is affirmed. Launch with excellence in the things you can control: quality of preaching, quality of welcome, quality of children's ministry, quality of prayer. Do not try to match a large established church's production value — offer instead genuine encounter with God, genuine community, and genuine pastoral presence.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">8</div>
+  <div class="step-body"><h5>Build Small Group Infrastructure from Day One</h5>
+  <p>Sunday services produce attendance; small groups produce disciples. The church that only meets in large gatherings will grow numerically but remain shallow. From the very first week, establish home groups that provide: pastoral care, mutual accountability, Bible study in depth, prayer together, and relational community. The ratio of small group capacity to Sunday attendance should be 1:1 — meaning the church always has small group space for every person attending Sunday services.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">9</div>
+  <div class="step-body"><h5>Identify and Develop Leadership from Within</h5>
+  <p>From the very first month, be watching for the people God is raising up as the next generation of leaders in this community. Identify the faithful, the teachable, the fruitful. Begin investing in them immediately — not waiting until the church is "big enough" but developing leaders as a primary strategy from day one.</p></div>
+</div>
+<div class="step-block">
+  <div class="step-num">10</div>
+  <div class="step-body"><h5>Engage the Community Through Mercy and Mission</h5>
+  <p>The local church must be known and loved in its neighborhood before it can effectively evangelize it. Find the specific point of community pain — poverty, education, health, orphans, the marginalized — and address it concretely. This is not a social programme substituting for the Gospel — it is the Gospel made visible in acts of love that open doors for the Word to be proclaimed and received.</p></div>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Church Planting Workbook</div><div class="wb-sub">Complete Before Launching or For Reviewing Your Current Church</div></div></div>
+  <div class="wb-q"><p>Mission Statement (one sentence — what exists, for whom, for what purpose):</p><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Vision Statement (where will you be in 5 years — be specific about what will have been built):</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Core Values (list 5–7 with a brief description of each):</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Community Research (describe your target community — religious landscape, needs, strongholds):</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Core Team (name each member and their primary gift/role):</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Financial Plan (current budget, sources of income, 6-month reserve goal):</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Small Group Strategy (how many groups, leaders, meeting schedule):</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>Community Engagement Strategy (what specific need will you address and how):</p><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- PRAYER & WARFARE -->
+<div class="lesson-header" id="prayer-warfare">
+  <p class="lesson-tag">Course 08 · Unit 2</p>
+  <h2>Prayer, Fasting & Spiritual Warfare</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Every ministry achievement that lasts was built on prayer. Every significant spiritual breakthrough was preceded by fasting. Every territorial advance was accompanied by spiritual warfare. These are not supplementary spiritual disciplines — they are the engine room of everything else.</p>
+</div>
+
+<div class="lecture-div"><p class="lnum">Lecture 3</p><h3>Building a Life and Ministry of Prayer</h3></div>
+
+<h3>The Minister's Personal Prayer Architecture</h3>
+<p>The minister's prayer life is the infrastructure that supports everything visible in ministry. As a river cannot sustain flow without an upstream source, the minister cannot sustain anointed, Spirit-empowered ministry without sustained upstream prayer. The following framework provides a comprehensive personal prayer architecture:</p>
+
+<table>
+<thead><tr><th>Prayer Type</th><th>Focus</th><th>Recommended Frequency</th><th>Scripture</th></tr></thead>
+<tbody>
+<tr><td><strong>Personal Communion</strong></td><td>Being with God — adoration, intimacy, quiet listening</td><td>Daily — minimum 30 mins</td><td>Mark 1:35; Psalm 27:4</td></tr>
+<tr><td><strong>Confession & Renewal</strong></td><td>Honest acknowledgment of sin; receiving fresh cleansing</td><td>Daily</td><td>1 John 1:9; Psalm 51</td></tr>
+<tr><td><strong>Intercession for the Congregation</strong></td><td>Praying by name for each member's specific needs and spiritual growth</td><td>Weekly — complete list</td><td>Colossians 1:9–12; Ephesians 1:15–23</td></tr>
+<tr><td><strong>Prophetic Prayer / Journaling</strong></td><td>Listening for the Spirit's specific directives; recording what is received</td><td>Weekly</td><td>Habakkuk 2:1–2; John 10:27</td></tr>
+<tr><td><strong>Spiritual Warfare</strong></td><td>Binding strongholds; loosing God's purposes; territorial intercession</td><td>Weekly</td><td>Matthew 16:19; Ephesians 6:10–18</td></tr>
+<tr><td><strong>Tongues / Praying in the Spirit</strong></td><td>Spirit-enabled intercession beyond natural language</td><td>Daily — especially during private prayer</td><td>1 Corinthians 14:2; Jude 20; Romans 8:26–27</td></tr>
+<tr><td><strong>Fasting</strong></td><td>Intensified seeking through voluntary abstinence</td><td>Weekly partial fast; monthly extended fast</td><td>Matthew 6:16–18; Isaiah 58:6</td></tr>
+<tr><td><strong>Extended Retreat Prayer</strong></td><td>Unhurried, multi-hour or multi-day seeking of God</td><td>Quarterly</td><td>Luke 6:12; Mark 6:31</td></tr>
+</tbody>
+</table>
+
+<h3>Territorial Spiritual Warfare — Principles and Practice</h3>
+<p>Paul's description of spiritual warfare in Ephesians 6:10–18 establishes the framework: the warfare is real, it is against spiritual rather than human forces, it requires the full armor of God, and prayer is both the weapon and the posture. In the African context, where the reality of territorial spirits and spiritual forces shaping geographic and cultural patterns is widely recognized and experienced, the minister must be equipped for informed, strategic, biblically grounded territorial intercession.</p>
+
+<div class="callout">
+  <span class="label">Principles of Territorial Spiritual Warfare</span>
+  <p>Research the spiritual history of your territory — patterns of sin, occult practice, false religion, injustice, and poverty that have persisted across generations often indicate territorial strongholds. Pray with specific, informed language. Build intercession teams who develop understanding of the territory. Combine prayer with presence and proclamation — spiritual warfare without evangelism and church planting produces spiritual victories that are not consolidated. Christ has already won the war at Calvary; territorial warfare is implementing His victory, not achieving it.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Prayer Ministry Workbook</div><div class="wb-sub">Personal & Corporate Prayer Development</div></div></div>
+  <div class="wb-q"><p>1. Write out your current weekly prayer schedule. Be completely honest — what is actually happening, not what should be happening. Then write what it needs to become, with specific times and types of prayer.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Research and write a spiritual history of your territory — the city or community where your church is planted. What patterns of sin, stronghold, or spiritual darkness have historically dominated? What specific prayer targets does this history identify?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Design a 6-month congregational prayer development plan — including teaching series, new prayer gatherings, intercessor identification and training, and specific territorial prayer targets.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- LEADERSHIP DEVELOPMENT -->
+<div class="lesson-header" id="leadership-dev">
+  <p class="lesson-tag">Course 08 · Unit 3</p>
+  <h2>Leadership Development: Raising the Next Generation</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The greatest measure of a minister's legacy is not the size of the congregation they built but the quality of the leaders they released. Every minister is ultimately responsible not for what they accomplish in their own generation but for what they deposit in the next.</p>
+</div>
+
+<div class="lecture-div"><p class="lnum">Lecture 5</p><h3>The Five Stages of Leadership Development</h3></div>
+
+<h3>Stage 1 — Identify: Finding the Faithful</h3>
+<p>The criteria for identifying potential leaders: <strong>Faithfulness</strong> (Luke 16:10 — "whoever is faithful in very little is also faithful in much") not talent or charisma; <strong>Availability</strong> — those who are genuinely free to invest time in development; <strong>Teachability</strong> — the posture of a learner, not the defensiveness of someone who already knows; and <strong>Fruit</strong> — early evidence that the Holy Spirit is using them in ministry, however small the platform.</p>
+
+<h3>Stage 2 — Invest: Life-on-Life Development</h3>
+<p>The most powerful development method is not a classroom — it is proximity to a mature minister in real ministry contexts. Paul's method: "Follow the pattern of sound words that you have heard from me" (2 Timothy 1:13); "What you have heard from me in the presence of many witnesses entrust to faithful men, who will be able to teach others also" (2 Timothy 2:2). The developing leader learns by watching, by participating, and by being gradually given more responsibility under ongoing supervision.</p>
+
+<h3>Stage 3 — Deploy: Giving Real Responsibility</h3>
+<p>Development without deployment produces theoretical leaders who have never been tested. True development requires: giving the developing leader real responsibility (not just observation), with appropriate support (not abandonment), and clear expectations (not ambiguity), and honest feedback (not only praise).</p>
+
+<h3>Stage 4 — Evaluate: Honest Feedback Loops</h3>
+<p>Regular, specific, honest feedback is the most powerful developmental tool available. The developing leader needs to know: what they are doing well (and specifically why it works), what needs improvement (with specific examples, not vague criticism), and what the next growth step is (so they have a clear developmental trajectory). Feedback without honesty is flattery; honesty without relationship is brutality. Both are needed — truth delivered in love.</p>
+
+<h3>Stage 5 — Release: The Most Difficult Act of Leadership</h3>
+<p>The final act of great mentorship is commissioning. The apostolic leader who raises leaders but refuses to release them has reversed the developmental process and become a lid on those they developed. Release involves: a formal commissioning with apostolic prayer and laying on of hands; clear covenantal relationship for ongoing accountability and support; genuine celebration and blessing rather than reluctant permission; and the willingness to be surpassed by those one has developed — which is not a threat but a sign of exceptional ministry.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Leadership Development Workbook — Final Seminary Assessment</div><div class="wb-sub">This workbook integrates all courses into a comprehensive personal ministry plan</div></div></div>
+  <div class="wb-q"><p>1. Name the five leaders you are currently most intentionally developing. For each, describe: their current stage in the development pipeline, the specific investment you are making in them this season, and the next step in their development.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. What is your personal succession plan? If you were unable to lead your church for 6 months beginning tomorrow, who would step in? Are they ready? If not, what is your timeline and strategy for making them ready?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. <strong>Final Comprehensive Ministry Plan (one-page):</strong> Write a complete, integrated ministry plan for the next 12 months covering: theological development (what you will study), spiritual formation (your personal rule of life), ministry leadership (your top 3 strategic priorities), leadership development (who you are investing in), and church health (what you will strengthen). Be specific, realistic, and measurable.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. <strong>Seminary Capstone Reflection (minimum 1,000 words):</strong> Write a comprehensive reflection on your complete seminary journey. What were the most transformative theological insights? What convictions have been strengthened? What errors in your thinking or practice have been corrected? What specific changes have you made or committed to making in your ministry? How has this training shaped the minister God is calling you to be?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q">
+    <p>Signature of Completion: ___________________________</p>
+    <p style="margin-top:12px;">Date: ___________________________</p>
+    <p style="margin-top:12px;">Signed in the presence of: ___________________________</p>
+    <p style="margin-top:16px; font-family:'Libre Baskerville',serif; font-style:italic; font-size:16px; color:var(--navy);">"He who calls you is faithful; He will surely do it." — 1 Thessalonians 5:24</p>
+  </div>
+</div>
+
+<div class="ch-footer">
+  <p>Courses 07 & 08 — Fivefold Ministry & Practical Leadership</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Seminary Curriculum Complete — Go and Build</p>
+</div>
+
+</div><!-- end C08 wrap -->
+</body>
+</html>

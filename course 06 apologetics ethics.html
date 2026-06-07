@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course 06 — Apologetics & Ministry Ethics | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--purple:#3A1A5A;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+.cover{min-height:100vh;background:linear-gradient(150deg,#0A0010 0%,#1A0A30 55%,#200010 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 25%,rgba(80,20,140,.2) 0%,transparent 65%),radial-gradient(ellipse 40% 50% at 80% 80%,rgba(184,134,11,.12) 0%,transparent 60%);}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;opacity:.85;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(10,0,16,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.purple-box{background:linear-gradient(135deg,var(--purple),#200A30);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;}
+.purple-box .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:#C8A0FF;display:block;margin-bottom:8px;}
+.purple-box p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.9);line-height:1.8;margin:0;}
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+.response-card{background:white;border:1px solid #D4C4A0;border-left:4px solid var(--purple);padding:16px 20px;margin-bottom:12px;border-radius:0 5px 5px 0;}
+.response-card h5{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:15.5px;color:var(--purple);text-transform:none;letter-spacing:0;font-weight:700;}
+.response-card .objection{font-family:'Crimson Pro',serif;font-size:15px;color:#3A1A5A;font-style:italic;margin-bottom:6px;}
+.response-card p{font-size:15.5px;color:#2C2416;margin:0;}
+.ethics-card{background:white;border:1px solid #D4C4A0;border-left:4px solid var(--crimson);padding:18px 22px;margin-bottom:14px;border-radius:0 5px 5px 0;}
+.ethics-card h5{margin:0 0 5px;font-family:'Playfair Display',serif;font-size:16px;color:var(--crimson);text-transform:none;letter-spacing:0;font-weight:700;}
+.ethics-card p{font-size:15.5px;color:#2C2416;margin:0 0 5px;}
+.ethics-card .ref{font-family:'Crimson Pro',serif;font-size:12.5px;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+.scenario{background:#F8F4FF;border:1px solid #C8B0E8;border-left:4px solid var(--purple);padding:18px 22px;margin:22px 0;border-radius:0 5px 5px 0;}
+.scenario strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--purple);display:block;margin-bottom:6px;}
+.scenario p{font-size:15.5px;color:#2A1A4A;margin:0;}
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <p class="cover-course">Boyon Leadership Academy University · Course 06</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">⚖️</div>
+  <h1>Christian Apologetics<br>&amp; <em>Ministry Ethics</em></h1>
+  <p class="cover-desc">Defending the Faith Against Every Intellectual Challenge — and Building the Character, Integrity, and Ethical Framework Every Minister Must Possess</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta">
+    <span>6 Units · 12 Lectures</span>
+    <span>Fivefold Ministry Seminary</span>
+    <span>Apologetics & Ethics Track</span>
+  </div>
+</div>
+
+<nav class="sticky-nav">
+  <span class="brand">Course 06</span>
+  <a href="#unit1">Unit 1: Apologetics</a>
+  <a href="#unit2">Unit 2: Responding to Objections</a>
+  <a href="#unit3">Unit 3: Cults & False Gospels</a>
+  <a href="#unit4">Unit 4: African Context Apologetics</a>
+  <a href="#unit5">Unit 5: Minister's Character</a>
+  <a href="#unit6">Unit 6: Ethical Issues</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════ UNIT 1 ══════════════ -->
+<div class="lesson-header" id="unit1">
+  <p class="lesson-tag">Unit 1 of 6</p>
+  <h2>Introduction to Christian Apologetics</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Every minister will face intellectual challenges to the faith — from skeptics, from university students, from followers of other religions, and from doubting believers. Apologetics equips you not only to answer objections but to remove the intellectual barriers that prevent people from hearing the Gospel with open minds.</p>
+</div>
+
+<div class="lecture-div" id="lec1">
+  <p class="lnum">Lecture 1</p>
+  <h3>What Is Apologetics and Why Must Every Minister Practice It?</h3>
+</div>
+
+<h3>1.1 The Biblical Mandate</h3>
+<div class="scripture">
+  <p>But in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect...</p>
+  <cite>1 Peter 3:15 (ESV)</cite>
+</div>
+<p>The Greek word translated "defense" is <em>apologia</em> — the same word used for a formal legal defense. Peter commands every believer — not just scholars or specialists — to be prepared to give a reasoned account of their faith. This preparation requires both intellectual readiness (knowing what you believe and why) and relational readiness (knowing how to engage with gentleness and respect rather than combativeness).</p>
+
+<h3>1.2 The Three Goals of Apologetics</h3>
+<div class="two-col">
+  <div class="card">
+    <h5>Defensive Apologetics</h5>
+    <p>Answering objections and challenges to the Christian faith. Removing intellectual stumbling blocks that prevent honest seekers from considering the Gospel seriously. "Destroying arguments and every lofty opinion raised against the knowledge of God" (2 Corinthians 10:5).</p>
+  </div>
+  <div class="card">
+    <h5>Offensive Apologetics</h5>
+    <p>Making a positive case for the truth of Christianity — demonstrating that Christianity is intellectually credible, historically grounded, and rationally defensible. Not just removing objections but presenting compelling reasons to believe.</p>
+  </div>
+  <div class="card">
+    <h5>Internal Apologetics</h5>
+    <p>Strengthening the faith of believers who face doubt — providing the intellectual resources to sustain faith through seasons of questioning, challenge, and suffering. More believers lose their faith to unanswered intellectual questions than to persecution.</p>
+  </div>
+  <div class="card">
+    <h5>The Pastoral Dimension</h5>
+    <p>Most doubts are not purely intellectual — they are emotionally and spiritually rooted. The apologist who wins the argument but loses the person has failed. Every apologetic engagement must be seasoned with pastoral sensitivity to the whole person.</p>
+  </div>
+</div>
+
+<h3>1.3 The Three Major Apologetic Methods</h3>
+
+<div class="info-box">
+  <strong>Classical Apologetics</strong>
+  <p>Works in two steps: first, establish the existence of God through natural theology (cosmological, teleological, moral arguments); then, establish the truth of Christianity through historical evidence (resurrection, reliability of Scripture). Championed by: Thomas Aquinas, C.S. Lewis, William Lane Craig, J.P. Moreland. Best suited for: secular intellectuals, university contexts, philosophical challenges.</p>
+</div>
+
+<div class="info-box">
+  <strong>Evidential Apologetics</strong>
+  <p>Focuses primarily on historical and empirical evidence for the truth of Christianity — the historical reliability of the New Testament, the evidence for the resurrection, archaeological confirmation of biblical history. Championed by: Josh McDowell (<em>Evidence That Demands a Verdict</em>), Gary Habermas, Michael Licona. Best suited for: people who challenge the historical reliability of Scripture, "Is the Bible true?" questions.</p>
+</div>
+
+<div class="info-box">
+  <strong>Presuppositional Apologetics</strong>
+  <p>Argues that all reasoning operates from presuppositions — foundational commitments that cannot be proven but are assumed. The Christian's presupposition (God exists and has revealed Himself) is more coherent than the atheist's (chance + matter = everything). Challenges the unbeliever to demonstrate the internal consistency of their worldview. Championed by: Cornelius Van Til, Greg Bahnsen, John Frame. Best suited for: philosophically sophisticated opponents, relativism, post-modernism.</p>
+</div>
+
+<div class="callout">
+  <span class="label">The Apologist's Posture</span>
+  <p>The minister who argues for the faith must argue like Jesus — with the authority of truth and the warmth of love. Apologetics without compassion is intellectual combat, not evangelism. The goal is never to defeat an opponent but to remove barriers so the Holy Spirit can do what only He can do: regenerate a dead heart.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 1</div><div class="wb-sub">Introduction to Apologetics</div></div></div>
+  <div class="wb-q"><p>1. Which apologetic method — classical, evidential, or presuppositional — do you find most naturally suited to your own mind and ministry context? Explain your reasoning and give an example of how you would use it in an actual conversation in your community.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Think of the three most common intellectual objections to Christianity you encounter in your specific context (Dakar/Senegal). List them and your current level of confidence in answering each. Which do you most need to develop?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 2 ══════════════ -->
+<div class="lesson-header" id="unit2">
+  <p class="lesson-tag">Unit 2 of 6</p>
+  <h2>Responding to Major Intellectual Objections</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The apologist does not need to have a perfect answer to every question. But they must have a serious, thoughtful, biblically grounded engagement with the questions that real people actually ask. The minister who says "just believe" to a sincere intellectual objection abandons their duty to love people with their whole mind.</p>
+</div>
+
+<div class="lecture-div" id="lec3">
+  <p class="lnum">Lecture 3</p>
+  <h3>The Problem of Evil, Science, and Historical Objections</h3>
+</div>
+
+<h3>2.1 The Problem of Evil and Suffering</h3>
+<p>This is the most emotionally powerful and philosophically serious objection to Christian theism. In its logical form: (1) If God is all-powerful, He could prevent evil; (2) If God is all-good, He would want to prevent evil; (3) Evil exists; (4) Therefore, an all-powerful, all-good God does not exist. In its evidential form: even if God's existence is possible, the sheer scale and nature of suffering in the world makes His existence improbable.</p>
+
+<h4>The Christian Response</h4>
+<ol>
+  <li><strong>The free will defense:</strong> God created human beings with genuine freedom because coerced love is not love. Genuine freedom makes moral evil possible — and God judged the gift of free moral agents to be worth the risk. This does not explain all natural evil, but it addresses the core logical problem.</li>
+  <li><strong>The soul-making defense:</strong> God may permit suffering because it produces qualities of character — patience, compassion, courage, faith — that could not develop in a suffering-free world (Romans 5:3–4; James 1:2–4). This is not to say God causes suffering for our benefit but that He can redeem it for purposes we cannot fully see.</li>
+  <li><strong>The greater good response:</strong> We are not in a position to know that there is no sufficient reason for God to permit the evils He does. Our view of history is like a single frame of a film; God sees the whole story. Our inability to imagine a sufficient reason is not proof that none exists (Job 38–42).</li>
+  <li><strong>The cross as God's answer:</strong> God's response to the problem of evil is not a philosophical argument but a historical event — the cross of Jesus Christ. God did not remain aloof from suffering; He entered it, bore it, and redeemed it. The resurrection declares that evil will not have the last word (Romans 8:18–25; Revelation 21:4).</li>
+  <li><strong>The moral argument reversal:</strong> The very ability to recognize evil as evil presupposes a standard of goodness by which evil is measured. This standard is God Himself. Without God, there is no basis for calling anything genuinely evil — only personally inconvenient or evolutionarily disadvantageous.</li>
+</ol>
+
+<div class="scenario">
+  <strong>Pastoral Application</strong>
+  <p>When a person raising the problem of evil is suffering personally (the death of a child, a devastating illness, a devastating loss), this is not the moment for philosophical argument. First, minister to their grief with presence, prayer, and solidarity. The intellectual response comes later — if and when the person is ready to engage intellectually. Never confuse a philosophical question with a personal wound that needs pastoral care before it needs propositional answers.</p>
+</div>
+
+<h3>2.2 Science and Faith</h3>
+<p>The perceived conflict between science and Christianity is one of the most common barriers to faith in educated contexts. The historical reality is quite different from the popular perception: the Christian worldview — with its conviction that a rational God created a rational universe — was the philosophical soil in which modern science germinated. The founders of virtually every major scientific discipline were committed Christians: Copernicus, Galileo (Catholic), Kepler, Newton, Faraday, Mendel, Pasteur. Science and Christianity are not enemies; the warfare narrative is a 19th-century ideological construct.</p>
+
+<table>
+<thead><tr><th>Perceived Conflict</th><th>The Real Situation</th><th>Key Response</th></tr></thead>
+<tbody>
+<tr><td>Evolution disproves Genesis</td><td>Genesis 1–2 is theological narrative addressing the <em>who</em> and <em>why</em> of creation, not a scientific account addressing the <em>how</em>. Its primary claim is theological: God created, creation is good, humanity is made in God's image.</td><td>The debate is about genre and hermeneutics as much as science. Genesis does not compete with biology any more than a poem about the sunrise competes with an astronomical description of Earth's rotation.</td></tr>
+<tr><td>The Big Bang contradicts Genesis 1:1</td><td>The Big Bang actually supports Genesis 1:1 — the universe had a beginning, which secular cosmology resisted for decades precisely because of its theistic implications.</td><td>The Kalam Cosmological Argument turns Big Bang cosmology into a powerful argument for a Creator.</td></tr>
+<tr><td>Miracles are scientifically impossible</td><td>Science describes the regular patterns of nature; it cannot rule out the action of a supernatural agent who transcends and created nature. The laws of nature describe how God normally acts; miracles are occasions where He acts differently.</td><td>The question is not whether miracles can happen within a closed material system but whether a personal God who created the system can intervene in it. Science cannot answer that question — it is a philosophical question about the nature of reality.</td></tr>
+<tr><td>Faith is irrational/unscientific</td><td>Faith in the biblical sense is not believing without evidence — it is trusting a person based on evidence of their character and reliability. Every person operates by faith in this sense — trust in the reliability of sense perception, memory, logical inference, etc.</td><td>Distinguish between blind faith (believing despite evidence) and reasoned faith (trusting in the light of sufficient evidence). Christianity claims the latter.</td></tr>
+</tbody>
+</table>
+
+<h3>2.3 Historical Objections — The Reliability of the New Testament</h3>
+<p>Many educated people have absorbed the popular notion that the New Testament documents are late, legendary, and theologically motivated rather than historically reliable. The actual scholarly evidence tells a dramatically different story.</p>
+
+<div class="info-box">
+  <strong>The Historical Reliability of the New Testament — Key Facts</strong>
+  <p><strong>Early dating:</strong> Paul's letters date to A.D. 49–62 — within 20 years of the events they describe, within the lifetime of eyewitnesses. The Gospels date to A.D. 60–100. The time gap between events and documentation is remarkably small for ancient history. <strong>Manuscript abundance:</strong> We possess over 5,800 Greek manuscripts of the New Testament — far more than any other ancient document. Homer's Iliad has ~650 manuscripts; Caesar's Gallic Wars has ~10. The textual reliability is unmatched in ancient literature. <strong>Early creedal material:</strong> 1 Corinthians 15:3–8 contains a creed that scholars date to within 3–5 years of the crucifixion — placing resurrection testimony in the immediate aftermath of the events. <strong>Embarrassing details:</strong> A legendary account would not include the disciples' cowardice, Peter's denial, the women as first resurrection witnesses (whose testimony was inadmissible in Jewish courts), or the disciples' initial disbelief. These embarrassing details argue for authentic historical record, not idealized legend.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 2</div><div class="wb-sub">Responding to Major Objections</div></div></div>
+  <div class="wb-q"><p>1. A university student says to you: "I can't believe in a God who allows children to die of malaria in Senegal." Write a 300-word response that is both intellectually honest and pastorally compassionate. Do not avoid the difficulty of the question.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A science teacher at a local school tells you: "I used to be a Christian but I became an atheist when I realized evolution was true." What do you say? Map out the full conversation — including what questions you would ask before you answer.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Practice the "minimal facts" argument for the resurrection. Without using the Bible as an authoritative source, use only facts accepted by the majority of critical scholars to build the case for the resurrection. Write it out in 250 words as you would say it to a skeptic.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 3 ══════════════ -->
+<div class="lesson-header" id="unit3">
+  <p class="lesson-tag">Unit 3 of 6</p>
+  <h2>Engaging Cults, False Gospels & Theological Errors</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The minister who does not know the major heresies and false gospels of our day is a shepherd without a guard dog. The wolves are real. They come dressed in biblical language, with professional presentation, and with apparent signs and wonders. Only the minister grounded in truth can protect the flock.</p>
+</div>
+
+<div class="lecture-div" id="lec5">
+  <p class="lnum">Lecture 5</p>
+  <h3>Jehovah's Witnesses, Mormonism, Islam, and the Word of Faith</h3>
+</div>
+
+<h3>3.1 Engaging Jehovah's Witnesses</h3>
+<p>Jehovah's Witnesses (founded by Charles Taze Russell, 1872) are perhaps the most theologically trained of all major cults — their members are systematically taught to engage Christians in biblical debate. The minister must know their key errors and the scriptural responses.</p>
+
+<div class="response-card">
+  <h5>JW Error: Jesus is not God but a created being ("a god")</h5>
+  <p class="objection">Their translation: "In the beginning was the Word, and the Word was with God, and the Word was a god." (NWT, John 1:1)</p>
+  <p><strong>Response:</strong> The Greek grammar of John 1:1 does not support this translation. In Greek, the absence of the definite article before a predicate nominative (<em>theos</em>) indicates quality or nature, not indefiniteness. The Greek scholar Colossians 2:9 states "in Him the whole fullness of deity (<em>theotētos</em>) dwells bodily" — <em>theotēs</em> means the full essence of God, not a lesser divine quality. John 8:58 uses the divine name "I AM" — the Septuagint translation of Exodus 3:14. Revelation 1:17 and Isaiah 44:6 both say "I am the first and the last" — words spoken by God alone in Isaiah, applied to Jesus in Revelation.</p>
+</div>
+
+<div class="response-card">
+  <h5>JW Error: The Holy Spirit is not a person but God's "active force"</h5>
+  <p class="objection">"The holy spirit is God's active force." — JW Publication</p>
+  <p><strong>Response:</strong> Acts 5:3–4 — Peter says Ananias has lied to the Holy Spirit, then immediately says he has lied to God. An active force cannot be lied to. In John 16:13–14, Jesus uses the masculine personal pronoun "He" (<em>ekeinos</em>) for the Spirit — though <em>pneuma</em> is grammatically neuter. This is theologically deliberate. The Spirit can be grieved (Ephesians 4:30), can be quenched (1 Thessalonians 5:19), has intellect (1 Corinthians 2:10–11) and will (1 Corinthians 12:11). These are all personal attributes, not attributes of an impersonal force.</p>
+</div>
+
+<h3>3.2 Engaging Islam</h3>
+<p>Islam is the largest religious community in Senegal and much of West Africa. Every minister must be equipped to engage Muslims with respectful clarity about the person of Jesus Christ and the Gospel of grace. Key areas of engagement:</p>
+
+<table>
+<thead><tr><th>Islamic Teaching</th><th>Christian Response</th><th>Key Evidence</th></tr></thead>
+<tbody>
+<tr><td>Jesus was a prophet but not the Son of God or divine</td><td>The earliest Christian documents (Paul's letters, A.D. 49–62) present a fully divine Christ — too early for legendary development. Jesus's own claims (John 8:58; 10:30; 14:9) are incompatible with merely prophetic status.</td><td>1 Corinthians 8:6; Philippians 2:6–11; Colossians 1:15–20</td></tr>
+<tr><td>Jesus did not die on the cross (Surah 4:157)</td><td>The crucifixion of Jesus is one of the most historically certain facts of the ancient world — confirmed by Tacitus, Josephus, and the entire spectrum of ancient sources. The eyewitness accounts in the Gospels are detailed and specific. The Roman method of crucifixion was designed to ensure death. No credible historian, Muslim or otherwise, doubts the historical crucifixion.</td><td>Tacitus, Annals 15.44; Josephus, Antiquities 18.3.3; all four Gospels</td></tr>
+<tr><td>The Bible has been corrupted (tahrif)</td><td>The Quran itself commands Muslims to consult the Torah and Gospel (Surah 10:94). The Dead Sea Scrolls (c. 150 B.C.) match our current Old Testament. The manuscript evidence places the New Testament documents far earlier than any alleged corruption could have occurred. What specific corruption is claimed, and what is the evidence?</td><td>Manuscript evidence; Dead Sea Scrolls; Surah 10:94; 5:47</td></tr>
+<tr><td>Salvation is by works (good deeds outweigh bad)</td><td>Scripture teaches that no human works can satisfy God's perfect standard (Isaiah 64:6; Romans 3:23). The Gospel offers what works can never provide: complete forgiveness, imputed righteousness, and certain eternal life — not as a reward but as a gift (Ephesians 2:8–9).</td><td>Romans 3:21–26; Galatians 2:16; Ephesians 2:8–9</td></tr>
+</tbody>
+</table>
+
+<div class="callout">
+  <span class="label">Engaging Muslims with Love</span>
+  <p>Muslims are not intellectual adversaries to defeat — they are image-bearers of God, beloved by Christ, for whom He died. The most powerful apologetic with a Muslim is not argument but relationship — the lived demonstration of the love, grace, and power of Jesus Christ in a minister's life and community. Many Muslims have come to Christ not through philosophical argument but through experiencing the supernatural power of Jesus to heal, deliver, and transform.</p>
+</div>
+
+<h3>3.3 Engaging the Word of Faith Movement</h3>
+<p>The Word of Faith (prosperity gospel) movement is not an external cult but an internal distortion within Pentecostal-charismatic Christianity. Its teachers (Kenneth Hagin, Kenneth Copeland, Creflo Dollar, and their African equivalents) use biblical language and Pentecostal worship culture while teaching doctrines that fundamentally distort the Gospel.</p>
+
+<div class="warning-box">
+  <strong>⚠ Core Word of Faith Errors — With Biblical Responses</strong>
+  <p><strong>"Positive confession creates reality"</strong> (faith in your words, not in God): Scripture says faith is trust in the person of God, not a spiritual law that even God must obey (Numbers 23:19; Romans 9:15). <strong>"Poverty is always a sign of sin or lack of faith"</strong>: Jesus, Paul, and the apostles were frequently materially poor by choice and calling (2 Corinthians 11:27; Philippians 4:11–12; Hebrews 11:37–38). <strong>"God wants every believer wealthy"</strong>: 1 Timothy 6:6–10 directly contradicts the love of money as a ministry motivation. <strong>"Jesus became sin so you could become financially rich"</strong> (the health-wealth application of 2 Corinthians 8:9): The context of 2 Corinthians 8:9 is Paul's appeal for a financial offering — "rich" refers to spiritual riches, not material wealth. <strong>"Speaking negatives cancels God's power"</strong>: This creates a culture of spiritual suppression that prevents honest lament, genuine intercession for healing of the sick, and real pastoral engagement with suffering.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 3</div><div class="wb-sub">Engaging Cults and False Gospels</div></div></div>
+  <div class="wb-q"><p>1. A Jehovah's Witness comes to your church member's home and leaves them a booklet arguing that Jesus is not God. Your church member calls you confused. Write out the full pastoral conversation — how you would address their confusion and teach them the truth from Scripture.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A Word of Faith teacher comes to your city and a third of your congregation attends his crusade. He teaches that any member who does not plant a "seed of faith" offering will be cut off from God's blessing. How do you respond? Write a sermon outline addressing this teaching biblically.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Your neighbour is a devout Muslim who respects you. Over time he asks: "Why do you worship three gods?" Write your full response — theologically sound, relationally warm, and practically evangelistic.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 4 ══════════════ -->
+<div class="lesson-header" id="unit4">
+  <p class="lesson-tag">Unit 4 of 6</p>
+  <h2>Apologetics in the African Context</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The African minister does not only face Western secular objections — they face the specific challenges of African traditional religion, ancestor veneration, witchcraft, curses, and syncretism. This unit equips the minister to engage these realities with biblical authority, cultural intelligence, and supernatural power.</p>
+</div>
+
+<div class="lecture-div" id="lec7">
+  <p class="lnum">Lecture 7</p>
+  <h3>African Traditional Religion, Syncretism, and the Sufficiency of Christ</h3>
+</div>
+
+<h3>4.1 Understanding African Traditional Religion</h3>
+<p>African Traditional Religion (ATR) is not a single uniform system but a family of related worldviews sharing common features: belief in a Supreme Being (often distant), belief in a spirit world populated by ancestors and nature spirits, the centrality of community (living and dead), ritual practice to maintain harmony between worlds, the role of specialist practitioners (diviners, healers, mediums), and the pervasive understanding that the material and spiritual worlds are not separate but continuously interpenetrating.</p>
+
+<p>The African minister must engage ATR with three simultaneous commitments:</p>
+<ol>
+  <li><strong>Anthropological respect:</strong> Understanding ATR on its own terms before critiquing it; recognizing that it addresses genuine human needs and contains cultural wisdom that deserves honour</li>
+  <li><strong>Theological clarity:</strong> Identifying where ATR's teaching contradicts biblical revelation — particularly in its understanding of the spirit world, the ancestors, and the way of salvation</li>
+  <li><strong>Evangelical urgency:</strong> The Gospel is the only sufficient answer to the deep questions ATR addresses — and it addresses them more completely, more freely, and more powerfully</li>
+</ol>
+
+<h3>4.2 Ancestor Veneration</h3>
+<p>Ancestor veneration is perhaps the most theologically sensitive area in African Christianity. It involves the belief that deceased relatives maintain a relationship with the living, can intercede on their behalf, and require ongoing ritual attention to remain benevolent rather than malevolent. In some forms, ancestors are consulted as intermediaries with the Supreme Being.</p>
+
+<div class="response-card">
+  <h5>The Biblical Response to Ancestor Veneration</h5>
+  <p class="objection">"My ancestors protect and guide my family. Why should I abandon them for Christianity?"</p>
+  <p><strong>Acknowledge:</strong> The desire to remain connected to those who have died, to honor them, and to seek their blessing is a deeply human impulse with genuine emotional depth. Christianity does not require abandoning love for deceased family members.</p>
+  <p><strong>Clarify:</strong> Scripture teaches that at death, the soul goes immediately either to be with God (for the redeemed — Philippians 1:23) or to await judgment (Luke 16:22–26). The dead are not in a state where they monitor, guide, or interact with the living. Seeking communication with the dead (necromancy) is explicitly forbidden (Deuteronomy 18:10–11; Isaiah 8:19–20).</p>
+  <p><strong>Offer:</strong> In Christ, believers have something immeasurably better than ancestral intercession — direct access to the Father through the only Mediator, Jesus Christ (1 Timothy 2:5; Hebrews 4:14–16), and the permanent indwelling of the Holy Spirit as guide, protector, and counselor. Christ has fulfilled everything the ancestors were sought for — and infinitely more.</p>
+</div>
+
+<h3>4.3 Curses, Witchcraft, and the Authority of Christ</h3>
+<p>Fear of curses — ancestral, spoken, and placed by practitioners — is one of the most powerful forces shaping behavior in many African communities, including among Christians. The minister must engage this fear with both theological clarity and spiritual authority.</p>
+
+<div class="callout">
+  <span class="label">The Sufficiency of Christ's Victory over Curses</span>
+  <p>"Christ redeemed us from the curse of the law by becoming a curse for us" (Galatians 3:13). "No weapon formed against you shall prosper" (Isaiah 54:17). "Greater is He who is in you than he who is in the world" (1 John 4:4). The believer in Christ is not under any curse that Christ has not already absorbed and destroyed on the cross. Colossians 2:14–15: the cross cancelled the legal claims against us and publicly disarmed all principalities and powers. The minister who teaches this with conviction — and demonstrates it through prayer, deliverance, and healing — will liberate many from generations of fear.</p>
+</div>
+
+<h3>4.4 The Danger of Syncretism</h3>
+<p>Syncretism is the mixing of Christian teaching with incompatible elements of other religious systems. In the African context, this most commonly takes the form of: consulting traditional diviners alongside Christian prayer; maintaining ancestral rituals while attending church; using traditional medicine that involves occult practice while claiming Christian faith; and incorporating ATR cosmology into Christian theology without subjecting it to biblical scrutiny.</p>
+
+<p>The biblical response to syncretism is not cultural imperialism (demanding that all African cultural expressions be replaced by Western ones) but prophetic discernment — asking: "Does this practice or belief acknowledge Jesus Christ as Lord? Does it reflect trust in Him alone for protection, guidance, and blessing? Or does it seek security from another source?" The line between cultural expression and religious compromise is sometimes subtle, but it is always real, and the minister must be equipped to help their congregation navigate it.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 4</div><div class="wb-sub">African Context Apologetics</div></div></div>
+  <div class="wb-q"><p>1. A member of your church tells you: "My mother is sick. The family has decided to consult a traditional healer who uses ritual contact with the ancestors. Should I go?" Walk through the full pastoral and apologetic response — including what you affirm, what you challenge, what alternatives you offer, and what Scripture you use.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A young man in your church has been told by a diviner that his family is under a curse going back three generations — and he is terrified. Using Galatians 3:13, Colossians 2:14–15, and 1 John 4:4, write a pastoral letter to him that addresses his fear with biblical authority and practical application.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 5 ══════════════ -->
+<div class="lesson-header" id="unit5">
+  <p class="lesson-tag">Unit 5 of 6</p>
+  <h2>The Character of the Minister: Ethics of Personal Holiness</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Apologetics defends the truth intellectually. Ethics is the truth lived — the embodied apologetic. No argument for Christianity is more powerful than a minister whose life consistently demonstrates the reality of what they preach. And no argument against Christianity is more damaging than the moral failure of a highly visible Christian leader.</p>
+</div>
+
+<div class="lecture-div" id="lec9">
+  <p class="lnum">Lecture 9</p>
+  <h3>The Biblical Standard of Ministerial Character</h3>
+</div>
+
+<h3>5.1 The 1 Timothy 3 Standard</h3>
+<p>Paul's list of qualifications for the overseer (bishop/elder) in 1 Timothy 3:1–7 is not an idealized wish list for a hypothetical perfect minister — it is a realistic standard of proven, observable character that must be demonstrably present before ordination and maintained throughout ministry. The critical insight: these are almost entirely character qualifications, not competency qualifications. God is more concerned with who the minister is than with what they can do.</p>
+
+<table>
+<thead><tr><th>Qualification</th><th>Greek Term / Meaning</th><th>Pastoral Application</th></tr></thead>
+<tbody>
+<tr><td>Above reproach</td><td><em>anepilēmptos</em> — nothing in his conduct that an accuser could take hold of</td><td>Lives so consistently and transparently that no credible accusation of character failure can be made to stick</td></tr>
+<tr><td>Husband of one wife</td><td><em>mias gynaikos andra</em> — "a one-woman man"</td><td>Completely faithful in marriage; absolute sexual fidelity; his heart and eyes belong entirely to his wife</td></tr>
+<tr><td>Sober-minded</td><td><em>sōphrona</em> — self-controlled, having sound judgment</td><td>Demonstrates wisdom and clear-headedness; not given to emotional extremes, rash decisions, or impulsive behavior</td></tr>
+<tr><td>Respectable</td><td><em>kosmion</em> — orderly, well-arranged</td><td>His life reflects dignity and order — his home, finances, schedule, and public conduct all testify to inner discipline</td></tr>
+<tr><td>Hospitable</td><td><em>philoxenon</em> — lover of strangers</td><td>Opens his home, his table, and his life to those in need — including strangers and the marginalised</td></tr>
+<tr><td>Able to teach</td><td><em>didaktikon</em> — skilled and gifted in teaching</td><td>Can communicate the Word clearly, accurately, and effectively to diverse audiences</td></tr>
+<tr><td>Not a drunkard</td><td><em>mē paroinon</em> — not addicted to wine</td><td>No enslavement to any substance; demonstrates freedom from addictive behavior of any kind</td></tr>
+<tr><td>Not violent</td><td><em>mē plēktēn</em> — not a striker</td><td>Resolves conflict with words and prayer, never with force, intimidation, or threat; non-abusive in all relationships</td></tr>
+<tr><td>Not quarrelsome</td><td><em>amachon</em> — not a fighter</td><td>Seeks peace; not contentious, argumentative, or easily provoked; not addicted to controversy</td></tr>
+<tr><td>Not a lover of money</td><td><em>aphilargyron</em> — not silver-loving</td><td>Completely free from financial covetousness; transparent in finances; generous; ministry not driven by financial gain</td></tr>
+<tr><td>Manages own household well</td><td><em>tou idiou oikou kalōs proistamenon</em></td><td>"For if someone does not know how to manage his own household, how will he care for God's church?" His home is the proving ground of his leadership</td></tr>
+<tr><td>Not a recent convert</td><td><em>mē neophyton</em> — not a newly planted one</td><td>Sufficient time and testing to reveal whether character is genuine and stable under pressure, not just enthusiastic and newly formed</td></tr>
+<tr><td>Well thought of by outsiders</td><td><em>martyrian kalēn echein apo tōn exōthen</em></td><td>His reputation in the broader community (non-Christians) is honourable — his witness is not undermined by how he is perceived outside the church</td></tr>
+</tbody>
+</table>
+
+<h3>5.2 The Three Greatest Dangers to Ministerial Integrity</h3>
+
+<div class="ethics-card">
+  <h5>1. Sexual Immorality</h5>
+  <p>More ministries have been destroyed by sexual sin than by any other cause. The minister is in a position of inherent power imbalance relative to those they counsel and shepherd — making the temptation to exploit that asymmetry both more available and more destructive than in most vocations. The pastoral relationship creates intimacy, trust, and vulnerability in the people being served — a combination that becomes deeply dangerous without rigorous, proactive safeguards.</p>
+  <p><strong>Prevention:</strong> Never counsel a person of the opposite sex alone; use glass-walled rooms or keep doors open; never develop exclusive emotional intimacy with anyone other than your spouse; install accountability software on all devices; maintain a trusted accountability partner; cultivate a deeply intimate, satisfying marriage as the primary human relationship in your life; preach regularly on purity in ways that model your own commitment.</p>
+  <span class="ref">1 Corinthians 6:18; 1 Thessalonians 4:3–5; 2 Timothy 2:22; Proverbs 6:27</span>
+</div>
+
+<div class="ethics-card">
+  <h5>2. Financial Corruption</h5>
+  <p>Money is the second great destroyer of ministries. The combination of generous congregational giving, limited external oversight, personal financial need, and the theological language available to justify financial practices ("seed faith," "blessing," "sowing into the anointing") creates conditions for financial corruption that are both tempting and readily rationalizable. The African minister who exploits the financial vulnerability of their congregation to fund personal wealth is guilty of a particularly grievous form of pastoral abuse.</p>
+  <p><strong>Prevention:</strong> Establish an independent financial oversight board with authority to review all transactions; take a documented, board-approved salary rather than ad-hoc access to ministry funds; never accept personal gifts of significant value from members without board knowledge; maintain complete personal financial transparency with your oversight structure; teach genuine biblical stewardship that does not conflate giving to God with giving to the minister's personal wealth.</p>
+  <span class="ref">1 Timothy 6:6–10; Titus 1:7; Acts 20:33–35; 2 Corinthians 7:2</span>
+</div>
+
+<div class="ethics-card">
+  <h5>3. Pride and Abuse of Authority</h5>
+  <p>Spiritual leadership carries inherent authority — and authority, in fallen human hands, tends toward abuse. The minister who is unaccountable, who demands unquestioning obedience, who punishes those who ask questions, who isolates members from outside relationships, and who uses spiritual language to control is practicing spiritual abuse — regardless of how powerful their gifts or how genuine their initial calling.</p>
+  <p><strong>Prevention:</strong> Cultivate genuine submission to apostolic authority and accountability structures; build a plurality of elders who can speak truth to you without fear; regularly invite honest feedback from trusted peers and subordinates; stay connected to leaders who knew you before your success; read broadly enough to know that your perspective is limited; take genuine sabbath rest as protection against the grandiosity that comes from overwork and isolation.</p>
+  <span class="ref">1 Peter 5:2–3; Matthew 20:25–28; Ezekiel 34:1–10; Mark 9:35</span>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 5</div><div class="wb-sub">Personal Ethical Assessment</div></div></div>
+  <div class="wb-q"><p>1. Using the 1 Timothy 3 list as your rubric, conduct an honest self-assessment. For each qualification, rate yourself 1–5 and give a brief honest comment. Then identify the two areas that most urgently require intentional growth and write a 30-day action plan for each.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. What specific accountability structures do you currently have in place for sexual integrity, financial transparency, and authority? If any of these three are missing or inadequate, write out exactly what you will establish, with whom, and by what date.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Ask your spouse (or a close trusted friend who knows you well) to answer this question honestly: "What is the character area in my life that you are most concerned about?" Write their answer here — and your response to it.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════ UNIT 6 ══════════════ -->
+<div class="lesson-header" id="unit6">
+  <p class="lesson-tag">Unit 6 of 6</p>
+  <h2>Specific Ethical Issues in Ministry</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Ministry constantly presents specific ethical dilemmas that cannot be resolved by good intentions alone. The minister who has not thought through these issues in advance will be unprepared when they arrive — and they always arrive. Ethical wisdom is forged in the study before it is needed in the crisis.</p>
+</div>
+
+<div class="lecture-div" id="lec11">
+  <p class="lnum">Lecture 11</p>
+  <h3>Pastoral Counselling Ethics, Finances, and Social Justice</h3>
+</div>
+
+<h3>6.1 Pastoral Counselling Ethics</h3>
+
+<div class="ethics-card">
+  <h5>Confidentiality</h5>
+  <p>What is shared in the pastoral counselling context is held in confidence — this is both a biblical principle (Proverbs 11:13) and a foundational requirement of the trust relationship. Without the assurance of confidentiality, people cannot be honest enough to receive genuine help.</p>
+  <p><strong>The exceptions:</strong> Confidentiality has limits. When a person discloses: imminent danger to themselves (active suicidal plan), imminent danger to others, or abuse of a child — the minister has a moral and often legal obligation to report. Know the legal requirements in your country and communicate these boundaries clearly at the beginning of pastoral counselling relationships.</p>
+  <span class="ref">Proverbs 11:13; Matthew 18:15–17; Ezekiel 33:6</span>
+</div>
+
+<div class="ethics-card">
+  <h5>Appropriate Relational Boundaries</h5>
+  <p>The pastoral relationship involves an inherent power differential — the minister holds spiritual authority, emotional trust, and relational influence that must never be exploited. Specific boundaries: never counsel a person of the opposite sex alone; never develop a friendship with a counsellee that exceeds the pastoral relationship in intensity or exclusivity; never accept personal gifts that create a sense of obligation; never disclose personal struggles of one counsellee to another; keep a record of all significant counselling conversations.</p>
+  <span class="ref">1 Timothy 5:1–2; 1 Corinthians 4:2; 2 Corinthians 5:11</span>
+</div>
+
+<div class="ethics-card">
+  <h5>Limits of Competence — Knowing When to Refer</h5>
+  <p>Pastoral counselling is appropriate for a wide range of spiritual, relational, and life challenges — grief, marriage struggles, spiritual doubt, life direction, forgiveness, and similar issues. It is not a substitute for: psychiatry (for serious mental illness — schizophrenia, bipolar disorder, major depression), clinical psychology (for deep trauma, addiction, personality disorders), medical care (for physical symptoms), or legal counsel (for legal matters). The pastoral counsellor who tries to handle everything without referral is both overstepping their competence and potentially causing harm. Know your community's professional resources and build referral relationships with trusted professionals.</p>
+  <span class="ref">Romans 12:16b; Proverbs 11:14; 15:22</span>
+</div>
+
+<h3>6.2 Financial Ethics in Ministry</h3>
+
+<div class="ethics-card">
+  <h5>Transparency and Accountability</h5>
+  <p>Every church should have a written financial policy that specifies: how funds are received and counted (always by two people simultaneously), how funds are kept (in a regulated institutional account), how expenditures are approved (by a finance committee), how the pastor's compensation is set (by the board, not the pastor), and how financial records are reviewed (annual report to the congregation, annual audit for larger churches).</p>
+  <span class="ref">2 Corinthians 8:20–21; Acts 6:1–4; Nehemiah 13:13</span>
+</div>
+
+<div class="ethics-card">
+  <h5>The Ethics of Fundraising</h5>
+  <p>Christian generosity is a genuine spiritual discipline and a joyful act of worship. But it can be corrupted by manipulative fundraising practices: manufactured urgency ("if you don't give in the next 10 minutes..."), threatening language ("your breakthrough depends on this offering"), false promises ("God will give you a hundredfold return"), and exploitation of the poor and desperate. The biblical standard: giving should be voluntary, cheerful, and free from compulsion (2 Corinthians 9:7); the minister models generosity rather than demanding it; no one should be shamed for giving less or celebrated for giving more.</p>
+  <span class="ref">2 Corinthians 9:6–7; 1 Peter 5:2; Micah 3:11</span>
+</div>
+
+<h3>6.3 The Ethics of Social Justice and Community Engagement</h3>
+<p>The biblical prophet did not only preach about the afterlife — they addressed the concrete realities of poverty, oppression, and injustice in the present world. The African minister who spiritualizes the Gospel to the point that it has nothing to say about corruption, exploitation of the poor, gender-based violence, or political injustice has domesticated the prophetic tradition into comfortable religion. Amos, Isaiah, Micah, and Jesus Himself demanded that the knowledge of God be demonstrated in the treatment of the vulnerable.</p>
+
+<div class="scripture">
+  <p>"Is not this the fast that I choose: to loose the bonds of wickedness, to undo the straps of the yoke, to let the oppressed go free, and to break every yoke? Is it not to share your bread with the hungry and bring the homeless poor into your house...?"</p>
+  <cite>Isaiah 58:6–7 (ESV)</cite>
+</div>
+
+<div class="scripture">
+  <p>Learn to do good; seek justice, correct oppression; bring justice to the fatherless, plead the widow's cause.</p>
+  <cite>Isaiah 1:17 (ESV)</cite>
+</div>
+
+<p>The minister's engagement with social justice must be:</p>
+<ul>
+  <li><strong>Rooted in the Gospel:</strong> Social action is the fruit of the Gospel, not its substitute. The transformed heart produces transformed social behavior; social transformation without heart transformation does not last.</li>
+  <li><strong>Prophetically courageous:</strong> Willing to name injustice specifically — not vaguely — even when doing so is politically costly or personally risky</li>
+  <li><strong>Practically committed:</strong> Moving beyond words to concrete action — benevolence funds, community development programmes, legal advocacy, economic empowerment, educational investment</li>
+  <li><strong>Politically discerning:</strong> Not captured by any political party, ideological programme, or partisan agenda, but prophetically free to speak truth to any power, from any direction</li>
+</ul>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Final Workbook — Unit 6 & Course Assessment</div><div class="wb-sub">Ethical Case Studies</div></div></div>
+  <div class="wb-q"><p><strong>Case Study 1:</strong> A prominent deacon in your church has been sexually abusing his teenage daughter. The daughter, 16, confides in you in a pastoral counselling session, begging you not to tell anyone because she fears her father's anger and the family's shame. What do you do? Walk through every step of your response, including legal, pastoral, and congregational dimensions.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p><strong>Case Study 2:</strong> Your church has been approached by a local politician who offers to donate a large sum of money to your building fund. In exchange, he wants you to publicly endorse him from the pulpit before the national elections. He claims to be a Christian. What do you do, and why?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p><strong>Case Study 3:</strong> You discover that your senior elder has been accepting "double payment" — receiving both a formal salary from the church and informal cash gifts from members he counsels, which he does not disclose to the finance committee. He insists this is "private generosity" and not subject to oversight. How do you respond as his senior pastor?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p><strong>Case Study 4:</strong> A well-known visiting minister preaches at your church and delivers what is presented as a "prophetic word" — stating that a specific unnamed member will die within the year if they do not plant a large financial seed immediately. Several members are visibly terrified. What do you do — during the service and after?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p><strong>Final Essay (minimum 700 words):</strong> Write a comprehensive personal code of ministry ethics — covering character, finances, sexuality, authority, counselling, and social engagement. Ground every point in Scripture. This document will serve as your personal ethical framework for ministry. Date it and sign it.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<div class="ch-footer">
+  <p>Course 06 — Apologetics & Ministry Ethics</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Next: Course 07 — The Fivefold Ministry in Depth</p>
+</div>
+
+</div>
+</body>
+</html>

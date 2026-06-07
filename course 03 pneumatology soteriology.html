@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course 03 — Pneumatology & Soteriology | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--sage:#1E3A2E;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+.cover{min-height:100vh;background:linear-gradient(150deg,#051510 0%,#0A2520 55%,#1A1A40 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 25%,rgba(30,200,100,0.12) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 80% 80%,rgba(184,134,11,.15) 0%,transparent 60%);}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;opacity:.85;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(5,20,15,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+.callout{background:linear-gradient(135deg,var(--sage),#051510);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'🔥';position:absolute;right:24px;top:16px;font-size:44px;opacity:.3;}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:#7ECBA0;display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.callout-navy{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout-navy::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout-navy .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout-navy p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+.gift-card{background:white;border:1px solid #C8D8C0;border-left:4px solid var(--sage);padding:16px 20px;margin-bottom:12px;border-radius:0 5px 5px 0;}
+.gift-card h5{margin:0 0 5px;font-family:'Playfair Display',serif;font-size:15px;color:var(--sage);text-transform:none;letter-spacing:0;font-weight:700;font-style:italic;}
+.gift-card p{font-size:15.5px;color:#1A3020;margin:0 0 5px;}
+.gift-card .ref{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);}
+.salvation-step{background:white;border:1px solid #D4C4A0;padding:16px 20px;margin-bottom:10px;border-radius:5px;display:flex;gap:16px;align-items:flex-start;}
+.step-num{min-width:36px;height:36px;background:var(--navy);color:var(--gold-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;font-weight:700;flex-shrink:0;}
+.step-body h5{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.step-body p{font-size:15.5px;color:#2C2416;margin:0;}
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <p class="cover-course">Boyon Leadership Academy University · Course 03</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">🔥</div>
+  <h1>Pneumatology &<br><em>Soteriology</em></h1>
+  <p class="cover-desc">The Person and Work of the Holy Spirit — and the Full Doctrine of Salvation: from Election to Glorification, including the Pentecostal Distinctives of Spirit Baptism and the Gifts</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta">
+    <span>5 Units · 10 Lectures</span>
+    <span>Fivefold Ministry Seminary</span>
+    <span>Foundational Theology Track</span>
+  </div>
+</div>
+
+<nav class="sticky-nav">
+  <span class="brand">Course 03</span>
+  <a href="#unit1">Unit 1: Person of the Spirit</a>
+  <a href="#unit2">Unit 2: Work of the Spirit</a>
+  <a href="#unit3">Unit 3: Spirit Baptism</a>
+  <a href="#unit4">Unit 4: Gifts of the Spirit</a>
+  <a href="#unit5">Unit 5: Soteriology</a>
+</nav>
+
+<div class="wrap">
+
+<!-- UNIT 1 -->
+<div class="lesson-header" id="unit1">
+  <p class="lesson-tag">Unit 1 of 5</p>
+  <h2>The Person of the Holy Spirit</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The Holy Spirit is not a force, an energy, or an impersonal divine influence. He is a Person — the third Person of the eternal Trinity, fully God, with intellect, will, and emotion, who has been poured out on the Church as the primary agent of God's redemptive work in the world.</p>
+</div>
+
+<div class="lecture-div" id="lec1">
+  <p class="lnum">Lecture 1</p>
+  <h3>The Personality and Deity of the Holy Spirit</h3>
+</div>
+
+<h3>1.1 The Spirit Is a Person, Not a Force</h3>
+<p>Throughout history, various groups have depersonalized the Holy Spirit — treating Him as God's power, God's energy, God's impersonal influence in the world. The Jehovah's Witnesses explicitly teach that the Spirit is an "active force," like electricity. This error has serious consequences: you can resist a person but not harness a force; you can grieve a person but not grieve electricity; you can be in relationship with a person but not with an impersonal power.</p>
+<p>Scripture consistently portrays the Holy Spirit with the marks of full personality:</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>He Has Intellect</h5>
+  <p>The Spirit searches all things, even the depths of God (1 Corinthians 2:10–11). He knows the mind of God and reveals it to believers. He teaches (John 14:26), guides into all truth (John 16:13), and intercedes with understanding (Romans 8:27).</p>
+</div>
+<div class="card">
+  <h5>He Has Will</h5>
+  <p>The Spirit distributes spiritual gifts "as He wills" (1 Corinthians 12:11) — not randomly, but according to His sovereign and purposeful choice. He decides, He directs, He appoints (Acts 13:2; 20:28).</p>
+</div>
+<div class="card">
+  <h5>He Has Emotion</h5>
+  <p>The Spirit can be grieved (Ephesians 4:30 — "do not grieve the Holy Spirit of God"). Grief is a personal, emotional response. The Spirit loves (Romans 15:30 — "the love of the Spirit"). He experiences — not merely registers — relational realities.</p>
+</div>
+<div class="card">
+  <h5>He Uses Personal Pronouns</h5>
+  <p>John 16:13–14 uses the masculine personal pronoun "He" (<em>ekeinos</em>) to refer to the Spirit — remarkable because in Greek, <em>pneuma</em> (spirit) is a neuter noun. John's use of the masculine pronoun is theologically deliberate: the Spirit is a "He," not an "it."</p>
+</div>
+</div>
+
+<h3>1.2 The Deity of the Holy Spirit</h3>
+<p>The Holy Spirit is not merely a very powerful spiritual being — He is fully and completely God, co-equal and co-eternal with the Father and the Son.</p>
+
+<table>
+<thead><tr><th>Evidence of Deity</th><th>Scripture</th><th>Significance</th></tr></thead>
+<tbody>
+<tr><td>He is called God directly</td><td>Acts 5:3–4 (lying to the Spirit = lying to God)</td><td>The Spirit and God are identified as one and the same</td></tr>
+<tr><td>He is omniscient</td><td>1 Corinthians 2:10–11</td><td>Searches "all things," even the depths of God — impossible for a creature</td></tr>
+<tr><td>He is omnipresent</td><td>Psalm 139:7–10</td><td>"Where shall I flee from Your Spirit?" — He is everywhere simultaneously</td></tr>
+<tr><td>He is omnipotent</td><td>Luke 1:35; Romans 8:11</td><td>He overshadowed Mary (incarnation), He raises the dead (resurrection)</td></tr>
+<tr><td>He is eternal</td><td>Hebrews 9:14</td><td>"The eternal Spirit" — not created, not beginning or ending</td></tr>
+<tr><td>He is the Creator</td><td>Genesis 1:2; Job 33:4</td><td>Hovered over creation; gives life to all living things</td></tr>
+<tr><td>He receives divine worship</td><td>Matthew 28:19; 2 Corinthians 13:14</td><td>Named equally with Father and Son in baptismal and apostolic formulas</td></tr>
+</tbody>
+</table>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 1</div><div class="wb-sub">The Person of the Holy Spirit</div></div></div>
+  <div class="wb-q"><p>1. A Jehovah's Witness argues that the Holy Spirit is just "God's active force" — like electricity. Using Acts 5:3–4, 1 Corinthians 2:10–11, and Ephesians 4:30, write a clear, conversational response.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Reflect personally: How does knowing the Holy Spirit is a Person (with intellect, will, and emotion) change the way you pray, worship, and minister? Write a specific example of how this truth should reshape your daily practice.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 2 -->
+<div class="lesson-header" id="unit2">
+  <p class="lesson-tag">Unit 2 of 5</p>
+  <h2>The Work of the Holy Spirit</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The Holy Spirit is the most active Person of the Trinity in the present age. The Father plans, the Son accomplished redemption in history — and the Spirit applies the finished work of Christ to individual lives, to the Church, and to the world. To minister without the Spirit is to labor without oxygen.</p>
+</div>
+
+<div class="lecture-div" id="lec3">
+  <p class="lnum">Lecture 3</p>
+  <h3>The Spirit in Creation, Scripture, and Salvation</h3>
+</div>
+
+<h3>2.1 The Spirit in Creation</h3>
+<p>The Spirit's work did not begin at Pentecost — it began before the first word of creation was spoken. Genesis 1:2 describes the Spirit of God "hovering" (<em>merachefet</em> — the same word used for a mother bird hovering over her young) over the formless, dark, watery chaos — ready, brooding, full of creative potential. When God spoke and light erupted, the Spirit was the divine agent who carried that creative word into reality.</p>
+<p>Throughout the Old Testament, the Spirit sustains and renews creation (Psalm 104:30), gives skill and wisdom to craftsmen (Exodus 31:2–5), imparts strength to judges (Judges 14:6), and endows kings and prophets for their specific roles (1 Samuel 16:13; Isaiah 61:1). In every period of biblical history, wherever there is divine life, power, or gift — the Spirit is the immediate source.</p>
+
+<h3>2.2 The Spirit and Scripture</h3>
+<p>The Holy Spirit is the primary Author of Holy Scripture. The human authors wrote with their full human capacities, but the Spirit so superintended their writing that the result was exactly what God intended, without error (2 Peter 1:20–21; 2 Timothy 3:16). The same Spirit who inspired Scripture now <em>illuminates</em> it — making the already-inspired text alive, real, and personally applicable to each reader who comes in faith (1 Corinthians 2:12–16; 1 John 2:27).</p>
+
+<div class="info-box">
+  <strong>Inspiration vs. Illumination</strong>
+  <p><strong>Inspiration</strong> was the once-for-all historical act by which the Spirit superintended the writing of Scripture — complete and closed with the canon. <strong>Illumination</strong> is the Spirit's ongoing work in every reader, enabling them to understand, receive, and be transformed by the inspired text. Without illumination, the Bible is a closed book; the natural mind cannot receive the things of the Spirit (1 Corinthians 2:14).</p>
+</div>
+
+<h3>2.3 The Spirit's Work in the Life of the Believer</h3>
+<p>The Spirit's work in the believer moves through a sequence of transforming acts, each essential to the full experience of salvation:</p>
+
+<div class="salvation-step">
+  <div class="step-num">1</div>
+  <div class="step-body"><h5>Conviction (John 16:8–11)</h5><p>The Spirit convicts the world "of sin, and of righteousness, and of judgment." This is the divine prerequisite to all conversion. No one comes to Christ without first being convicted by the Spirit that they are a sinner before a righteous God who will judge. The minister's preaching is the instrument; the Spirit is the agent.</p></div>
+</div>
+<div class="salvation-step">
+  <div class="step-num">2</div>
+  <div class="step-body"><h5>Regeneration (John 3:3–8; Titus 3:5)</h5><p>The new birth. The Spirit imparts supernatural, divine life to a spiritually dead soul. This is entirely the Spirit's work — not a human decision enhanced by divine help, but a sovereign act of new creation. "That which is born of the Spirit is spirit" (John 3:6). The person who is regenerated is genuinely, fundamentally, and permanently changed at the core of their being.</p></div>
+</div>
+<div class="salvation-step">
+  <div class="step-num">3</div>
+  <div class="step-body"><h5>Indwelling (Romans 8:9–11; 1 Corinthians 6:19)</h5><p>At the moment of salvation, the Spirit takes up permanent residence in the body and spirit of the believer. This is not periodic or conditional — it is the permanent possession of every born-again person. "If anyone does not have the Spirit of Christ, he does not belong to Him" (Romans 8:9). The indwelling Spirit is the distinguishing mark of the genuine Christian.</p></div>
+</div>
+<div class="salvation-step">
+  <div class="step-num">4</div>
+  <div class="step-body"><h5>Sealing (Ephesians 1:13–14; 4:30)</h5><p>The Spirit is the "seal" of our redemption — God's mark of ownership on the believer. He is also the "guarantee" (<em>arrabōn</em> — down payment) of our final inheritance. His presence in us now is the first installment of the fullness of glory we will experience at the consummation. This sealing is permanent: we are sealed "for the day of redemption" (Ephesians 4:30).</p></div>
+</div>
+<div class="salvation-step">
+  <div class="step-num">5</div>
+  <div class="step-body"><h5>Sanctification (Romans 8:13; 2 Corinthians 3:18; Galatians 5:16–25)</h5><p>The Spirit is the agent of progressive sanctification — the lifelong process by which the believer is transformed into the image of Christ "from glory to glory." This transformation involves both the Spirit's sovereign work and the believer's active cooperation: "walk by the Spirit, and you will not gratify the desires of the flesh" (Galatians 5:16). Sanctification is the Spirit's work through the believer's active obedience.</p></div>
+</div>
+<div class="salvation-step">
+  <div class="step-num">6</div>
+  <div class="step-body"><h5>Intercession (Romans 8:26–27)</h5><p>The Spirit intercedes within the believer with "groanings too deep for words" — taking up the prayers we cannot articulate in our weakness and presenting them before the Father in perfect alignment with God's will. The prayer life of the minister is sustained and empowered by this supernatural advocacy within us.</p></div>
+</div>
+<div class="salvation-step">
+  <div class="step-num">7</div>
+  <div class="step-body"><h5>Assurance (Romans 8:15–16; 1 John 3:24)</h5><p>The Spirit "bears witness with our spirit that we are children of God" (Romans 8:16). This is the Spirit's inner testimony — distinct from emotional feeling — that provides the believer with settled, Spirit-grounded assurance of their adoption and salvation. The minister who lacks this assurance has not yet fully experienced the Spirit's witness.</p></div>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 2</div><div class="wb-sub">The Work of the Holy Spirit</div></div></div>
+  <div class="wb-q"><p>1. Trace the Spirit's work in your own conversion and sanctification — from conviction through to current transformation. Be specific about which aspects of the Spirit's work you have most clearly experienced, and which you feel you need to understand and receive more fully.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Romans 8:13 says "if by the Spirit you put to death the deeds of the body, you will live." This involves both the Spirit's work and human effort. How do you explain this cooperation in a way that avoids both passivity ("just let go and let God") and works-righteousness ("I must achieve holiness by willpower")?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. What is the difference between the Spirit's illumination of Scripture and a personal "revelation" that claims to bring new information beyond Scripture? Why is this distinction critical for a Pentecostal minister?</p><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 3 -->
+<div class="lesson-header" id="unit3">
+  <p class="lesson-tag">Unit 3 of 5</p>
+  <h2>The Baptism in the Holy Spirit</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The baptism in the Holy Spirit is the distinctive heartbeat of Pentecostal theology and the defining experience of Pentecostal ministry. More than any other doctrine, it is the one that must be understood clearly, defended biblically, and experienced personally if the minister is to fulfill their calling with power.</p>
+</div>
+
+<div class="lecture-div" id="lec5">
+  <p class="lnum">Lecture 5</p>
+  <h3>The Biblical Basis for Spirit Baptism</h3>
+</div>
+
+<h3>3.1 The Promise of the Spirit</h3>
+<p>The baptism in the Holy Spirit was not a novelty invented at Azusa Street in 1906. It was promised by the Father (Luke 24:49; Acts 1:4 — "the Promise of the Father"), predicted by John the Baptist (Matthew 3:11 — "He will baptize you with the Holy Spirit and fire"), and commanded by Jesus before His ascension (Acts 1:4–8). The Day of Pentecost was not the first time this experience was available — it was the first time it was universally poured out, inaugurating the Spirit's new-covenant ministry to all flesh (Joel 2:28–29; Acts 2:17).</p>
+
+<div class="scripture">
+  <p>But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.</p>
+  <cite>Acts 1:8 (ESV)</cite>
+</div>
+
+<p>Acts 1:8 is structurally crucial for understanding Spirit baptism. The purpose is unambiguous: <em>power for witness</em>. Spirit baptism in the New Testament is not primarily about personal blessing, spiritual superiority, or emotional experience — it is about equipping every believer for effective, courageous, supernatural witness to Jesus Christ in a hostile world.</p>
+
+<h3>3.2 The Five Instances of Spirit Baptism in Acts</h3>
+<p>The book of Acts records five distinct occasions where groups of people received the Spirit in a distinctive experiential way. Taken together, they establish a pattern that the Pentecostal tradition has consistently identified with the baptism in the Holy Spirit.</p>
+
+<table>
+<thead><tr><th>Location</th><th>Reference</th><th>Recipients</th><th>Evidence Mentioned</th><th>Context</th></tr></thead>
+<tbody>
+<tr><td>Jerusalem (Pentecost)</td><td>Acts 2:1–4</td><td>120 disciples, including the Twelve and Mary</td><td>Sound like wind, tongues of fire, speaking in tongues</td><td>Post-resurrection believers; already born again (John 20:22 — Jesus breathed on them)</td></tr>
+<tr><td>Samaria</td><td>Acts 8:14–17</td><td>Samaritan believers</td><td>Not explicitly stated; something visible caused Simon Magus to offer money</td><td>Already baptized in water as believers; Spirit came separately through apostolic laying on of hands</td></tr>
+<tr><td>Saul of Tarsus</td><td>Acts 9:17; cf. 1 Corinthians 14:18</td><td>Saul (Paul)</td><td>Not described at the moment, but Paul speaks in tongues more than anyone</td><td>Already encountered Christ on the road; Ananias fills him with the Spirit and restores his sight</td></tr>
+<tr><td>Cornelius's household</td><td>Acts 10:44–48</td><td>Gentiles gathered at Cornelius's house</td><td>Speaking in tongues; magnifying God</td><td>The Gentile Pentecost; the Jewish believers know they received the Spirit because they heard tongues (v.46)</td></tr>
+<tr><td>Ephesus</td><td>Acts 19:1–7</td><td>About 12 disciples of John</td><td>Speaking in tongues; prophesying</td><td>Received only John's baptism; Paul baptizes them in Jesus' name, lays on hands, and they receive the Spirit</td></tr>
+</tbody>
+</table>
+
+<h3>3.3 Subsequence and Initial Evidence</h3>
+<p>The two primary distinctive doctrines of classical Pentecostalism regarding Spirit baptism are <strong>subsequence</strong> and <strong>initial evidence</strong>.</p>
+
+<div class="info-box">
+  <strong>Subsequence</strong>
+  <p>The baptism in the Holy Spirit is an experience distinct from and subsequent to regeneration. At conversion, the Spirit regenerates, indwells, and seals the believer. Spirit baptism is a further, distinct experience of empowerment "upon" the believer for ministry. The Pentecostal argues this from: (a) Acts 2 — the 120 were already disciples (John 20:22) before Pentecost; (b) Acts 8 — the Samaritans were believers before receiving the Spirit through apostolic ministry; (c) Acts 19 — Paul's question "Have you received the Holy Spirit since you believed?" implies the possibility of believing without yet having received this specific experience.</p>
+</div>
+
+<div class="info-box">
+  <strong>Initial Evidence</strong>
+  <p>Speaking in other tongues (glossolalia) is the initial physical evidence of the baptism in the Holy Spirit. The argument: in the three Acts narratives where evidence is explicitly mentioned (Acts 2, 10, 19), speaking in tongues is the consistent sign. In Acts 10, the Jewish believers know the Gentiles have received the Spirit because they heard them speak in tongues (v.46). Tongues is therefore the consistent, repeatable, publicly observable sign that distinguishes this specific experience.</p>
+</div>
+
+<h3>3.4 Engaging the Non-Pentecostal View</h3>
+<p>Many evangelical (non-Pentecostal) theologians argue that Spirit baptism is not a subsequent experience but is identical with regeneration — that "baptism in the Spirit" refers to the Spirit's work of incorporating every believer into the Body of Christ at conversion (1 Corinthians 12:13). This is a serious and textually grounded argument that every Pentecostal minister must engage honestly.</p>
+
+<p>The Pentecostal response: 1 Corinthians 12:13 describes a work of the Spirit that is universal for all believers (incorporation into the Body), which is distinct from the specific empowerment experience described in Acts. The distinction between being baptized "by" the Spirit (into the Body) and being baptized "in" the Spirit (for power) preserves both the universality of the Spirit's regenerating work and the particular nature of the empowerment experience. Both can be true simultaneously.</p>
+
+<div class="callout">
+  <span class="label">For the Minister Who Has Not Yet Received</span>
+  <p>Do not let theological debate substitute for personal experience. Jesus commanded His disciples to "wait" for this — it was not optional for them, and it is not optional for you. Seek the Lord with all your heart for the fullness of the Spirit. He is more willing to give this than you are to ask for it (Luke 11:13). Pray, fast, and keep asking — the promise is for you and your children and all who are far off (Acts 2:39).</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 3</div><div class="wb-sub">The Baptism in the Holy Spirit</div></div></div>
+  <div class="wb-q"><p>1. Describe your own experience of the baptism in the Holy Spirit — when, where, how, and what changed in your ministry as a result. If you have not yet received this experience, write what Scripture teaches about it and your current posture of seeking.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A Reformed Baptist pastor in your city says: "Spirit baptism happened at Pentecost and is not a subsequent experience — every believer received the Spirit at conversion." Write a respectful, biblical, 250-word response that engages his argument and presents the Pentecostal position with clarity.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Acts 1:8 says Spirit baptism is specifically for power to be witnesses. How does this purpose-statement shape the way you teach Spirit baptism in your church? Does your congregation understand why they need this experience?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 4 -->
+<div class="lesson-header" id="unit4">
+  <p class="lesson-tag">Unit 4 of 5</p>
+  <h2>The Gifts of the Holy Spirit</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The gifts of the Spirit are not toys for spiritual entertainment — they are tools for Kingdom ministry. They are grace-empowered supernatural abilities distributed by the Spirit to the Body of Christ for the edification of the Church and the proclamation of the Gospel.</p>
+</div>
+
+<div class="lecture-div" id="lec7">
+  <p class="lnum">Lecture 7</p>
+  <h3>The Classification and Exercise of Spiritual Gifts</h3>
+</div>
+
+<h3>4.1 The Three Lists of Spiritual Gifts</h3>
+<p>Scripture gives three primary lists of spiritual gifts, each in a different context and with a different emphasis. Together they paint a comprehensive picture of how the Spirit equips the Body of Christ.</p>
+
+<table>
+<thead><tr><th>Source</th><th>Gifts Listed</th><th>Emphasis</th></tr></thead>
+<tbody>
+<tr><td>1 Corinthians 12:8–10</td><td>Word of wisdom, Word of knowledge, Faith, Gifts of healings, Working of miracles, Prophecy, Discerning of spirits, Tongues, Interpretation of tongues</td><td>The supernatural charismata — "manifestations" of the Spirit for the common good</td></tr>
+<tr><td>Romans 12:6–8</td><td>Prophecy, Serving, Teaching, Exhortation, Giving, Leadership, Mercy</td><td>The motivational gifts — core character-endowments that shape how a person naturally ministers</td></tr>
+<tr><td>Ephesians 4:11</td><td>Apostle, Prophet, Evangelist, Pastor, Teacher</td><td>The ascension gifts — the fivefold ministers given to equip the whole Body for ministry</td></tr>
+</tbody>
+</table>
+
+<h3>4.2 The Nine Charismata in Detail (1 Corinthians 12:8–10)</h3>
+
+<h4>The Revelation Gifts</h4>
+<div class="gift-card">
+  <h5>Word of Wisdom (Logos Sophias)</h5>
+  <p>A supernatural impartation of divine wisdom — the application of God's knowledge to a specific situation. Not natural intelligence or accumulated experience, but a direct revelation of how God sees a situation and what He would do about it. Often given in moments of crisis, conflict, or complex decision-making where natural wisdom is insufficient.</p>
+  <p><strong>Biblical Example:</strong> Solomon's judgment in 1 Kings 3:16–28; Stephen's wisdom that his opponents "were not able to resist" (Acts 6:10).</p>
+  <span class="ref">1 Corinthians 12:8; Acts 6:10; James 1:5</span>
+</div>
+
+<div class="gift-card">
+  <h5>Word of Knowledge (Logos Gnōseōs)</h5>
+  <p>A supernatural revelation of facts about a person or situation that the speaker could not have known by natural means — not gained through research or observation. Often operates as a specific detail (name, ailment, sin, location) that God reveals to enable targeted ministry, break down unbelief, or authenticate the Gospel.</p>
+  <p><strong>Biblical Example:</strong> Jesus and the Samaritan woman (John 4:17–18); Elisha and Gehazi (2 Kings 5:26); Peter and Ananias (Acts 5:3).</p>
+  <span class="ref">1 Corinthians 12:8; John 4:17–18; 2 Kings 5:26</span>
+</div>
+
+<div class="gift-card">
+  <h5>Discerning of Spirits (Diakrisis Pneumatōn)</h5>
+  <p>The supernatural ability to distinguish between the Holy Spirit's operation, a human spirit's activity, and demonic spirits — enabling the minister to accurately identify the source and nature of spiritual activity in a person or situation. Essential for deliverance ministry, for evaluating prophetic words, and for protecting the congregation from spiritual deception.</p>
+  <p><strong>Biblical Example:</strong> Paul and the slave girl (Acts 16:16–18); Jesus recognizing the spirit in the synagogue (Mark 1:23–26).</p>
+  <span class="ref">1 Corinthians 12:10; Acts 16:16–18; 1 John 4:1–3</span>
+</div>
+
+<h4>The Power Gifts</h4>
+<div class="gift-card">
+  <h5>Gift of Faith (Pistis)</h5>
+  <p>Distinct from saving faith (which all believers have) and from the fruit of faithfulness — this is a supernatural impartation of extraordinary faith for a specific situation, enabling the recipient to trust God for something impossible in the natural realm. It is often the gateway through which the other power gifts operate.</p>
+  <p><strong>Biblical Example:</strong> Elijah at Mount Carmel (1 Kings 18); Peter commanding the lame man at the temple gate (Acts 3:4–6).</p>
+  <span class="ref">1 Corinthians 12:9; Matthew 17:20; Mark 11:22–24</span>
+</div>
+
+<div class="gift-card">
+  <h5>Gifts of Healings (Charismata Iamaton)</h5>
+  <p>Supernatural ability to serve as a channel for God's healing power — physical, emotional, and spiritual. Note that both words are plural in Greek (<em>charismata iamaton</em> — literally "gifts of healings"), suggesting that different healings may involve different manifestations and that this gift is not a permanent possession but a fresh grace for each occasion.</p>
+  <p><strong>Biblical Example:</strong> Jesus healing all who came to Him (Matthew 8:16–17); Peter's shadow healing (Acts 5:15); Paul healing the father of Publius (Acts 28:8).</p>
+  <span class="ref">1 Corinthians 12:9; Isaiah 53:5; James 5:14–15</span>
+</div>
+
+<div class="gift-card">
+  <h5>Working of Miracles (Energēmata Dynameōn)</h5>
+  <p>Supernatural interventions in the natural order that go beyond healing — signs, wonders, and mighty works that demonstrate the power and reality of God's Kingdom. This gift operates in contexts where the normal healing gift is insufficient — where the intervention required is of a more dramatic, publicly visible nature.</p>
+  <p><strong>Biblical Example:</strong> The multiplication of loaves (John 6:1–14); Paul blinding Elymas (Acts 13:11); raising Tabitha from the dead (Acts 9:40).</p>
+  <span class="ref">1 Corinthians 12:10; Acts 13:11; John 14:12</span>
+</div>
+
+<h4>The Utterance Gifts</h4>
+<div class="gift-card">
+  <h5>Prophecy (Prophēteia)</h5>
+  <p>The Spirit-enabled proclamation of a message from God — in the speaker's own language — for the edification, exhortation, and comfort of the hearers (1 Corinthians 14:3). New Testament prophecy does not add to Scripture but applies and declares the word of God to specific situations with the Spirit's authority and urgency. It must be tested by the congregation (1 Corinthians 14:29) and must conform entirely to Scripture.</p>
+  <p><strong>Biblical Example:</strong> Agabus (Acts 11:28; 21:10–11); the prophets at Antioch (Acts 13:1–2); the daughters of Philip (Acts 21:9).</p>
+  <span class="ref">1 Corinthians 12:10; 14:1–5; Acts 2:17–18</span>
+</div>
+
+<div class="gift-card">
+  <h5>Tongues (Glōssai) and Interpretation (Hermēneia)</h5>
+  <p>Tongues is the Spirit-given ability to speak in a language unknown to the speaker — either a human language (as at Pentecost, Acts 2:4–11) or a heavenly/unknown language (1 Corinthians 14:2). In private prayer, tongues builds up the individual (1 Corinthians 14:4). In corporate worship, when accompanied by interpretation, it functions as prophecy — communicating a message from God to the congregation. Interpretation is not translation but the Spirit-given ability to convey the meaning of a tongue message in the gathered language.</p>
+  <span class="ref">1 Corinthians 12:10; 14:2–5, 13–17, 27–28; Acts 2:4; Jude 20</span>
+</div>
+
+<h3>4.3 The Fruit of the Spirit vs. The Gifts of the Spirit</h3>
+<div class="two-col">
+<div class="card">
+  <h5>Fruit (Galatians 5:22–23)</h5>
+  <p>Character qualities that the Spirit produces in the believer progressively through sanctification. The fruit is for the person who bears it — it forms the character of the minister. You cannot <em>decide</em> to have the fruit; it grows through intimacy with Christ and the ongoing work of the Spirit. <strong>Fruit measures maturity.</strong></p>
+</div>
+<div class="card">
+  <h5>Gifts (1 Corinthians 12)</h5>
+  <p>Supernatural abilities given by the Spirit for the purpose of serving others and building the Church. Gifts are received, not developed through maturity — God can give a powerful gift to a young or immature believer. <strong>Gifts measure function, not character.</strong></p>
+</div>
+</div>
+
+<div class="warning-box">
+  <strong>⚠ The Danger of Gifts Without Fruit</strong>
+  <p>A minister who operates powerfully in gifts but lacks the fruit of the Spirit — especially love — is a dangerous and unstable vessel (1 Corinthians 13:1–3). Matthew 7:22–23 describes ministers who prophesied, cast out demons, and did mighty works in Jesus' name, to whom Jesus says "I never knew you." Extraordinary gifts without personal holiness and love are the recipe for ministry collapse and spiritual destruction. Pursue both — urgently.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 4</div><div class="wb-sub">Spiritual Gifts</div></div></div>
+  <div class="wb-q"><p>1. Of the nine charismata in 1 Corinthians 12:8–10, which three have you most clearly experienced operating through your ministry? Give a specific, recent example for each one.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. First Corinthians 14 gives extensive instruction on the proper exercise of tongues and prophecy in corporate worship. Write out a clear policy for your church on these two gifts — what you will permit, what you will regulate, and how you will test prophetic words. Base every point on a specific Scripture.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Honestly assess the ratio of fruit to gifts in your ministry. Which aspect of the fruit of the Spirit is least visible in your life right now? What is the Spirit calling you to do about it?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- UNIT 5 -->
+<div class="lesson-header" id="unit5">
+  <p class="lesson-tag">Unit 5 of 5</p>
+  <h2>Soteriology: The Full Doctrine of Salvation</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Salvation is not a transaction — it is a transformation. It is not merely the forgiveness of past sins but the comprehensive restoration of the human being to relationship with God, beginning at conversion and consummated at glorification. Every minister must be able to articulate the full, glorious scope of what God has done for sinners through Jesus Christ.</p>
+</div>
+
+<div class="lecture-div" id="lec9">
+  <p class="lnum">Lecture 9</p>
+  <h3>Grace, Faith, Repentance, and Justification</h3>
+</div>
+
+<h3>5.1 The Nature of Sin and the Need for Salvation</h3>
+<p>Before the Gospel can be heard as good news, the diagnosis of bad news must be understood. Sin (<em>hamartia</em> — missing the mark) is not merely wrong behavior — it is a fundamental disorder of the human soul: a reorientation of the whole person away from God toward self, a violation of the covenant relationship for which humanity was created, and a transgression of God's holy law that renders every human being guilty before God's justice.</p>
+
+<div class="scripture">
+  <p>For all have sinned and fall short of the glory of God...</p>
+  <cite>Romans 3:23 (ESV)</cite>
+</div>
+<div class="scripture">
+  <p>For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.</p>
+  <cite>Romans 6:23 (ESV)</cite>
+</div>
+
+<h3>5.2 Grace: The Initiating Cause of Salvation</h3>
+<p>Salvation begins with God, not with man. <strong>Grace</strong> (<em>charis</em>) is God's unmerited, freely given favor toward guilty sinners — a favor that is not earned, not deserved, and not coerced. The initiative in salvation is entirely divine: "We love Him because He first loved us" (1 John 4:19). Grace precedes faith — for faith itself is a gift of grace (Ephesians 2:8).</p>
+
+<h3>5.3 Repentance and Faith: The Human Response</h3>
+<p>Though salvation is entirely by grace, it requires a genuine human response. Paul describes this response as "repentance toward God and faith toward our Lord Jesus Christ" (Acts 20:21). These two — repentance and faith — are the two sides of the same coin of conversion.</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>Repentance (Metanoia)</h5>
+  <p>A complete change of mind, direction, and allegiance — turning from sin, self, and false gods, and turning toward God. True repentance is not merely feeling sorry (that is remorse — <em>metameleia</em>). It is a genuine, Spirit-worked reorientation of the whole person: mind convinced, heart broken, will redirected. It is demonstrated in changed behavior (Matthew 3:8; Luke 3:8 — "fruits worthy of repentance").</p>
+</div>
+<div class="card">
+  <h5>Faith (Pistis)</h5>
+  <p>Personal trust in Jesus Christ as Savior and Lord — not merely intellectual belief about Him (even demons believe — James 2:19) but a wholehearted committal of the self to Him. Faith has three components (the Reformers' <em>notitia</em>, <em>assensus</em>, and <em>fiducia</em>): knowledge of the Gospel, assent to its truth, and personal trust/reliance on Christ alone for salvation.</p>
+</div>
+</div>
+
+<h3>5.4 Justification: The Forensic Act of God</h3>
+<div class="scripture">
+  <p>Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ.</p>
+  <cite>Romans 5:1 (ESV)</cite>
+</div>
+
+<p><strong>Justification</strong> is the forensic (legal/courtroom) act of God by which He declares the believing sinner righteous in His sight. It is not a gradual process — it is an instantaneous, once-for-all divine verdict. It involves two movements: the <em>imputation</em> of the sinner's guilt to Christ (who bore the penalty on the cross) and the <em>imputation</em> of Christ's perfect righteousness to the believing sinner. The sinner is not made righteous by justification (that is sanctification) — they are declared righteous on the basis of what Christ has done.</p>
+
+<div class="callout-navy">
+  <span class="label">The Heart of the Reformation</span>
+  <p>Justification by grace alone through faith alone in Christ alone — sola gratia, sola fide, solus Christus — is the article of the Christian faith on which the Church stands or falls (Luther). To add any human merit, any sacramental work, any financial seed to the basis of justification is to preach a false gospel (Galatians 1:8–9; 3:1–14).</p>
+</div>
+
+<div class="lecture-div" id="lec10">
+  <p class="lnum">Lecture 10</p>
+  <h3>Sanctification, Assurance, Perseverance & Glorification</h3>
+</div>
+
+<h3>5.5 Sanctification: The Process of Becoming Holy</h3>
+<p>Sanctification is the progressive work of God and the believer by which the character of Christ is formed in the life of the Christian. It has three dimensions:</p>
+<ul>
+  <li><strong>Definitive Sanctification:</strong> The once-for-all setting apart of the believer as "holy" (separated to God) at conversion. Every believer is positionally sanctified in Christ (1 Corinthians 6:11; Hebrews 10:10, 14).</li>
+  <li><strong>Progressive Sanctification:</strong> The ongoing growth in holiness through the Spirit's transforming work, the believer's active cooperation, and the disciplines of the Word, prayer, community, and obedience (2 Corinthians 3:18; Romans 8:13; Philippians 2:12–13).</li>
+  <li><strong>Final Sanctification (Glorification):</strong> At the resurrection, the believer's complete transformation — body, soul, and spirit — into the perfect image of Christ. This is the ultimate goal of the entire salvation process (Romans 8:29–30; 1 John 3:2).</li>
+</ul>
+
+<h4>The Wesleyan Distinctive: Entire Sanctification</h4>
+<p>The Holiness/Wesleyan tradition, which directly birthed Pentecostalism, teaches that entire sanctification — a definable second work of grace subsequent to regeneration — is available to the believer. In this experience, the root and dominion of inbred sin is cleansed, the heart is purified, and the believer is empowered for holy living with a new degree of freedom from willful sin. This doctrine, while debated in Reformed circles, has deeply shaped Pentecostal spirituality and the emphasis on holiness as a prerequisite for effective Spirit-empowered ministry.</p>
+
+<h3>5.6 The Assurance of Salvation</h3>
+<p>Can a believer know they are saved? The Calvinist tradition affirms <em>eternal security</em> — the one who is genuinely saved cannot be finally or ultimately lost (John 10:27–29; Romans 8:38–39). The Wesleyan/Arminian tradition (which includes most Pentecostals) affirms the possibility of apostasy — the genuine believer who willfully and persistently rejects Christ can forfeit salvation. Both traditions, however, affirm that the believer can have genuine assurance in the present — the Spirit's inner witness, the fruit of a transformed life, and continued faith are the grounds of present assurance (1 John 5:13; Romans 8:15–16).</p>
+
+<h3>5.7 Glorification: The Consummation of Salvation</h3>
+<p>Glorification is the final act of God's saving work — the complete redemption of the whole person, body and soul, into the perfect image of Christ at the resurrection. It is the goal toward which all of salvation history moves. "And those whom He predestined He also called, and those whom He called He also justified, and those whom He justified He also glorified" (Romans 8:30). Paul uses the past tense for a future event — it is so certain in God's purpose that it can be spoken of as already accomplished.</p>
+
+<h3>5.8 The Full Gospel: Salvation's Five Dimensions</h3>
+<p>The Pentecostal "Full Gospel" is a framework that captures the comprehensive scope of Christ's saving work. Every minister should be equipped to proclaim all five dimensions with biblical clarity and Spirit-empowered passion:</p>
+
+<table>
+<thead><tr><th>Dimension</th><th>Christ As...</th><th>Human Need Met</th><th>Key Scripture</th></tr></thead>
+<tbody>
+<tr><td><strong>Salvation</strong></td><td>Savior — Forgiver of sins</td><td>Guilt and spiritual death</td><td>John 3:16; Romans 10:9–10</td></tr>
+<tr><td><strong>Sanctification</strong></td><td>Sanctifier — Purifier of hearts</td><td>The power and pollution of sin</td><td>1 Thessalonians 5:23; Hebrews 12:14</td></tr>
+<tr><td><strong>Spirit Baptism</strong></td><td>Baptizer in the Spirit — Empowerer</td><td>Powerlessness for witness and ministry</td><td>Acts 1:8; 2:4; Luke 24:49</td></tr>
+<tr><td><strong>Healing</strong></td><td>Healer — Restorer of bodies</td><td>Physical sickness and infirmity</td><td>Isaiah 53:5; Matthew 8:16–17; James 5:14–15</td></tr>
+<tr><td><strong>Second Coming</strong></td><td>Coming King — Consummator of all things</td><td>The incompleteness of this present age</td><td>John 14:3; Acts 1:11; 1 Thessalonians 4:16–17</td></tr>
+</tbody>
+</table>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Final Workbook — Unit 5 & Course Assessment</div><div class="wb-sub">Soteriology & Full Gospel</div></div></div>
+  <div class="wb-q"><p>1. Explain the difference between justification and sanctification. Why is it dangerous to confuse them? Give a pastoral example of how each confusion damages Christian life.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Write a complete, clear, biblically grounded salvation message in 300 words — as if you were preaching it at an open-air evangelistic meeting. Include sin, grace, repentance, faith, and the promise of new life.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. In your preaching over the past three months, how many of the five "Full Gospel" dimensions have you proclaimed? Which is most neglected? Design a 5-week preaching series that covers one dimension per week, giving each week a text, title, and 3-point outline.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. <em>Final Course Essay (minimum 600 words):</em> A growing movement in your area teaches that Spirit baptism automatically accompanies regeneration — that every believer who is truly born again is automatically baptized in the Spirit, and that seeking a "second experience" is unnecessary and spiritually divisive. Using the full pneumatological and soteriological content of this course, write a theologically careful, pastorally gracious, and biblically grounded response.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<div class="ch-footer">
+  <p>Course 03 — Pneumatology & Soteriology</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Next: Course 04 — Church History & Pentecostal Heritage</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course 01 — Prolegomena & Bibliology | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#B8860B;--gold-light:#DAA520;--gold-pale:#F5EDD0;
+  --crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;
+  --parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;--rule:#C9A84C;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+
+/* COVER */
+.cover{min-height:100vh;background:linear-gradient(150deg,#0A1020 0%,#1A2340 55%,#0D1A10 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 25%,rgba(184,134,11,0.18) 0%,transparent 65%),radial-gradient(ellipse 40% 60% at 80% 80%,rgba(10,30,15,0.5) 0%,transparent 60%);}
+.cover-course{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.cover-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.cover-icon{font-size:56px;margin-bottom:20px;position:relative;z-index:1;opacity:.85;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.cover-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.cover-meta{position:absolute;bottom:44px;left:0;right:0;display:flex;justify-content:center;gap:40px;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.65);z-index:1;}
+
+/* NAV */
+.sticky-nav{position:sticky;top:0;z-index:100;background:rgba(26,35,64,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 32px;}
+.sticky-nav .brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:14px 18px 14px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.sticky-nav a{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:14px 15px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.sticky-nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+
+/* LAYOUT */
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+
+/* LESSON HEADER */
+.lesson-header{padding:60px 0 0;}
+.lesson-tag{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+.lesson-header h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:6px;}
+.lesson-rule{width:52px;height:3px;background:var(--crimson);margin:18px 0 24px;}
+.lesson-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;padding:18px 0;border-top:1px solid #D4C4A0;border-bottom:1px solid #D4C4A0;margin-bottom:28px;}
+
+/* SECTION HEADINGS */
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:24px 0 8px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:18px 0 6px;}
+p{margin-bottom:15px;font-size:17px;color:#2C2416;line-height:1.9;}
+
+/* SCRIPTURE */
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:22px 30px;margin:24px 0;border-radius:0 6px 6px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:16px;font-family:'Playfair Display',serif;font-size:68px;color:var(--gold-light);opacity:.22;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:6px;}
+
+/* CALLOUT TYPES */
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:28px 36px;margin:26px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:24px;top:16px;font-size:44px;color:rgba(184,134,11,.2);}
+.callout .label{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:8px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18.5px;color:white;font-style:italic;line-height:1.7;margin:0;}
+
+.info-box{background:#EEF3FA;border:1px solid #B8C8E0;border-left:4px solid var(--navy);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.info-box strong{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);display:block;margin-bottom:5px;}
+.info-box p{font-size:15.5px;color:#1A2A4A;margin:0;}
+
+.warning-box{background:#FFF5F5;border:1px solid #E8AAAA;border-left:4px solid var(--crimson);padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.warning-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:6px;}
+.warning-box p{font-size:15.5px;color:#5C1A1A;margin:0;}
+
+.truth-box{background:linear-gradient(135deg,#F5F0FF,#EDE5FF);border:1px solid #C8B8E8;border-left:4px solid #6040A0;padding:20px 26px;margin:22px 0;border-radius:0 5px 5px 0;}
+.truth-box strong{font-family:'Playfair Display',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#4A2A80;display:block;margin-bottom:6px;}
+.truth-box p{font-size:15.5px;color:#2A1A50;margin:0;}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin:22px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 16px;text-align:left;font-weight:600;}
+td{padding:10px 16px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+
+/* LISTS */
+ul,ol{padding-left:24px;margin-bottom:14px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:4px;}
+ul li::marker{color:var(--gold);}
+
+/* WORKBOOK */
+.workbook{background:linear-gradient(135deg,#FFFDF4,#FFF8E6);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:36px 0;}
+.wb-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--gold);}
+.wb-icon{width:36px;height:36px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-light);font-size:16px;flex-shrink:0;}
+.wb-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);}
+.wb-sub{font-family:'Crimson Pro',serif;font-size:12px;color:var(--mid);letter-spacing:2px;text-transform:uppercase;}
+.wb-q{margin-bottom:18px;}
+.wb-q p{font-family:'Crimson Pro',serif;font-size:16px;color:var(--navy);font-weight:600;margin-bottom:6px;}
+.wb-line{border-bottom:1px solid #C9A84C55;min-height:32px;margin-bottom:4px;}
+
+/* LECTURE DIVIDER */
+.lecture-div{background:var(--parchment);border-top:3px solid var(--gold);border-bottom:1px solid #D4C4A0;padding:28px 44px;margin:50px 0 0;}
+.lecture-div .lnum{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.lecture-div h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);border:none;margin:0;padding:0;font-weight:800;}
+
+/* GRID */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:18px 20px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 7px;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:15px;color:#3A2A18;margin:0;}
+
+/* TIMELINE */
+.timeline{position:relative;padding:6px 0;margin:22px 0;}
+.timeline::before{content:'';position:absolute;left:16px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--gold),var(--crimson));}
+.tl-item{display:flex;gap:24px;margin-bottom:22px;}
+.tl-dot{width:32px;height:32px;background:var(--navy);border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:10px;font-weight:700;flex-shrink:0;z-index:1;}
+.tl-body h5{margin:0 0 2px;font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;font-style:italic;}
+.tl-year{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;color:var(--gold);margin-bottom:3px;text-transform:uppercase;}
+.tl-body p{font-size:15.5px;margin:0;}
+
+/* SECTION DIVIDER */
+.sect-break{text-align:center;padding:36px 0 6px;color:var(--gold);font-size:18px;letter-spacing:8px;}
+
+/* CHAPTER FOOTER */
+.ch-footer{padding:40px 0;margin-top:20px;border-top:2px solid var(--gold);display:flex;justify-content:space-between;align-items:center;}
+.ch-footer p{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);margin:0;}
+
+@media(max-width:700px){.two-col{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ COVER ══════════════ -->
+<div class="cover">
+  <p class="cover-course">Boyon Leadership Academy University · Course 01</p>
+  <div class="cover-rule"></div>
+  <div class="cover-icon">📜</div>
+  <h1>Prolegomena &<br><em>Bibliology</em></h1>
+  <p class="cover-desc">The Nature of Theology, the Doctrine of Revelation, and the Authority, Inspiration, Inerrancy & Canon of Holy Scripture</p>
+  <div class="cover-rule"></div>
+  <div class="cover-meta">
+    <span>4 Units · 8 Lectures</span>
+    <span>Fivefold Ministry Seminary</span>
+    <span>Foundational Theology Track</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="sticky-nav">
+  <span class="brand">Course 01</span>
+  <a href="#unit1">Unit 1: Prolegomena</a>
+  <a href="#unit2">Unit 2: Revelation</a>
+  <a href="#unit3">Unit 3: Inspiration</a>
+  <a href="#unit4">Unit 4: Canon & Hermeneutics</a>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     UNIT 1 — PROLEGOMENA
+══════════════════════════════════════════ -->
+<div class="wrap">
+<div class="lesson-header" id="unit1">
+  <p class="lesson-tag">Unit 1 of 4</p>
+  <h2>Prolegomena: Before We Begin</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Prolegomena means "things said before" — the preliminary questions every theologian must answer before building any doctrinal structure. Who are we? What are we doing? What are our tools? What are our limits? These are not secondary questions. They are architecturally foundational.</p>
+</div>
+
+<!-- LECTURE 1 -->
+<div class="lecture-div" id="lec1">
+  <p class="lnum">Lecture 1</p>
+  <h3>What Is Theology and Why Does It Matter?</h3>
+</div>
+
+<h3>1.1 Defining Theology</h3>
+<p>The word <em>theology</em> is derived from two Greek roots: <em>theos</em> (θεός — God) and <em>logos</em> (λόγος — word, reason, discourse). Theology is, at its most basic level, <em>speech about God</em> — ordered, disciplined, and accountable discourse about the nature and acts of God as He has revealed Himself.</p>
+<p>But this definition, while accurate, is not sufficient. Theology is not merely academic discourse. It is, at its heart, a living encounter with the living God mediated through His revelation. The German theologian Karl Barth expressed it memorably: theology is not the science of God but the science of the Word of God. The great Reformed theologian John Calvin opened his <em>Institutes</em> with the observation that the knowledge of God and the knowledge of self are so bound together that neither can exist without the other. We know God truly, and in knowing God truly we know ourselves truly.</p>
+
+<div class="callout">
+  <span class="label">Foundational Principle</span>
+  <p>Theology is not what we think about God — it is what God has said about Himself, received with faith, studied with rigor, and applied with love. The minister is not a philosopher speculating about God from below; the minister is a herald proclaiming what God has revealed from above.</p>
+</div>
+
+<h3>1.2 The Branches of Theology</h3>
+<p>Theology is not a single discipline but a family of related disciplines, each with a distinct method, focus, and contribution. Every minister benefits from working in all of these fields, even if they specialize in one.</p>
+
+<table>
+<thead><tr><th>Branch</th><th>Primary Question</th><th>Primary Method</th><th>Key Contribution to Ministry</th></tr></thead>
+<tbody>
+<tr><td><strong>Biblical Theology</strong></td><td>How does God's revelation unfold progressively through Scripture?</td><td>Tracing themes and promises through redemptive history</td><td>Keeps preaching grounded in the Scripture's own categories and storyline</td></tr>
+<tr><td><strong>Systematic Theology</strong></td><td>What does the whole Bible teach about each major topic?</td><td>Gathering, organizing, and synthesizing all relevant texts</td><td>Gives the minister a comprehensive, coherent framework for doctrine</td></tr>
+<tr><td><strong>Historical Theology</strong></td><td>How has the Church understood and applied doctrine through the centuries?</td><td>Examining the writings of theologians and councils across Church history</td><td>Prevents the minister from reinventing the wheel or repeating old errors</td></tr>
+<tr><td><strong>Practical Theology</strong></td><td>How does theological truth translate into faithful ministry practice?</td><td>Applying doctrinal convictions to specific ministry contexts</td><td>Ensures theology does not remain abstract but shapes preaching, counseling, and leadership</td></tr>
+<tr><td><strong>Apologetic Theology</strong></td><td>Why is Christianity true, and how do we defend it?</td><td>Philosophical argument, historical evidence, and logical reasoning</td><td>Equips the minister to answer objections and commend the faith to unbelievers</td></tr>
+<tr><td><strong>Moral Theology (Ethics)</strong></td><td>What does God require of His people in every area of life?</td><td>Application of biblical principles to ethical decisions</td><td>Guides pastoral counsel and personal holiness</td></tr>
+</tbody>
+</table>
+
+<h3>1.3 The Goal of Theological Study: Doxology</h3>
+<p>Theological knowledge divorced from doxological purpose is dangerous. The Westminster Shorter Catechism opens with this magnificent question and answer: "What is the chief end of man? Man's chief end is to glorify God and to enjoy Him forever." This is also the chief end of theology. We study God so that we may glorify God — with informed minds, inflamed hearts, and obedient lives.</p>
+<p>The Puritan tradition distinguished between a "notional" knowledge of God (knowing facts about God) and a "saving and transforming" knowledge of God (knowing God personally in a way that changes everything). A minister who has only notional knowledge is the most dangerous person in the congregation — they have the vocabulary of faith without its power, and they will be judged with stricter severity (James 3:1) for having taught without being transformed.</p>
+
+<div class="scripture">
+  <p>But of Him you are in Christ Jesus, who became for us wisdom from God — and righteousness and sanctification and redemption — that, as it is written, "He who glories, let him glory in the Lord."</p>
+  <cite>1 Corinthians 1:30–31 (NKJV)</cite>
+</div>
+
+<h3>1.4 Theology and the African Minister</h3>
+<p>The African minister operates in a context of extraordinary spiritual vitality and equally extraordinary theological challenge. The Pentecostal-charismatic Christianity that dominates sub-Saharan Africa is experientially rich but often theologically thin. Millions of people have genuine encounters with God but lack the theological framework to interpret, protect, and grow those encounters. The minister who combines deep theological formation with Spirit-empowered ministry has an incomparable advantage.</p>
+<p>Moreover, the African Church carries within its cultural heritage a profound sensitivity to the spiritual world, a communal understanding of human identity, a narrative approach to truth, and a corporate practice of worship that the Western theological tradition has largely lost. The task of the African minister is not to import Western theology wholesale but to receive the best of the global theological tradition while contributing what is uniquely African to the conversation. This is the task of cultural theology — and it is one of the most exciting frontiers of theological work in the 21st century.</p>
+
+<!-- LECTURE 2 -->
+<div class="lecture-div" id="lec2">
+  <p class="lnum">Lecture 2</p>
+  <h3>Sources and Method in Theology</h3>
+</div>
+
+<h3>2.1 The Wesleyan Quadrilateral</h3>
+<p>John Wesley organized the sources of theological knowledge into a framework that has become widely used across Protestant theology, often called the Wesleyan Quadrilateral. It identifies four sources: Scripture, Tradition, Reason, and Experience. The critical point is their relationship to each other: they are not four equal sources. Scripture is the norming norm — the standard that judges all other standards. Tradition, Reason, and Experience are subordinate sources that illuminate, apply, and test our reading of Scripture, but they are always subject to its authority.</p>
+
+<div class="two-col">
+<div class="card">
+  <h5>Scripture (Primary)</h5>
+  <p>The inspired, inerrant, and sufficient Word of God — the supreme authority in all matters of faith and practice. "All Scripture is given by inspiration of God..." (2 Timothy 3:16). Scripture interprets Scripture; the clearer passages illuminate the more obscure.</p>
+</div>
+<div class="card">
+  <h5>Tradition</h5>
+  <p>The accumulated wisdom of the Church through the centuries — creeds, councils, confessions, and the consensus of faithful theologians. Tradition is a guide and a warning, not a prison. We learn from those who walked before us without being enslaved to them.</p>
+</div>
+<div class="card">
+  <h5>Reason</h5>
+  <p>God-given human rationality, sanctified by the Spirit, applied to the study of His Word. Faith is not irrational; it is trans-rational — it goes beyond what reason alone can reach but never contradicts what God has embedded in the rational structure of creation.</p>
+</div>
+<div class="card">
+  <h5>Experience</h5>
+  <p>The witness of the Holy Spirit in the believer's life — spiritual experience that confirms and illuminates doctrinal truth. Pentecostal theology especially emphasizes this source, though experience must always be tested by Scripture rather than allowed to override it.</p>
+</div>
+</div>
+
+<h3>2.2 The Principle of Sola Scriptura</h3>
+<p>The Reformation principle of <em>Sola Scriptura</em> — "Scripture alone" — was not a rejection of tradition, reason, or experience. It was a declaration that in cases of conflict, Scripture alone is the final court of appeal. When the Pope says one thing and the Scripture says another, the Scripture wins. When human reason finds a doctrine uncomfortable and the Scripture teaches it plainly, the Scripture wins. When personal experience seems to contradict a biblical principle, the Scripture wins.</p>
+<p>This is the theological spine of all Protestant Christianity, including Pentecostalism. It is what makes the Pentecostal tradition fundamentally conservative even in its radical openness to the Spirit's present work — because every prophetic word, every spiritual experience, every revelation must be tested by and submitted to the unchanging Word of God.</p>
+
+<div class="info-box">
+  <strong>Sola Scriptura vs. Solo Scriptura</strong>
+  <p><em>Sola Scriptura</em> means Scripture is the supreme authority in relationship with (but above) tradition, reason, and experience. <em>Solo Scriptura</em> (a different and erroneous position) means "only the Bible with no reference to anything else" — which ironically leads to the most subjective and idiosyncratic theologies. A minister who ignores 2,000 years of Church wisdom is likely to reinvent old heresies and call them "fresh revelations."</p>
+</div>
+
+<h3>2.3 The Method of Systematic Theology</h3>
+<p>The method of systematic theology involves five steps, applied to every doctrinal topic:</p>
+<ol>
+  <li><strong>Exegesis:</strong> What does each relevant biblical text say in its own context? This is the foundation. No systematic conclusion is valid without careful exegetical grounding.</li>
+  <li><strong>Biblical Theology:</strong> How does this theme develop across the whole biblical narrative, from creation through consummation?</li>
+  <li><strong>Historical Survey:</strong> What have the significant theologians and councils of Church history taught on this topic? Where has the consensus been strong? Where have the disputes been?</li>
+  <li><strong>Formulation:</strong> Drawing on the above, what is the most accurate, comprehensive, and faithful statement of what the Bible teaches on this doctrine?</li>
+  <li><strong>Application:</strong> How does this doctrine practically shape the life and ministry of the believer and the Church?</li>
+</ol>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 1, Lectures 1–2</div><div class="wb-sub">Prolegomena & Theological Method</div></div></div>
+  <div class="wb-q"><p>1. Define theology in your own words (not a quote). Then explain why a pastor who says "I don't do theology, I just preach the Bible" is making a self-contradictory statement.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Using the Wesleyan Quadrilateral, analyze a current issue in your ministry context (e.g., prosperity preaching, polygamy, women in ministry). How does each source address it, and how does Scripture govern your conclusion?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. What African cultural resources (storytelling, communal identity, spiritual sensitivity, oral tradition) do you see as genuine contributions to global theology? How might you integrate them into your theological reflection?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. <em>Essay Question (minimum 400 words):</em> Explain the difference between knowing <em>about</em> God and knowing God. How does this distinction shape the way you approach theological study and ministry preparation?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     UNIT 2 — REVELATION
+══════════════════════════════════════════ -->
+<div class="lesson-header" id="unit2">
+  <p class="lesson-tag">Unit 2 of 4</p>
+  <h2>Revelation: How God Speaks</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Before we can speak about God, God must speak. Theology begins not with human inquiry but with divine initiative. God is not silent — He has spoken, and His speech is the foundation of everything the minister proclaims.</p>
+</div>
+
+<!-- LECTURE 3 -->
+<div class="lecture-div" id="lec3">
+  <p class="lnum">Lecture 3</p>
+  <h3>General and Special Revelation</h3>
+</div>
+
+<h3>3.1 The Necessity of Revelation</h3>
+<p>If there is a God — infinite, transcendent, and wholly other — then finite human beings cannot discover Him by unaided inquiry. Reason, science, philosophy, and mysticism can reach toward God, but they cannot reach Him. The chasm between the infinite Creator and finite creatures is too vast to be bridged from the creature's side. Revelation is God's act of bridge-building from His side — His gracious condescension to make Himself known.</p>
+<p>This is why Christianity is fundamentally a revealed religion, not a discovered religion. The great world religions often present themselves as humanity's search for God. The Bible presents an entirely different picture: God searching for humanity. "Adam, where are you?" (Genesis 3:9) is the first post-Fall question in Scripture — and it is God asking, not man.</p>
+
+<h3>3.2 General Revelation</h3>
+<p><strong>General revelation</strong> refers to God's self-disclosure through the natural created order, the structure of human conscience, and the universal religious instinct. It is called "general" because it is given to all human beings in all places at all times, without discrimination.</p>
+
+<div class="scripture">
+  <p>For what can be known about God is plain to them, because God has shown it to them. For His invisible attributes, namely, His eternal power and divine nature, have been clearly perceived, ever since the creation of the world, in the things that have been made. So they are without excuse.</p>
+  <cite>Romans 1:19–20 (ESV)</cite>
+</div>
+
+<h4>Three Channels of General Revelation</h4>
+<ol>
+  <li><strong>Creation (Psalm 19:1–4; Romans 1:19–20):</strong> The heavens declare God's glory. The complexity, beauty, and order of the natural world testify to an eternal, powerful, and intelligent Creator. Every sunrise, every ecosystem, every mathematical structure in nature is a form of general revelation.</li>
+  <li><strong>Conscience (Romans 2:14–15):</strong> The moral law written on the heart — the universal human sense of right and wrong, guilt and innocence — testifies to a moral Lawgiver. No culture in human history has been entirely without a sense of moral obligation, however distorted by sin.</li>
+  <li><strong>History (Acts 14:16–17; 17:26–27):</strong> God has directed the flow of human history to create conditions in which people might "seek Him and perhaps feel their way toward Him and find Him" (Acts 17:27). The rise and fall of civilizations, the preservation of Israel, the global spread of the Church — all are acts of general revelation in history.</li>
+</ol>
+
+<h4>What General Revelation Does and Does Not Accomplish</h4>
+<div class="two-col">
+<div class="card">
+  <h5>What It Accomplishes</h5>
+  <p>Renders all humanity without excuse before God (Romans 1:20). Gives an awareness that God exists and that He is powerful and glorious. Provides the basis for a natural moral law. Creates a religious vacuum that the Gospel fills.</p>
+</div>
+<div class="card">
+  <h5>What It Cannot Accomplish</h5>
+  <p>Cannot reveal the name or personal character of God. Cannot reveal the way of salvation. Cannot reveal Christ as Savior. Cannot produce saving faith. Is insufficient to bring any person to salvation. Must be completed by special revelation.</p>
+</div>
+</div>
+
+<h3>3.3 Special Revelation</h3>
+<p><strong>Special revelation</strong> refers to God's specific, verbal, and personal disclosure of Himself — His character, His purposes, His law, and His plan of salvation — to specific people in specific ways. It is called "special" not because it is more important than general revelation (though it is) but because it is given in particular rather than universal ways.</p>
+
+<h4>Forms of Special Revelation in Scripture</h4>
+<table>
+<thead><tr><th>Form</th><th>Description</th><th>Biblical Examples</th></tr></thead>
+<tbody>
+<tr><td>Theophanies</td><td>Physical manifestations of God's presence</td><td>The burning bush (Exodus 3), the pillar of fire (Exodus 13), the cloud of glory (Exodus 40)</td></tr>
+<tr><td>Dreams & Visions</td><td>God-given imagery in sleep or in prophetic states</td><td>Joseph's dreams (Genesis 37), Daniel's visions, Ezekiel's visionary experiences</td></tr>
+<tr><td>Angelic Messengers</td><td>Divine communication mediated through angelic beings</td><td>The announcement to Mary (Luke 1:26–38), Gabriel to Daniel (Daniel 9:21–27)</td></tr>
+<tr><td>Prophetic Word</td><td>God speaking directly through anointed human messengers</td><td>All the writing prophets; "Thus says the LORD..."</td></tr>
+<tr><td>Inspired Scripture</td><td>God's permanent, written, and fully reliable revelation</td><td>The 66 books of the Old and New Testaments</td></tr>
+<tr><td>The Incarnation</td><td>God's supreme and final self-revelation in the Person of Jesus Christ</td><td>John 1:1–18; Hebrews 1:1–3; Colossians 1:15–20</td></tr>
+</tbody>
+</table>
+
+<h3>3.4 The Incarnation as the Apex of Revelation</h3>
+<div class="scripture">
+  <p>Long ago, at many times and in many ways, God spoke to our fathers by the prophets, but in these last days He has spoken to us by His Son, whom He appointed the heir of all things, through whom also He created the world. He is the radiance of the glory of God and the exact imprint of His nature...</p>
+  <cite>Hebrews 1:1–3a (ESV)</cite>
+</div>
+<p>All previous forms of special revelation were partial, preparatory, and anticipatory. The incarnation of the eternal Son of God in Jesus of Nazareth is the complete, final, and definitive revelation of God. To see Jesus is to see the Father (John 14:9). Jesus is not a pointer to God — He is God, made accessible, tangible, and audible in human form. This has enormous implications for ministry: at the center of every sermon, every counseling session, every act of pastoral care, stands the Jesus who is "the exact imprint of God's nature." All revelation climaxes in Him.</p>
+
+<!-- LECTURE 4 -->
+<div class="lecture-div" id="lec4">
+  <p class="lnum">Lecture 4</p>
+  <h3>The Closing of the Canon and Continuing Revelation</h3>
+</div>
+
+<h3>4.1 Has God Stopped Speaking?</h3>
+<p>This is one of the most practically urgent questions for Pentecostal and charismatic ministers. Does God still speak today, beyond the pages of Scripture? The answer requires a careful distinction between the <em>finality</em> of the canon and the <em>continuation</em> of the Spirit's voice.</p>
+
+<div class="info-box">
+  <strong>The Critical Distinction</strong>
+  <p>The canon of Scripture — the 66 books of the Old and New Testaments — is <em>closed</em>. No new Scripture is being written. God's foundational, authoritative, and binding self-revelation is complete. However, the Spirit of God continues to speak to the hearts of believers through prayer, prophetic gifts, impressions, and the illumination of Scripture. This continuing voice of the Spirit does not add to, contradict, or stand alongside Scripture as equal authority — it applies, confirms, and illuminates what has already been revealed.</p>
+</div>
+
+<h3>4.2 The Cessationist vs. Continuationist Debate</h3>
+<p><strong>Cessationism</strong> is the view that the miraculous gifts of the Spirit — including prophecy, tongues, healing, and related gifts — ceased with the death of the last apostle or the closing of the canon. This view is common in Reformed and Baptist traditions. Its primary argument is that these gifts were "sign gifts" intended to authenticate the apostles and the nascent New Testament revelation; once the revelation was complete, the authenticating signs were no longer necessary.</p>
+<p><strong>Continuationism</strong> — the position of all Pentecostal, charismatic, and most evangelical traditions — holds that all spiritual gifts described in the New Testament continue to operate in the Church until the return of Christ. The primary argument is that Ephesians 4:13 ("until we all come to the unity of the faith") provides the terminus for the fivefold ministry and gifts, and this condition has not yet been met. Additionally, the historical record suggests that miraculous gifts continued beyond the apostolic age, and their absence in later centuries was the result of unbelief and formalism rather than divine withdrawal.</p>
+
+<div class="callout">
+  <span class="label">Pentecostal Position</span>
+  <p>The same Holy Spirit who moved at Pentecost moves today. The same gifts that operated in Acts operate now. The canon is closed — no new Scripture — but the Spirit is not silent. Every prophetic word, every impression, every dream or vision must be tested by and submitted to Scripture, but the Spirit's voice has not ceased. We expect Him to speak.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 2, Lectures 3–4</div><div class="wb-sub">Revelation: General, Special & Continuing</div></div></div>
+  <div class="wb-q"><p>1. A young man in your church says: "I don't need to read the Bible — I hear from the Holy Spirit directly." How do you respond pastorally and theologically, drawing on the doctrine of revelation?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. A Muslim intellectual challenges you: "Your God is not knowable — how can a finite book contain an infinite God?" Using the theology of revelation, write a 300-word response.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. What forms of general revelation are most visible and powerful in your specific cultural context in Senegal/West Africa? How might you use them as a bridge to proclaim the Gospel?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. How do you personally discern when something is the voice of the Holy Spirit versus your own thought versus demonic suggestion? What are the criteria you use, and how does the doctrine of special revelation shape those criteria?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     UNIT 3 — INSPIRATION
+══════════════════════════════════════════ -->
+<div class="lesson-header" id="unit3">
+  <p class="lesson-tag">Unit 3 of 4</p>
+  <h2>Bibliology: Inspiration, Inerrancy & Authority</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">The Bible is the most important book on earth — not because of its literary quality (though that is extraordinary), nor its historical reach (though that is remarkable), but because it is the very Word of God. The minister's entire career stands on the nature of this book. Everything depends on what it is.</p>
+</div>
+
+<!-- LECTURE 5 -->
+<div class="lecture-div" id="lec5">
+  <p class="lnum">Lecture 5</p>
+  <h3>The Inspiration of Scripture: What It Is and What It Is Not</h3>
+</div>
+
+<h3>5.1 The Doctrine of Inspiration Defined</h3>
+<p>The word "inspiration" in English Bible translations of 2 Timothy 3:16 renders the Greek <em>theopneustos</em> (θεόπνευστος) — literally "God-breathed." Scripture did not merely inspire men as great literature or music inspires artists. The breath of God is in it. It is His utterance. The dynamic is from God outward, not from human aspiration upward.</p>
+
+<div class="scripture">
+  <p>All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness, that the man of God may be complete, equipped for every good work.</p>
+  <cite>2 Timothy 3:16–17 (ESV)</cite>
+</div>
+
+<div class="scripture">
+  <p>...knowing this first of all, that no prophecy of Scripture comes from someone's own interpretation. For no prophecy was ever produced by the will of man, but men spoke from God as they were carried along by the Holy Spirit.</p>
+  <cite>2 Peter 1:20–21 (ESV)</cite>
+</div>
+
+<p>Peter's description in 2 Peter 1:21 is architecturally precise. The prophetic writers were not passive channels — they spoke, they wrote, they composed. But they were "carried along" (the Greek <em>pheromenoi</em> is used of a ship carried by the wind) by the Holy Spirit. Both the human and divine agencies are fully operative — and the result is a document that is both genuinely human and authentically divine.</p>
+
+<h3>5.2 Models of Inspiration — A Survey</h3>
+<table>
+<thead><tr><th>Model</th><th>Description</th><th>Problem</th></tr></thead>
+<tbody>
+<tr><td><strong>Mechanical Dictation</strong></td><td>God dictated every word verbatim; writers were passive secretaries</td><td>Fails to account for the obvious stylistic, linguistic, and personality differences between biblical authors</td></tr>
+<tr><td><strong>Verbal Plenary Inspiration</strong></td><td>The Spirit so guided the writers that every word (verbal) in the entirety (plenary) of Scripture is exactly what God intended</td><td><em>This is the orthodox position.</em> Fully preserves human agency and fully preserves divine authority</td></tr>
+<tr><td><strong>Thought Inspiration</strong></td><td>God inspired the thoughts and concepts but not the specific words</td><td>Undermines the authority of specific grammatical details and language that Scripture itself claims (Matthew 5:18; Galatians 3:16)</td></tr>
+<tr><td><strong>Dynamic Inspiration</strong></td><td>The Spirit "elevated" the natural abilities of the writers without specific control of wording</td><td>Makes Scripture merely the best human wisdom rather than the Word of God; opens the door to error</td></tr>
+<tr><td><strong>Degrees of Inspiration</strong></td><td>Some parts of Scripture are more inspired than others (e.g., the Gospels more than genealogies)</td><td>2 Timothy 3:16 says "all Scripture" — no parts are exempt; this view leads to the minister deciding which parts count</td></tr>
+</tbody>
+</table>
+
+<h3>5.3 Verbal Plenary Inspiration in Detail</h3>
+<p>The orthodox doctrine of inspiration — verbal plenary inspiration — holds to three key affirmations simultaneously:</p>
+<ol>
+  <li><strong>The words themselves are inspired:</strong> Jesus himself argued from the tense of a single verb (Matthew 22:32 — "I am the God of Abraham...") and from the singular versus plural of a noun (Galatians 3:16 — "seed" not "seeds"). This level of argument only works if the specific words of Scripture are divinely chosen.</li>
+  <li><strong>The entirety of Scripture is inspired:</strong> Not just the "spiritual" parts, the direct commands, or the theological discourses. The genealogies, the administrative passages, the personal letters, the historical narratives — "all Scripture" (2 Timothy 3:16) is God-breathed.</li>
+  <li><strong>Human authorship is fully respected:</strong> Luke explicitly researched his Gospel (Luke 1:1–4). Paul expressed personal opinions alongside dominical commands (1 Corinthians 7:12, 25). John's Greek style is dramatically different from Paul's. The inspiration of the Spirit worked through and with the full human personality of each author, not in spite of it.</li>
+</ol>
+
+<h3>5.4 The Evidence for Biblical Inspiration</h3>
+<h4>Internal Evidence — Scripture's Self-Testimony</h4>
+<ul>
+  <li>The prophets introduce their words with "Thus says the LORD" over 3,800 times</li>
+  <li>Jesus quotes the Old Testament as the authoritative Word of God (Matthew 4:4; 5:17–18; John 10:35)</li>
+  <li>Paul distinguishes between his own opinion and the word of the Lord (1 Corinthians 7:10–12) — implying he knows the difference and that the latter carries different authority</li>
+  <li>Peter classes Paul's letters with "the rest of the Scriptures" (2 Peter 3:15–16)</li>
+</ul>
+
+<h4>External Evidence — The Nature of the Text</h4>
+<ul>
+  <li><strong>Prophetic fulfillment:</strong> Hundreds of specific Old Testament prophecies fulfilled in the New Testament — statistically impossible without divine foreknowledge</li>
+  <li><strong>Internal consistency:</strong> 40+ authors, 3 languages, 3 continents, over 1,500 years — yet a single coherent redemptive narrative with no ultimate contradiction</li>
+  <li><strong>Archaeological confirmation:</strong> Hundreds of archaeological discoveries have confirmed the historical accuracy of Scripture where once it was doubted</li>
+  <li><strong>Transformative power:</strong> The consistent, cross-cultural, transhistorical power of Scripture to transform human lives is evidence of its supernatural origin</li>
+</ul>
+
+<!-- LECTURE 6 -->
+<div class="lecture-div" id="lec6">
+  <p class="lnum">Lecture 6</p>
+  <h3>Inerrancy, Infallibility, and the Sufficiency of Scripture</h3>
+</div>
+
+<h3>6.1 Inerrancy Defined</h3>
+<div class="info-box">
+  <strong>The Chicago Statement on Biblical Inerrancy (1978) — Article XI</strong>
+  <p>"We affirm that Scripture, having been given by divine inspiration, is infallible, so that, far from misleading us, it is true and reliable in all the matters it addresses. We deny that it is possible for the Bible to be at the same time infallible and errant in its assertions. Infallibility and inerrancy may be distinguished but not separated."</p>
+</div>
+
+<p><strong>Biblical inerrancy</strong> means that the original manuscripts of Scripture, as produced by the divinely-guided human authors, contain no errors in anything they affirm — whether theological, historical, scientific, or moral. The original text is the standard; all translations are approximations of varying quality and accuracy.</p>
+
+<h4>Common Objections to Inerrancy and Responses</h4>
+<table>
+<thead><tr><th>Objection</th><th>Response</th></tr></thead>
+<tbody>
+<tr><td>"The Bible has scientific errors — it describes a flat earth, a young universe, etc."</td><td>Scripture uses phenomenological language (describing what appears to the human observer, as we still do: "the sun rose") rather than making scientific claims. Where Scripture makes historical or factual claims, those have been consistently confirmed by archaeology and scholarship.</td></tr>
+<tr><td>"The Gospel accounts contradict each other in the details of the resurrection narratives."</td><td>These are complementary accounts, not contradictory ones. Each Evangelist selects and arranges material according to his theological purpose. Apparent discrepancies reflect the independent testimony of eyewitnesses, which actually strengthens the historical case.</td></tr>
+<tr><td>"There are textual variants in the manuscripts — which text is inerrant?"</td><td>Inerrancy applies to the original manuscripts (autographs). The science of textual criticism has recovered these originals with extraordinary accuracy — over 99.5% of the New Testament text is established with certainty, and no core doctrine depends on any textually uncertain passage.</td></tr>
+<tr><td>"The God of the Old Testament commands violence — this cannot be inerrant."</td><td>These passages require careful canonical and historical-theological interpretation. The violence in the Old Testament occurs within a specific redemptive-historical context; the morality of Scripture is not static but progressive, reaching its ethical summit in Christ. Inerrancy does not mean every action described in Scripture is morally commended by it.</td></tr>
+</tbody>
+</table>
+
+<h3>6.2 The Sufficiency of Scripture</h3>
+<p>The sufficiency of Scripture (the <em>autopiston</em> principle) means that Scripture contains everything necessary for salvation, godliness, and faithful ministry. This does not mean the Bible addresses every conceivable question of human existence — it does not tell you which mobile phone to buy or which city to live in. But it means that everything necessary for knowing God, being saved, living a godly life, and doing faithful ministry is found in the Word of God.</p>
+
+<div class="scripture">
+  <p>His divine power has granted to us all things that pertain to life and godliness, through the knowledge of Him who called us to His own glory and excellence...</p>
+  <cite>2 Peter 1:3 (ESV)</cite>
+</div>
+
+<p>The practical implication for ministry is significant: the minister who is deeply saturated with Scripture has access, through that one book, to everything necessary for every pastoral, theological, ethical, and spiritual challenge they will face. This does not mean other books are useless — they can be enormously helpful. But they are helpful only insofar as they illuminate, apply, and are consistent with Scripture.</p>
+
+<h3>6.3 The Authority of Scripture</h3>
+<p>The authority of Scripture is not derived from the Church (as Roman Catholicism historically taught), nor from the consensus of scholars, nor from subjective personal experience of its power, though all three contribute to our recognition of it. Scripture's authority is intrinsic — it carries authority because of what it is: the Word of the sovereign God. The Church did not create the canon; the Church recognized it. Scholars did not validate Scripture; scholars study what is already valid. The Spirit does not make Scripture authoritative by inner witness; the Spirit reveals what is already authoritative.</p>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 3, Lectures 5–6</div><div class="wb-sub">Inspiration, Inerrancy & Sufficiency</div></div></div>
+  <div class="wb-q"><p>1. A member of your congregation says: "I believe the Bible is inspired in its spiritual teachings, but its historical and scientific statements may be wrong." What is wrong with this position, and how does it affect the reliability of the spiritual teachings?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. How does the doctrine of verbal plenary inspiration affect the way you prepare sermons? Give three specific, concrete examples of how it changes your exegetical practice.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Read Matthew 5:17–18 carefully. What does Jesus claim about the authority and permanence of even the smallest details of the Old Testament? What does this mean for how you preach and teach from the Hebrew Scriptures?</p><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. <em>Research Assignment:</em> Look up one alleged "Bible contradiction" that is commonly cited in your context. Research it thoroughly using at least two commentaries and write a 300-word response that demonstrates how it is resolved by careful interpretation.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     UNIT 4 — CANON & HERMENEUTICS
+══════════════════════════════════════════ -->
+<div class="lesson-header" id="unit4">
+  <p class="lesson-tag">Unit 4 of 4</p>
+  <h2>The Canon of Scripture & Introduction to Hermeneutics</h2>
+  <div class="lesson-rule"></div>
+  <p class="lesson-intro">Once we know what Scripture is, we must ask: which books belong to it? And once we identify the canon, how do we read it faithfully? These questions are the bridge between the doctrine of Scripture and the practice of ministry.</p>
+</div>
+
+<!-- LECTURE 7 -->
+<div class="lecture-div" id="lec7">
+  <p class="lnum">Lecture 7</p>
+  <h3>The Canon: Which Books Belong to the Bible?</h3>
+</div>
+
+<h3>7.1 What Is the Canon?</h3>
+<p>The word <em>canon</em> (κανών) means a measuring rod or standard. The biblical canon refers to the collection of books officially recognized as authoritative Scripture by the Church. The canon of the Protestant Old Testament contains 39 books; the New Testament contains 27. Roman Catholic Bibles include additional books (the Deuterocanon or Apocrypha) not found in the Hebrew Scriptures.</p>
+
+<h3>7.2 How Was the Old Testament Canon Formed?</h3>
+<p>The Hebrew Scriptures were collected over centuries and recognized as authoritative by the Jewish community. The Law (Torah) was the first to be regarded as Scripture; the Prophets and Writings followed. By the time of Jesus, the Old Testament canon was essentially settled — Jesus and the New Testament authors quote extensively from the Old Testament, and their citations align exactly with the 39-book Protestant canon (not the Apocrypha). The Council of Jamnia (c. A.D. 90) confirmed the Hebrew canon already in use.</p>
+
+<h3>7.3 How Was the New Testament Canon Formed?</h3>
+<p>The New Testament canon was not decided by committee — it was recognized by the Church through a process guided by the Holy Spirit over several centuries. The key criteria used by the early Church to evaluate a book's canonical status were:</p>
+<ol>
+  <li><strong>Apostolicity:</strong> Was the book written by an apostle or someone with direct apostolic connection?</li>
+  <li><strong>Orthodoxy:</strong> Was the book's teaching consistent with the apostolic tradition already established?</li>
+  <li><strong>Catholicity:</strong> Was the book recognized and used by churches across the broad spectrum of the universal Church?</li>
+  <li><strong>Inspiration:</strong> Did the book bear the internal marks of divine inspiration — the quality, authority, and transformative power of the Word of God?</li>
+</ol>
+
+<div class="timeline">
+  <div class="tl-item">
+    <div class="tl-dot">1</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 49–96</p>
+      <h5>New Testament Documents Written</h5>
+      <p>Paul's letters, the Gospels, Acts, the Catholic Epistles, and Revelation are written within the lifetime of the apostolic generation.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">2</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 140</p>
+      <h5>Marcion's Challenge</h5>
+      <p>The heretic Marcion publishes a truncated canon (only Luke and 10 of Paul's letters), forcing the Church to clarify which books are authoritative.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">3</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 367</p>
+      <h5>Athanasius's Festal Letter</h5>
+      <p>Bishop Athanasius of Alexandria lists the 27 books of the New Testament — exactly the canon we use today — as the authoritative Scripture of the Church.</p>
+    </div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-dot">4</div>
+    <div class="tl-body">
+      <p class="tl-year">A.D. 397</p>
+      <h5>Council of Carthage</h5>
+      <p>The Council of Carthage officially confirms the 27-book New Testament canon, ratifying what the Church had already been recognizing in practice.</p>
+    </div>
+  </div>
+</div>
+
+<h3>7.4 The Apocrypha: What Is It and How Should We Treat It?</h3>
+<p>The Apocrypha (from the Greek "hidden" or "obscure") refers to a collection of Jewish writings produced roughly between 300 B.C. and A.D. 100, not found in the Hebrew Old Testament but included in the Greek Septuagint (LXX). These books include 1 & 2 Maccabees, Tobit, Judith, Sirach (Ecclesiasticus), Wisdom of Solomon, and others. The Roman Catholic Church declared them canonical at the Council of Trent (1546), largely in response to Protestant arguments about justification by faith alone.</p>
+<p>Protestants reject the Apocrypha as Scripture for the following reasons: Jesus and the New Testament never quote the Apocrypha as Scripture; the Jewish community (who received and preserved the Old Testament) never accepted them as canonical; several contain historical inaccuracies and theological teachings inconsistent with Scripture (e.g., prayers for the dead, merit through almsgiving). They have historical and literary value as intertestamental literature but do not carry the authority of Scripture.</p>
+
+<!-- LECTURE 8 -->
+<div class="lecture-div" id="lec8">
+  <p class="lnum">Lecture 8</p>
+  <h3>Introduction to Biblical Hermeneutics</h3>
+</div>
+
+<h3>8.1 What Is Hermeneutics?</h3>
+<p>The word <em>hermeneutics</em> comes from the Greek <em>hermēneuō</em> — to interpret, to translate, to make clear. It is the science and art of biblical interpretation. If the Bible is God's Word, then understanding that Word correctly is not optional — it is the minister's most fundamental obligation and greatest skill. A minister who handles the Word carelessly is not merely making academic errors; they are misrepresenting the living God to His people.</p>
+
+<div class="warning-box">
+  <strong>⚠ The Danger of Poor Interpretation</strong>
+  <p>Every cult, every heresy, every false teaching in Church history has involved a misuse of Scripture — not the absence of Scripture. The Jehovah's Witnesses quote the Bible extensively. The Word of Faith movement is saturated with Bible verses. False teachers are not necessarily Biblically ignorant — they are hermeneutically undisciplined. The medicine that heals can also poison if administered without skill.</p>
+</div>
+
+<h3>8.2 The Grammatical-Historical Method</h3>
+<p>The grammatical-historical method is the foundational approach to biblical interpretation embraced by the Reformation and all its heirs. It holds that the meaning of a text is determined by: (a) its <em>grammatical</em> sense — what the words, syntax, and literary structures of the text communicate in the original language, and (b) its <em>historical</em> sense — what the text meant to its original author and its original audience, in their specific historical, cultural, and redemptive-historical context.</p>
+
+<h4>The Five Foundational Principles of Sound Interpretation</h4>
+<ol>
+  <li><strong>The Literal Principle:</strong> Interpret the text in its plain, natural, obvious sense unless context clearly indicates otherwise. Poetry is poetry; prophecy is prophecy; history is history. Do not spiritualize away the plain meaning of the text.</li>
+  <li><strong>The Contextual Principle:</strong> Every text must be read in its context — the surrounding paragraph, the book as a whole, the Testament it belongs to, and the entire canon. "A text without a context is a pretext." The single most common cause of misinterpretation is ignoring context.</li>
+  <li><strong>The Scripture-interprets-Scripture Principle:</strong> The Bible is its own best commentary. Clearer passages illuminate more obscure ones. No doctrine should be built on a single ambiguous text; build from the whole of Scripture.</li>
+  <li><strong>The Authorial Intent Principle:</strong> The meaning of the text is what the human author, guided by the Spirit, intended to communicate. We do not have the right to import meanings the author could not have intended. The text does not mean whatever it "means to me personally."</li>
+  <li><strong>The Christotelic Principle:</strong> All Scripture moves toward Christ and finds its ultimate meaning in Him (Luke 24:27; John 5:39). The Old Testament is not a different religion — it is the same redemptive story in anticipation. Every text belongs to the story that ends with Christ.</li>
+</ol>
+
+<h3>8.3 The Four Steps of Exegesis</h3>
+<div class="two-col">
+<div class="card">
+  <h5>Step 1: Observation</h5>
+  <p>What does the text actually say? Read it multiple times. Note every word, every repeated phrase, every grammatical marker. Ask: Who? What? When? Where? Why? How? Observation is the most undervalued step.</p>
+</div>
+<div class="card">
+  <h5>Step 2: Interpretation</h5>
+  <p>What did the text mean to its original audience? Research the historical background, the literary genre, the original language, and the book's context. Answer the question: What was the author trying to communicate?</p>
+</div>
+<div class="card">
+  <h5>Step 3: Correlation</h5>
+  <p>How does this text relate to the rest of Scripture? What other passages speak to the same theme? How does this text fit into the progressive revelation of the Bible's storyline?</p>
+</div>
+<div class="card">
+  <h5>Step 4: Application</h5>
+  <p>What does this text require of us? Application must arise from interpretation — never import applications that the text does not support. Ask: What does this text require believers to believe, do, or become?</p>
+</div>
+</div>
+
+<h3>8.4 Common Interpretive Errors to Avoid</h3>
+<table>
+<thead><tr><th>Error</th><th>Definition</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><strong>Eisegesis</strong></td><td>Reading your own ideas into the text rather than drawing the text's meaning out</td><td>Using Jeremiah 29:11 to promise personal financial prosperity to individuals — ignoring that it was addressed to Israel in Babylonian exile with a 70-year timeline</td></tr>
+<tr><td><strong>Proof-texting</strong></td><td>Pulling isolated verses from their context to support a predetermined conclusion</td><td>Using Mark 11:24 ("Whatever you ask in prayer, believe that you have received it, and it will be yours") as an absolute, unconditional promise for everything</td></tr>
+<tr><td><strong>Allegorizing</strong></td><td>Treating historical narrative as primarily symbolic or spiritual, denying its historical reality</td><td>Treating the Exodus as purely a metaphor for personal spiritual liberation rather than a historical event that also carries theological meaning</td></tr>
+<tr><td><strong>Atomizing</strong></td><td>Treating Bible verses as isolated units of meaning rather than parts of larger literary wholes</td><td>Preaching Philippians 4:13 ("I can do all things through Christ who strengthens me") without Paul's context of contentment in both abundance and deprivation</td></tr>
+<tr><td><strong>Over-application</strong></td><td>Applying commands addressed to specific individuals or groups universally to all believers</td><td>Telling every believer they must "sell all they have" because Jesus told the rich young ruler to do so</td></tr>
+</tbody>
+</table>
+
+<div class="workbook">
+  <div class="wb-header"><div class="wb-icon">📓</div><div><div class="wb-title">Workbook — Unit 4, Lectures 7–8</div><div class="wb-sub">Canon & Hermeneutics</div></div></div>
+  <div class="wb-q"><p>1. Apply the four steps of exegesis (Observation, Interpretation, Correlation, Application) to Romans 8:28. Write your findings for each step in full.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>2. Identify a verse or passage that you have seen commonly misinterpreted or proof-texted in your ministry context. Explain the error and then provide the correct interpretation with its appropriate application.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>3. Read Luke 24:13–49 (the road to Emmaus). How did Jesus interpret the Old Testament? What does this teach about the Christotelic principle of interpretation?</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+  <div class="wb-q"><p>4. <em>Final Course Essay (minimum 600 words):</em> A church leader in your network teaches that a new prophetic word they received is equal in authority to Scripture and corrects a "misunderstood" passage in Paul's letters. Using everything you have learned in this course — theology of revelation, inspiration, inerrancy, canon, and hermeneutics — write a thorough, pastoral, and biblically grounded response.</p><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div><div class="wb-line"></div></div>
+</div>
+
+<!-- COURSE FOOTER -->
+<div class="ch-footer">
+  <p>Course 01 — Prolegomena & Bibliology</p>
+  <p>Boyon Leadership Academy University</p>
+  <p>Next: Course 02 — Theology Proper & Christology</p>
+</div>
+
+</div><!-- end wrap -->
+</body>
+</html>

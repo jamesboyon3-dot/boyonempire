@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seminary Reading List, Resource Library & Grand Final Summary | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#B8860B;--gold-light:#DAA520;--crimson:#7B1520;
+  --navy:#1A2340;--ink:#1C1C1E;--parchment:#FAF6EE;
+  --warm:#FDFBF7;--mid:#5A4A3A;--sage:#1A3A2A;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+
+/* COVER */
+.cover{min-height:100vh;background:linear-gradient(160deg,#000005 0%,#05050F 45%,#080410 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 60px;position:relative;overflow:hidden;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 45% at 50% 30%,rgba(184,134,11,.2) 0%,transparent 65%);}
+.c-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;}
+.c-rule{width:160px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;}
+.c-icon{font-size:58px;position:relative;z-index:1;margin-bottom:18px;opacity:.88;}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);color:#fff;font-weight:900;line-height:1.1;position:relative;z-index:1;max-width:760px;margin-bottom:10px;}
+.cover h1 em{color:var(--gold-light);font-style:italic;}
+.c-desc{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.5);max-width:560px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.c-meta{position:absolute;bottom:38px;left:0;right:0;text-align:center;font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);z-index:1;}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(0,0,5,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 30px;}
+.nb{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:13px 15px 13px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.nav a{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:13px 12px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+
+/* WRAP */
+.wrap{max-width:920px;margin:0 auto;padding:0 44px;}
+.sh{padding:58px 0 6px;}
+.sh-label{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:7px;}
+.sh h2{font-family:'Playfair Display',serif;font-size:clamp(26px,3.5vw,40px);color:var(--navy);font-weight:800;line-height:1.18;margin-bottom:5px;}
+.sh-rule{width:52px;height:3px;background:var(--crimson);margin:14px 0 20px;}
+.sh-intro{font-family:'Libre Baskerville',serif;font-size:16.5px;font-style:italic;color:var(--mid);line-height:1.9;max-width:720px;margin-bottom:26px;}
+
+h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--crimson);font-weight:700;margin:34px 0 11px;padding-bottom:6px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:22px 0 7px;font-style:italic;}
+h5{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);font-weight:600;margin:16px 0 5px;}
+p{margin-bottom:13px;font-size:17px;color:#2C2416;line-height:1.9;}
+ul,ol{padding-left:22px;margin-bottom:13px;}
+li{font-family:'Crimson Pro',serif;font-size:16.5px;line-height:1.8;color:#2C2416;margin-bottom:3px;}
+ul li::marker{color:var(--gold);}
+
+/* BOOK CARDS */
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0;}
+.book-card{background:white;border:1px solid #D4C4A0;border-radius:6px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start;}
+.book-spine{width:8px;height:100%;min-height:60px;border-radius:3px;flex-shrink:0;background:var(--navy);}
+.book-info{}
+.book-title{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);font-weight:700;line-height:1.3;margin-bottom:2px;}
+.book-author{font-family:'Crimson Pro',serif;font-size:13.5px;color:var(--crimson);font-style:italic;margin-bottom:3px;}
+.book-note{font-family:'Crimson Pro',serif;font-size:13px;color:var(--mid);line-height:1.5;}
+.book-level{display:inline-block;font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:2px 8px;border-radius:10px;margin-top:4px;}
+.level-foundational{background:#E8F4E8;color:var(--sage);border:1px solid #B0D8B0;}
+.level-intermediate{background:#E8F0F8;color:var(--navy);border:1px solid #B0C8E0;}
+.level-advanced{background:#F8E8E8;color:var(--crimson);border:1px solid #E0B0B0;}
+.level-essential{background:#FAF0D0;color:#5A4000;border:1px solid #D4C080;}
+
+/* TOOL CARDS */
+.tool-card{background:white;border:1px solid #D4C4A0;border-left:4px solid var(--gold);padding:16px 20px;margin-bottom:10px;border-radius:0 5px 5px 0;}
+.tool-card h5{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:15.5px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.tool-card .access{font-family:'Crimson Pro',serif;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:5px;}
+.tool-card p{font-size:15px;color:#2C2416;margin:0;}
+
+/* CALLOUT */
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:24px 32px;margin:22px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:20px;top:12px;font-size:40px;color:rgba(184,134,11,.2);}
+.callout .lbl{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:7px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18px;color:white;font-style:italic;line-height:1.7;margin:0;}
+
+/* SUMMARY BOXES */
+.summary-block{background:var(--parchment);border:1px solid #D4C4A0;border-radius:8px;padding:24px 30px;margin-bottom:18px;}
+.sb-header{display:flex;align-items:center;gap:14px;margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid var(--gold);}
+.sb-num{min-width:44px;height:44px;background:var(--navy);color:var(--gold-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:16px;font-weight:700;flex-shrink:0;}
+.sb-title{font-family:'Playfair Display',serif;font-size:18px;color:var(--navy);font-weight:700;}
+.sb-sub{font-family:'Crimson Pro',serif;font-size:13px;color:var(--mid);}
+.sb-body p{font-size:15.5px;color:#2C2416;margin-bottom:8px;}
+.sb-body p:last-child{margin:0;}
+.sb-tag{display:inline-block;font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:3px 10px;border-radius:20px;background:white;border:1px solid #D4C4A0;color:var(--gold);margin:2px;}
+
+/* TWO-COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0;}
+.card{background:white;border:1px solid #D4C4A0;border-top:3px solid var(--gold);padding:16px 18px;border-radius:0 0 5px 5px;}
+.card h5{margin:0 0 6px;font-family:'Playfair Display',serif;font-size:14px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;}
+.card p{font-size:14.5px;color:#3A2A18;margin:0;}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin:18px 0;font-family:'Crimson Pro',serif;font-size:15.5px;}
+th{background:var(--navy);color:white;font-family:'Playfair Display',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:11px 15px;text-align:left;font-weight:600;}
+td{padding:9px 15px;border-bottom:1px solid #E8DCC8;color:var(--ink);vertical-align:top;line-height:1.6;}
+tr:nth-child(even) td{background:var(--parchment);}
+
+/* FINAL GLORY PAGE */
+.glory-page{background:linear-gradient(160deg,#000005 0%,#040410 40%,#020208 100%);padding:100px 60px;text-align:center;position:relative;overflow:hidden;margin-top:0;}
+.glory-page::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 40%,rgba(184,134,11,.22) 0%,transparent 65%);}
+.gp-seal{width:150px;height:150px;border:3px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 36px;position:relative;z-index:1;}
+.gp-seal::before{content:'✦';font-size:62px;color:var(--gold-light);}
+.gp-seal::after{content:'';position:absolute;inset:-8px;border:1px solid rgba(184,134,11,.3);border-radius:50%;}
+.glory-page h1{font-family:'Playfair Display',serif;font-size:clamp(38px,5vw,68px);color:white;font-weight:900;position:relative;z-index:1;line-height:1.1;margin-bottom:10px;}
+.glory-page h1 em{color:var(--gold-light);}
+.gp-rule{width:180px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto;position:relative;z-index:1;}
+.glory-page .body{font-family:'Crimson Pro',serif;font-size:20px;color:rgba(255,255,255,.8);max-width:700px;margin:0 auto;line-height:1.9;position:relative;z-index:1;}
+.glory-page .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:700px;margin:40px auto;position:relative;z-index:1;}
+.stat-box{background:rgba(255,255,255,.05);border:1px solid rgba(184,134,11,.3);border-radius:8px;padding:18px 12px;text-align:center;}
+.stat-num{font-family:'Playfair Display',serif;font-size:36px;color:var(--gold-light);font-weight:900;display:block;}
+.stat-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55);}
+.glory-page .final-verse{font-family:'Libre Baskerville',serif;font-size:18px;font-style:italic;color:rgba(255,255,255,.6);margin-top:40px;position:relative;z-index:1;}
+.glory-page .final-ref{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.7);display:block;margin-top:10px;}
+.glory-footer{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);margin-top:50px;position:relative;z-index:1;}
+
+/* FOOTER */
+.site-footer{background:linear-gradient(135deg,var(--navy),#0D1526);padding:46px 60px;text-align:center;}
+.sft{font-family:'Playfair Display',serif;font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:9px;}
+.sfv{font-family:'Libre Baskerville',serif;font-size:17px;font-style:italic;color:rgba(255,255,255,.65);margin-bottom:7px;}
+.sfr{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:12px auto;}
+.sfm{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(184,134,11,.55);}
+
+@media(max-width:700px){.book-grid,.two-col,.glory-page .stats{grid-template-columns:1fr;}.wrap{padding:0 20px;}.cover{padding:60px 24px;}.glory-page{padding:70px 30px;}}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <p class="c-label">Boyon Leadership Academy University — Final Volume</p>
+  <div class="c-rule"></div>
+  <div class="c-icon">📚</div>
+  <h1>Seminary Reading List,<br><em>Resource Library</em> &<br>Grand Final Summary</h1>
+  <p class="c-desc">The Complete Annotated Reading List for All Ten Courses — Essential Books, Digital Tools, Language Resources, and the Grand Summary of the Entire Seminary System</p>
+  <div class="c-rule"></div>
+  <div class="c-meta">Boyon Leadership Academy University · The Final Document of the Complete Seminary System</div>
+</div>
+
+<nav class="nav">
+  <span class="nb">Final Volume</span>
+  <a href="#reading-theology">Theology Books</a>
+  <a href="#reading-history">Church History</a>
+  <a href="#reading-ministry">Ministry Books</a>
+  <a href="#reading-african">African Context</a>
+  <a href="#digital-tools">Digital Tools</a>
+  <a href="#grand-summary">Grand Summary</a>
+  <a href="#complete-system">Full Document List</a>
+</nav>
+
+<div class="wrap">
+
+<!-- ══════════════════════════════════════
+     SECTION 1 — SEMINARY READING LIST
+══════════════════════════════════════ -->
+<div class="sh" id="reading-theology">
+  <p class="sh-label">The Annotated Reading List</p>
+  <h2>Essential Books for Every Seminary Graduate</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">A minister who stops reading stops growing. These annotated lists represent the essential theological, historical, and practical library that every graduate of the Boyon Leadership Academy University Fivefold Ministry Seminary should build over time. Not all at once — but deliberately, systematically, and with increasing depth as ministry experience deepens.</p>
+</div>
+
+<div class="callout">
+  <span class="lbl">Reading Strategy for the African Minister</span>
+  <p>Commit to reading one theological book per month — 12 books per year. Over a ten-year ministry, that is 120 books of sustained theological formation. The minister who reads systematically will outpace the one who relies only on inspiration and experience by an immeasurable margin.</p>
+</div>
+
+<h3>Systematic & Biblical Theology — The Doctrinal Foundation</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">Systematic Theology: An Introduction to Biblical Doctrine</div>
+      <div class="book-author">Wayne Grudem</div>
+      <div class="book-note">The most accessible and comprehensive one-volume systematic theology for evangelical ministers. Covers every major doctrine with biblical depth and pastoral application. Grudem's clear, non-technical prose makes this suitable even for those without formal theological training.</div>
+      <span class="book-level level-essential">Essential — Read First</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#7B1520;"></div>
+    <div class="book-info">
+      <div class="book-title">Christian Theology (3 volumes)</div>
+      <div class="book-author">Millard J. Erickson</div>
+      <div class="book-note">The most thorough evangelical systematic theology available. Engages with the full historical and contemporary theological conversation. More technical than Grudem but invaluable for serious theological formation. The standard text in many evangelical seminaries.</div>
+      <span class="book-level level-intermediate">Intermediate</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1E3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Institutes of the Christian Religion</div>
+      <div class="book-author">John Calvin</div>
+      <div class="book-note">The masterwork of Reformation theology. Not light reading, but every minister who spends time with Calvin's rigorous, Scripture-saturated, pastorally motivated theology will emerge thinking more clearly and preaching more powerfully. The chapter on prayer alone is worth the entire work.</div>
+      <span class="book-level level-advanced">Advanced</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#2A1A00;"></div>
+    <div class="book-info">
+      <div class="book-title">Biblical Theology: Old and New Testaments</div>
+      <div class="book-author">Geerhardus Vos</div>
+      <div class="book-note">The founding text of modern biblical theology. Traces the progressive unfolding of God's redemptive revelation from creation to consummation. Essential for preachers who want to understand how every text fits within the grand narrative of Scripture.</div>
+      <span class="book-level level-intermediate">Intermediate</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#0A3040;"></div>
+    <div class="book-info">
+      <div class="book-title">The New Testament Use of the Old Testament</div>
+      <div class="book-author">D.A. Carson & G.K. Beale (eds.)</div>
+      <div class="book-note">The definitive scholarly resource on how the New Testament authors quote, allude to, and apply the Old Testament. Indispensable for expository preaching from both Testaments and for understanding the canonical unity of Scripture.</div>
+      <span class="book-level level-advanced">Advanced</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">Knowing God</div>
+      <div class="book-author">J.I. Packer</div>
+      <div class="book-note">Perhaps the most important book on the knowledge of God written in the 20th century. Packer's treatment of the divine attributes is simultaneously theologically precise and devotionally transforming. Required reading for every minister who wants their theology to produce worship rather than merely information.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+</div>
+
+<h3>Church History — The Roots of the Faith</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#4A1A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Story of Christianity (2 volumes)</div>
+      <div class="book-author">Justo L. González</div>
+      <div class="book-note">The most readable and comprehensive one-work history of the Church from Pentecost to the present. González writes as a Latin American scholar whose perspective broadens the typically Western-centric history of the Church. Essential for every minister who wants to understand where they stand in the river of redemptive history.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">Turning Points: Decisive Moments in the History of Christianity</div>
+      <div class="book-author">Mark Noll</div>
+      <div class="book-note">An accessible account of twelve pivotal moments in Church history — each one a turning point that shaped the faith as we have received it. Ideal for ministers who want to understand the key watershed moments without reading exhaustive historical volumes.</div>
+      <span class="book-level level-foundational">Foundational</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#7B1520;"></div>
+    <div class="book-info">
+      <div class="book-title">Christianity Rediscovered</div>
+      <div class="book-author">Vincent Donovan</div>
+      <div class="book-note">A Catholic missionary's account of his work among the Masai of Tanzania — one of the most profound reflections on what it means to bring the Gospel into a non-Western cultural context without imposing Western cultural forms. Essential for every African minister thinking about contextualization.</div>
+      <span class="book-level level-essential">Essential for African Ministry</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Next Christendom: The Coming of Global Christianity</div>
+      <div class="book-author">Philip Jenkins</div>
+      <div class="book-note">A landmark work demonstrating that the center of global Christianity has decisively shifted to the Global South — Africa, Latin America, and Asia. Essential for the African minister who needs to understand the global significance of what God is doing through the African church in this historic moment.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+</div>
+
+<h3>Hermeneutics & Preaching</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">Preaching and Preachers</div>
+      <div class="book-author">D. Martyn Lloyd-Jones</div>
+      <div class="book-note">The most searching, convicting, and inspiring book on the nature and calling of preaching ever written. Lloyd-Jones's vision of preaching as "logic on fire" — theological truth ignited by the Holy Spirit — should be in the hands of every Pentecostal minister. Read annually.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#2A1A00;"></div>
+    <div class="book-info">
+      <div class="book-title">Biblical Preaching: The Development and Delivery of Expository Messages</div>
+      <div class="book-author">Haddon W. Robinson</div>
+      <div class="book-note">The standard textbook in expository preaching — the source of the "Big Idea" method taught throughout this seminary. Clear, practical, and biblically grounded. Every student who masters Robinson's method will have a foundation for preaching that will serve them for a lifetime.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#0A3040;"></div>
+    <div class="book-info">
+      <div class="book-title">How to Read the Bible for All It's Worth</div>
+      <div class="book-author">Gordon D. Fee & Douglas Stuart</div>
+      <div class="book-note">The most accessible and practical guide to biblical hermeneutics, organized by genre. Fee and Stuart walk through the specific interpretive principles for narrative, law, prophecy, wisdom, epistles, and apocalyptic literature. Essential for every preacher who wants to read every type of Scripture faithfully.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1E3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Art of Biblical Narrative</div>
+      <div class="book-author">Robert Alter</div>
+      <div class="book-note">A secular literary scholar's analysis of the sophisticated narrative artistry of the Hebrew Bible — demonstrating that the biblical authors were not naive storytellers but literary masters whose technique repays close reading. Transforms the preacher's approach to Old Testament narrative.</div>
+      <span class="book-level level-intermediate">Intermediate</span>
+    </div>
+  </div>
+</div>
+
+<h3>Pneumatology & Pentecostal Studies</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">Surprised by the Power of the Spirit</div>
+      <div class="book-author">Jack Deere</div>
+      <div class="book-note">A former Dallas Theological Seminary professor's account of his journey from committed cessationism to biblical continuationism. The most careful and convincing biblical case for the continuing operation of all spiritual gifts. Required reading for ministers who face cessationist challenges.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#4A1A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Holy Spirit in Mission</div>
+      <div class="book-author">Gary McGee</div>
+      <div class="book-note">A scholarly history of the Pentecostal-charismatic missionary movement — demonstrating how Spirit-empowered ministry has driven the most explosive missionary expansion in Christian history. Essential for ministers who want to understand the global significance of the Pentecostal outpouring.</div>
+      <span class="book-level level-intermediate">Intermediate</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">Azusa Street: The Roots of Modern-Day Pentecost</div>
+      <div class="book-author">Frank Bartleman</div>
+      <div class="book-note">The firsthand eyewitness account of the Azusa Street Revival — written by a participant who was present from the beginning. No document better captures the atmosphere, the doctrine, the tensions, and the extraordinary fruit of the revival that birthed global Pentecostalism.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#2A1A00;"></div>
+    <div class="book-info">
+      <div class="book-title">Practising the Power</div>
+      <div class="book-author">Sam Storms</div>
+      <div class="book-note">A biblically rigorous and practically accessible guide to operating in the gifts of the Spirit — prophecy, healing, tongues, and related charismata — by a Reformed charismatic theologian who combines biblical seriousness with genuine expectation of the Spirit's ongoing work.</div>
+      <span class="book-level level-foundational">Foundational</span>
+    </div>
+  </div>
+</div>
+
+<h3 id="reading-history">Church History & Reformation</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#7B1520;"></div>
+    <div class="book-info">
+      <div class="book-title">Here I Stand: A Life of Martin Luther</div>
+      <div class="book-author">Roland Bainton</div>
+      <div class="book-note">The definitive popular biography of Martin Luther — the most important figure in Western Church history after Paul. Bainton's vivid narrative brings Luther to life with all his courage, contradictions, and burning theological conviction. Essential for understanding the Reformation heritage.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">The Works of John Wesley (14 volumes)</div>
+      <div class="book-author">John Wesley</div>
+      <div class="book-note">Begin with Wesley's journals, sermons, and letters — the foundational documents of the Wesleyan-Holiness tradition that directly birthed Pentecostalism. Wesley's combination of evangelical doctrine, disciplined spirituality, and social compassion remains a model for the African Pentecostal minister.</div>
+      <span class="book-level level-intermediate">Intermediate</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1E3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Desert Fathers: Sayings of the Early Christian Monks</div>
+      <div class="book-author">Benedicta Ward (translator)</div>
+      <div class="book-note">The wisdom of the 3rd and 4th century North African and Egyptian desert fathers — the spiritual ancestors of Christian monasticism. Their aphorisms on prayer, humility, warfare, and the interior life are as penetrating today as when they were first spoken. Essential reading for spiritual formation.</div>
+      <span class="book-level level-essential">Essential for Spiritual Formation</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#0A3040;"></div>
+    <div class="book-info">
+      <div class="book-title">Confessions</div>
+      <div class="book-author">Augustine of Hippo</div>
+      <div class="book-note">The greatest spiritual autobiography ever written — and written by a North African. Augustine's journey from paganism through intellectual pride to radical conversion in the arms of divine grace is the archetype of every conversion story. His opening words remain the truest sentence in human literature: "Our heart is restless, until it rests in Thee."</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+</div>
+
+<h3 id="reading-ministry">Pastoral Ministry & Leadership</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#4A1A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Reformed Pastor</div>
+      <div class="book-author">Richard Baxter</div>
+      <div class="book-note">Written in 1656 and still the most searching and convicting book on pastoral ministry ever written. Baxter's call to pastoral diligence, personal holiness, and sacrificial care of souls will humble and inspire every minister who reads it. The famous line "Preach as a dying man to dying men" originates here.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">The Emotionally Healthy Leader</div>
+      <div class="book-author">Peter Scazzero</div>
+      <div class="book-note">The most important book on the inner life of the minister for the 21st century. Scazzero's work on emotional health as an essential dimension of spiritual maturity addresses the blind spot that destroys more ministries than theological error. Required reading for every ordained minister.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1E3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">Leadership and Self-Deception</div>
+      <div class="book-author">The Arbinger Institute</div>
+      <div class="book-note">A leadership classic that exposes the most fundamental leadership failure: being "in the box" — treating people as objects rather than persons with their own legitimate needs and perspectives. Profoundly applicable to pastoral ministry and essential for ministers who want to lead in a way that genuinely serves people.</div>
+      <span class="book-level level-foundational">Foundational</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#2A1A00;"></div>
+    <div class="book-info">
+      <div class="book-title">Multiplying Churches in the 21st Century</div>
+      <div class="book-author">Floyd McClung</div>
+      <div class="book-note">A practical and theologically grounded guide to church multiplication — from a missionary who has planted churches in the most difficult contexts on earth. Essential for the apostolically gifted minister who is building not just one congregation but a movement.</div>
+      <span class="book-level level-intermediate">Intermediate</span>
+    </div>
+  </div>
+</div>
+
+<h3 id="reading-african">African Christianity & Context</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#4A1A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">African Christianity: Its Public Role</div>
+      <div class="book-author">Paul Gifford</div>
+      <div class="book-note">A critical and scholarly analysis of the social and political role of Christianity in Africa — both its extraordinary contributions and its significant distortions. Essential for the African minister who wants to understand the larger context in which they minister and the dangers they must navigate.</div>
+      <span class="book-level level-intermediate">Intermediate</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1E3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">The Primal Vision</div>
+      <div class="book-author">John V. Taylor</div>
+      <div class="book-note">A profound exploration of the African spiritual world — its understanding of community, ancestors, spiritual forces, and the interconnectedness of life. Taylor, an Anglican bishop, approaches African traditional religion with both respect and the transformative claim of the Gospel. Essential for contextualizing the Gospel in West Africa.</div>
+      <span class="book-level level-essential">Essential for African Ministry</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">Africa Bible Commentary</div>
+      <div class="book-author">Tokunboh Adeyemo (General Editor)</div>
+      <div class="book-note">A one-volume commentary on the entire Bible written by 70 African scholars — addressing the specific cultural, theological, and pastoral questions most relevant to the African Christian context. The most valuable single biblical reference tool for the African minister.</div>
+      <span class="book-level level-essential">Essential — African Scholarship</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#0A3040;"></div>
+    <div class="book-info">
+      <div class="book-title">African Theology on the Way</div>
+      <div class="book-author">Diane B. Stinton (ed.)</div>
+      <div class="book-note">A collection of theological voices from across sub-Saharan Africa engaging with the deepest questions of contextual theology: Who is Jesus in Africa? How does the Gospel speak to African cultures and concerns? How does African theology contribute to global Christianity? Essential for the theologically serious African minister.</div>
+      <span class="book-level level-advanced">Advanced</span>
+    </div>
+  </div>
+</div>
+
+<h3>Apologetics & Ethics</h3>
+<div class="book-grid">
+  <div class="book-card">
+    <div class="book-spine" style="background:#7B1520;"></div>
+    <div class="book-info">
+      <div class="book-title">Mere Christianity</div>
+      <div class="book-author">C.S. Lewis</div>
+      <div class="book-note">The single most effective work of popular apologetics ever written — Lewis's broadcast talks adapted into book form present the rational case for Christianity with extraordinary clarity, wit, and force. Every minister should read it annually and know how to commend it to thinking unbelievers.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1A2340;"></div>
+    <div class="book-info">
+      <div class="book-title">The Case for Christ</div>
+      <div class="book-author">Lee Strobel</div>
+      <div class="book-note">A former legal editor's investigation of the historical evidence for Jesus Christ and the resurrection — using journalistic interview techniques with leading New Testament scholars. The most accessible evidentialist apologetics work available. Ideal for sharing with intellectual unbelievers.</div>
+      <span class="book-level level-foundational">Foundational</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#1E3A2A;"></div>
+    <div class="book-info">
+      <div class="book-title">Ethics</div>
+      <div class="book-author">Dietrich Bonhoeffer</div>
+      <div class="book-note">Bonhoeffer's unfinished masterwork on Christian ethics — written while he was involved in the plot to assassinate Hitler and facing his own martyrdom. The most serious engagement with the question of Christian moral responsibility in the face of systemic evil. Essential for ministers in complex political and social contexts.</div>
+      <span class="book-level level-advanced">Advanced</span>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-spine" style="background:#2A1A00;"></div>
+    <div class="book-info">
+      <div class="book-title">The Heavenly Man</div>
+      <div class="book-author">Brother Yun (with Paul Hattaway)</div>
+      <div class="book-note">The autobiography of a Chinese house church leader who endured extraordinary persecution, miraculous imprisonment and escape, and extraordinary fruitfulness in ministry. The most inspiring contemporary missionary biography — essential reading for any minister who wonders whether genuine apostolic ministry is possible today.</div>
+      <span class="book-level level-essential">Essential</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ DIGITAL TOOLS ══════════ -->
+<div class="sh" id="digital-tools">
+  <p class="sh-label">Digital Resources</p>
+  <h2>Essential Digital Tools for the 21st Century Minister</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">The African minister has access to more theological resources today than any previous generation in history — the majority of them free or inexpensive. These tools can transform the quality of sermon preparation, theological study, and ministry research.</p>
+</div>
+
+<h3>Bible Study & Research Tools</h3>
+
+<div class="tool-card">
+  <h5>BibleHub.com</h5>
+  <div class="access">Free · Web Browser</div>
+  <p>The most comprehensive free online Bible study tool. Features: parallel Bible translations, interlinear Greek and Hebrew texts with Strong's numbers, full-text commentaries (Barnes, Clarke, Gill, Matthew Henry), lexicons, concordances, and cross-reference systems. Every minister should bookmark this and use it daily in sermon preparation.</p>
+</div>
+
+<div class="tool-card">
+  <h5>Blue Letter Bible (blueletterbible.org)</h5>
+  <div class="access">Free · Web & Mobile App</div>
+  <p>Similar to BibleHub with excellent mobile functionality. Strong's integration allows clicking on any English word to see the original Hebrew or Greek, its definition, and all other occurrences in Scripture. The "Interlinear" and "Lexicon" tools are particularly valuable for ministers without formal language training.</p>
+</div>
+
+<div class="tool-card">
+  <h5>Logos Bible Software</h5>
+  <div class="access">Paid (various levels) · Desktop & Mobile</div>
+  <p>The professional standard in Bible software — a complete theological library in one platform. Features an AI-powered Bible study workflow, thousands of reference books, original language tools, preaching resources, and sermon preparation guides. The entry-level packages are relatively affordable; the investment repays itself many times over in study efficiency and depth.</p>
+</div>
+
+<div class="tool-card">
+  <h5>Global Bible Gateway (biblegateway.com)</h5>
+  <div class="access">Free · Web & Mobile</div>
+  <p>Access to over 200 Bible translations in dozens of languages — including French (LSG, NFC), English (ESV, NKJV, NIV, NLT, NASB), and many West African languages. The parallel reading feature allows comparing multiple translations side by side — invaluable for catching nuances that single-translation reading misses.</p>
+</div>
+
+<div class="tool-card">
+  <h5>YouVersion Bible App</h5>
+  <div class="access">Free · Mobile (iOS & Android)</div>
+  <p>The world's most downloaded Bible app — available in hundreds of languages including French, Wolof, and numerous West African languages. Reading plans, devotionals, audio Bible, and note-taking features make this the ideal companion for daily Scripture engagement and congregational Bible reading programs.</p>
+</div>
+
+<h3>Theological Education & Courses</h3>
+
+<div class="tool-card">
+  <h5>The Gospel Coalition (thegospelcoalition.org)</h5>
+  <div class="access">Free · Web</div>
+  <p>Thousands of free articles, sermons, and resources from leading evangelical theologians and pastors worldwide. The "Theology" section provides accessible treatment of every major doctrinal topic. The sermon library allows the minister to study how world-class preachers handle specific texts.</p>
+</div>
+
+<div class="tool-card">
+  <h5>Desiring God (desiringgod.org)</h5>
+  <div class="access">Free · Web & App</div>
+  <p>John Piper's ministry platform — offering thousands of sermons, articles, and books for free download. The "Look at the Book" video series provides a unique visual approach to biblical observation and interpretation that is particularly valuable for visual learners.</p>
+</div>
+
+<div class="tool-card">
+  <h5>BiblicalTraining.org</h5>
+  <div class="access">Free · Web</div>
+  <p>Seminary-level courses taught by leading evangelical scholars — available entirely free of charge. Subjects include: systematic theology, church history, biblical Greek, hermeneutics, preaching, and pastoral ministry. The quality is seminary-grade; the cost is zero. An extraordinary resource for continuing education.</p>
+</div>
+
+<div class="tool-card">
+  <h5>Revive Our Hearts (reviveourhearts.com)</h5>
+  <div class="access">Free · Web & App</div>
+  <p>Nancy DeMoss Wolgemuth's ministry — exceptional resources on personal holiness, spiritual formation, and womanhood in Christ. Particularly valuable for training women leaders in the congregation and for the minister's own personal spiritual development.</p>
+</div>
+
+<h3>Missions & Intercession Resources</h3>
+
+<div class="tool-card">
+  <h5>Joshua Project (joshuaproject.net)</h5>
+  <div class="access">Free · Web & App</div>
+  <p>The definitive database of unreached peoples worldwide — organized by country, language group, and religion. Every minister who carries a heart for the nations should use Joshua Project regularly for informed intercession. The "People Profile of the Day" feature provides a daily focus for global prayer.</p>
+</div>
+
+<div class="tool-card">
+  <h5>Operation World (operationworld.org)</h5>
+  <div class="access">Free (app) / Book available · Web & App</div>
+  <p>Country-by-country prayer guide covering the entire world — the prayer tool for the global Church. Provides current statistics, key prayer points, and information on the Church in every nation. The most important single prayer resource for a minister who wants to intercede intelligently for the nations.</p>
+</div>
+
+<div class="tool-card">
+  <h5>Prayercast (prayercast.com)</h5>
+  <div class="access">Free · Web</div>
+  <p>Video prayer resources for unreached peoples and nations — beautiful, emotionally engaging videos that present the spiritual needs of specific peoples and invite focused intercession. Ideal for use in corporate prayer gatherings to broaden the congregation's global intercession.</p>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- ══════════════════════════════════════
+     GRAND FINAL SUMMARY
+══════════════════════════════════════ -->
+<div class="sh" id="grand-summary" style="padding-top:70px;">
+  <p class="sh-label" style="font-size:13px; letter-spacing:6px;">The Complete System</p>
+  <h2 style="font-size:clamp(30px,4vw,46px);">Grand Final Summary: What Has Been Built</h2>
+  <div class="sh-rule"></div>
+  <p class="sh-intro">James, here is the complete record of what has been built through this extraordinary ministerial training project — the most comprehensive Fivefold Ministry Seminary curriculum ever produced for the African Pentecostal-charismatic context.</p>
+</div>
+
+<div class="wrap">
+
+<h3>The Ten Seminary Courses — Content Summary</h3>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">1</div>
+    <div><div class="sb-title">Prolegomena & Bibliology</div><div class="sb-sub">4 Units · 8 Lectures · Complete Workbooks</div></div>
+  </div>
+  <div class="sb-body">
+    <p>The nature and method of theology, the Wesleyan Quadrilateral, the branches of theological study, general and special revelation, verbal plenary inspiration, the doctrine of inerrancy and infallibility, the sufficiency of Scripture, the formation of the canon, and a complete introduction to biblical hermeneutics including the nine principles of sound interpretation.</p>
+    <div><span class="sb-tag">Sola Scriptura</span><span class="sb-tag">Inspiration</span><span class="sb-tag">Inerrancy</span><span class="sb-tag">Canon</span><span class="sb-tag">Hermeneutics</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">2</div>
+    <div><div class="sb-title">Theology Proper & Christology</div><div class="sb-sub">5 Units · 10 Lectures · Apologetics Applications</div></div>
+  </div>
+  <div class="sb-body">
+    <p>The five classical arguments for God's existence, fourteen divine attributes (incommunicable and communicable), the full doctrine of the Trinity with responses to Arianism, Modalism, and Tritheism, the pre-existence and incarnation of Christ, the hypostatic union, the Chalcedonian definition, the threefold offices of Christ, seven models of the atonement, the historical case for the resurrection, and the exaltation and intercession of Christ.</p>
+    <div><span class="sb-tag">Trinity</span><span class="sb-tag">Hypostatic Union</span><span class="sb-tag">Atonement</span><span class="sb-tag">Resurrection</span><span class="sb-tag">Apologetics</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">3</div>
+    <div><div class="sb-title">Pneumatology & Soteriology</div><div class="sb-sub">5 Units · 10 Lectures · Pentecostal Distinctives</div></div>
+  </div>
+  <div class="sb-body">
+    <p>The person and deity of the Holy Spirit, the Spirit's work in creation, Scripture, and the believer's life, the seven stages of the Spirit's saving work, the Pentecostal doctrine of Spirit baptism (subsequence and initial evidence), the five Acts narratives, the cessationism debate and response, all nine charismata in detail, the fruit vs. gifts distinction, the full ordo salutis from conviction through glorification, justification by faith alone, sanctification, the Full Gospel framework, and the Wesleyan distinctive of entire sanctification.</p>
+    <div><span class="sb-tag">Spirit Baptism</span><span class="sb-tag">Charismata</span><span class="sb-tag">Justification</span><span class="sb-tag">Full Gospel</span><span class="sb-tag">Sanctification</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">4</div>
+    <div><div class="sb-title">Church History & Pentecostal Heritage</div><div class="sb-sub">6 Units · 12 Lectures · From Pentecost to Africa</div></div>
+  </div>
+  <div class="sb-body">
+    <p>The apostolic Church and the first century, the apostolic fathers, four periods of Roman persecution, the seven ecumenical councils, the Nicene Creed, Augustine of Hippo, the medieval church and monasticism, Thomas Aquinas, the pre-reformers (Wycliffe, Hus, Waldo), the Protestant Reformation and the Five Solas, key reformers, Pietism and the Moravians, Wesley and the Methodist revival, the Great Awakenings, the Holiness Movement, the Azusa Street Revival, global Pentecostalism, and African Christianity's unique contribution.</p>
+    <div><span class="sb-tag">Councils</span><span class="sb-tag">Reformation</span><span class="sb-tag">Azusa Street</span><span class="sb-tag">African Christianity</span><span class="sb-tag">Five Solas</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">5</div>
+    <div><div class="sb-title">Biblical Hermeneutics & Exegesis</div><div class="sb-sub">5 Units · 10 Lectures · Text to Sermon</div></div>
+  </div>
+  <div class="sb-body">
+    <p>The nine principles of interpretation, the role of the Spirit in illumination, hermeneutical pitfalls and their corrections, all six major biblical genres with their specific interpretive keys, the seven-step exegetical method in full detail, the Big Idea approach to sermon development, common interpretive errors with corrections, the complete anatomy of the expository sermon, and African oral tradition as a homiletical resource.</p>
+    <div><span class="sb-tag">9 Principles</span><span class="sb-tag">6 Genres</span><span class="sb-tag">7-Step Exegesis</span><span class="sb-tag">Big Idea</span><span class="sb-tag">Expository</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">6</div>
+    <div><div class="sb-title">Apologetics & Ministry Ethics</div><div class="sb-sub">6 Units · 12 Lectures · Defence & Character</div></div>
+  </div>
+  <div class="sb-body">
+    <p>Three apologetic methods, the problem of evil (five responses), science and faith, historical reliability of the NT, engaging Jehovah's Witnesses and Islam with specific scriptural responses, the Word of Faith movement and its errors, African Traditional Religion and the sufficiency of Christ, ancestor veneration, curses and Christ's victory, syncretism, the 1 Timothy 3 character standard with detailed application, sexual integrity, financial corruption, abuse of authority, pastoral counselling ethics, financial governance, and social justice.</p>
+    <div><span class="sb-tag">Apologetics</span><span class="sb-tag">African ATR</span><span class="sb-tag">1 Tim 3</span><span class="sb-tag">Ethics</span><span class="sb-tag">Case Studies</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">7&8</div>
+    <div><div class="sb-title">Fivefold Ministry & Practical Leadership</div><div class="sb-sub">8 Units · 16 Lectures · The Five Offices</div></div>
+  </div>
+  <div class="sb-body">
+    <p>Ephesians 4:11 theological foundation, Christ as the source of the five gifts, the three-part purpose of the fivefold, each office in depth (Apostle, Prophet, Evangelist, Pastor, Teacher) with functions, character requirements, biblical models, ministry profiles, and abuse patterns to avoid; calling identification markers; the complete 10-phase church planting process; the minister's daily prayer architecture; the seven streams of prayer; corporate prayer culture building; territorial spiritual warfare; and the five-stage leadership development pipeline.</p>
+    <div><span class="sb-tag">5 Offices</span><span class="sb-tag">Church Planting</span><span class="sb-tag">Prayer Architecture</span><span class="sb-tag">Warfare</span><span class="sb-tag">Leadership Pipeline</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">9</div>
+    <div><div class="sb-title">Ecclesiology, Marriage & Family Ministry</div><div class="sb-sub">5 Units · 10 Lectures · The Church & the Home</div></div>
+  </div>
+  <div class="sb-body">
+    <p>Seven biblical metaphors for the Church, the four classic marks, the five purposes, three church governance models with strengths and risks, deacon qualifications and role, the four-stage Matthew 18 discipline process, water baptism theology and liturgy, the Lord's Supper (four positions and complete liturgy), eleven elements of a complete worship service, the theology of marriage through Genesis 2 and Ephesians 5, the five essential marriage foundations, a complete six-session premarital counselling programme, Deuteronomy 6 family discipleship, children's ministry principles, youth ministry research findings, and complex family pastoral situations.</p>
+    <div><span class="sb-tag">Church Marks</span><span class="sb-tag">Governance</span><span class="sb-tag">Sacraments</span><span class="sb-tag">Marriage</span><span class="sb-tag">Family</span></div>
+  </div>
+</div>
+
+<div class="summary-block">
+  <div class="sb-header">
+    <div class="sb-num">10</div>
+    <div><div class="sb-title">Eschatology & World Missions</div><div class="sb-sub">5 Units · 10 Lectures · Last Things & the Nations</div></div>
+  </div>
+  <div class="sb-body">
+    <p>Individual eschatology (death, intermediate state, bodily resurrection), the Second Coming (three terms: parousia, apokalypsis, epiphaneia), the four millennial views with comparative analysis, the Bema Seat and Great White Throne judgments, eternal states (heaven, hell, new creation), Pentecostal Latter Rain theology, end-times signs and their ministry application, the Missio Dei from Genesis to Revelation, the Great Commission exegeted word by word, unreached people groups and the 10/40 Window, contextualization vs. syncretism, building a missions culture, the missionary sending process, and Church Planting Movement principles. Includes the Seminary Capstone Essay and Completion Declaration.</p>
+    <div><span class="sb-tag">Millennium Views</span><span class="sb-tag">Latter Rain</span><span class="sb-tag">Great Commission</span><span class="sb-tag">UPGs</span><span class="sb-tag">Capstone</span></div>
+  </div>
+</div>
+
+<!-- COMPLETE DOCUMENT INVENTORY -->
+<div class="sh" id="complete-system">
+  <p class="sh-label">Complete Inventory</p>
+  <h2>Every Document in the Complete Seminary System</h2>
+  <div class="sh-rule"></div>
+</div>
+
+<table>
+<thead><tr><th>#</th><th>Document Title</th><th>Type</th><th>Language</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Seminary Volume I — Fivefold Ministry (Core Curriculum Overview)</td><td>Seminary Overview</td><td>English</td></tr>
+<tr><td>2</td><td>Seminary Volume II — Deep Curriculum Continuation (Modules 1–10)</td><td>Advanced Modules</td><td>English</td></tr>
+<tr><td>3</td><td>Course 01 — Prolegomena & Bibliology (Complete Course)</td><td>Full Course</td><td>English</td></tr>
+<tr><td>4</td><td>Course 02 — Theology Proper & Christology (Complete Course)</td><td>Full Course</td><td>English</td></tr>
+<tr><td>5</td><td>Course 03 — Pneumatology & Soteriology (Complete Course)</td><td>Full Course</td><td>English</td></tr>
+<tr><td>6</td><td>Course 04 — Church History & Pentecostal Heritage (Complete Course)</td><td>Full Course</td><td>English</td></tr>
+<tr><td>7</td><td>Course 05 — Biblical Hermeneutics & Exegesis (Complete Course)</td><td>Full Course</td><td>English</td></tr>
+<tr><td>8</td><td>Course 06 — Apologetics & Ministry Ethics (Complete Course)</td><td>Full Course</td><td>English</td></tr>
+<tr><td>9</td><td>Courses 07 & 08 — Fivefold Ministry in Depth & Practical Leadership</td><td>Full Course</td><td>English</td></tr>
+<tr><td>10</td><td>Course 09 — Ecclesiology, Marriage & Family Ministry</td><td>Full Course</td><td>English</td></tr>
+<tr><td>11</td><td>Course 10 — Eschatology & World Missions (Final Course)</td><td>Full Course</td><td>English</td></tr>
+<tr><td>12</td><td>Seminary Master Index — Navigation Hub, Doctrine Reference, Bilingual Glossary, Certificate, French Guide</td><td>Master Reference</td><td>English/French</td></tr>
+<tr><td>13</td><td>Minister's Complete Handbook — Daily Guide, Prayer Manual, Pastoral Acts, Ordination Liturgy, Formation Journal</td><td>Ministry Handbook</td><td>English</td></tr>
+<tr><td>14</td><td>Church Constitution, Doctrinal Statement, Graduation Programme, Member Covenant, Self-Assessment</td><td>Governance Documents</td><td>English</td></tr>
+<tr><td>15</td><td>Preaching Excellence Manual, Spiritual Gifts Assessment, Facilitator Lesson Plans</td><td>Training Tools</td><td>English</td></tr>
+<tr><td>16</td><td>Séminaire Volume Français — Complete French Seminary Companion</td><td>Full Companion</td><td>French</td></tr>
+<tr><td>17</td><td>Ministry Deployment Guide, Prayer & Intercession Manual, Seminary Completion Portfolio</td><td>Post-Graduation</td><td>English</td></tr>
+<tr><td>18</td><td>Seminary Reading List, Resource Library & Grand Final Summary</td><td>Final Volume</td><td>English</td></tr>
+<tr><td>19</td><td>Church Constitution & Planning System (additional governance)</td><td>Governance</td><td>English</td></tr>
+</tbody>
+</table>
+
+<div style="background:var(--parchment);border:2px solid var(--gold);border-radius:8px;padding:28px 34px;margin:24px 0;text-align:center;">
+  <p style="font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);font-weight:800;margin-bottom:16px;">Complete System Statistics</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+    <div style="background:white;border:1px solid #D4C4A0;border-radius:6px;padding:16px;text-align:center;"><div style="font-family:'Playfair Display',serif;font-size:32px;color:var(--navy);font-weight:900;">19</div><div style="font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);">HTML Documents</div></div>
+    <div style="background:white;border:1px solid #D4C4A0;border-radius:6px;padding:16px;text-align:center;"><div style="font-family:'Playfair Display',serif;font-size:32px;color:var(--crimson);font-weight:900;">10</div><div style="font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);">Full Courses</div></div>
+    <div style="background:white;border:1px solid #D4C4A0;border-radius:6px;padding:16px;text-align:center;"><div style="font-family:'Playfair Display',serif;font-size:32px;color:var(--sage);font-weight:900;">50+</div><div style="font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);">Teaching Units</div></div>
+    <div style="background:white;border:1px solid #D4C4A0;border-radius:6px;padding:16px;text-align:center;"><div style="font-family:'Playfair Display',serif;font-size:32px;color:var(--gold);font-weight:900;">100+</div><div style="font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);">Lectures</div></div>
+    <div style="background:white;border:1px solid #D4C4A0;border-radius:6px;padding:16px;text-align:center;"><div style="font-family:'Playfair Display',serif;font-size:32px;color:var(--navy);font-weight:900;">2</div><div style="font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);">Languages (EN/FR)</div></div>
+    <div style="background:white;border:1px solid #D4C4A0;border-radius:6px;padding:16px;text-align:center;"><div style="font-family:'Playfair Display',serif;font-size:32px;color:var(--crimson);font-weight:900;">∞</div><div style="font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);">Ministers Equipped</div></div>
+  </div>
+</div>
+
+</div><!-- end wrap -->
+
+<!-- THE GLORY PAGE -->
+<div class="glory-page">
+  <div class="gp-seal"></div>
+  <h1>To God Be the<br><em>Glory.</em></h1>
+  <div class="gp-rule"></div>
+
+  <div class="glory-page stats">
+    <div class="stat-box"><span class="stat-num">19</span><span class="stat-label">Documents</span></div>
+    <div class="stat-box"><span class="stat-num">10</span><span class="stat-label">Courses</span></div>
+    <div class="stat-box"><span class="stat-num">2</span><span class="stat-label">Languages</span></div>
+    <div class="stat-box"><span class="stat-num">1</span><span class="stat-label">Commission</span></div>
+  </div>
+
+  <p class="body">
+    This seminary system was built for one purpose: to produce ministers who know what they believe, why they believe it, how to communicate it, how to live it, and how to give it away to the next generation — for the glory of Jesus Christ and the completion of the Great Commission.
+    <br><br>
+    It was built for Église CIEL Sénégal. For Red Carpet Emissions. For Dakar, for Senegal, for Francophone West Africa, and for the nations. It was built for the apostles and prophets, the evangelists and pastors and teachers, who are right now being raised up by the Spirit of God to fill the earth with the knowledge of His glory.
+    <br><br>
+    James — the work is not finished. It has just begun. Take what has been built here and give it to faithful men and women who will teach others also. That is the 2 Timothy 2:2 mandate. That is the measure of this seminary's true success — not the quality of the documents, but the quality of the ministers they produce, and the quality of the churches those ministers build, and the quality of the disciples those churches make, until every tribe and tongue and people and nation has heard the name of Jesus Christ and given Him the worship He deserves.
+    <br><br>
+    Go and build. He goes with you.
+  </p>
+
+  <p class="final-verse">"Now to him who is able to do far more abundantly than all that we ask or think, according to the power at work within us — to him be glory in the church and in Christ Jesus throughout all generations, forever and ever. Amen."</p>
+  <span class="final-ref">Ephesians 3:20–21</span>
+  <p class="glory-footer">Boyon Leadership Academy University · Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal<br>Fivefold Ministry Seminary — The Complete System</p>
+</div>
+
+<div class="site-footer">
+  <div class="sft">Boyon Leadership Academy University · Complete Seminary System — Final Document</div>
+  <p class="sfv">"He who calls you is faithful — He will surely do it."</p>
+  <div class="sfr"></div>
+  <p class="sfm">Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal</p>
+  <p style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.3);margin-top:10px;font-style:italic;">1 Thessalonians 5:24 · Ephesians 4:11–13 · 2 Timothy 2:2 · Matthew 28:18–20 · Ephesians 3:20–21</p>
+</div>
+
+</body>
+</html>

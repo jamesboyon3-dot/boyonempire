@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel — Boyon Kingdom Seminary</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#C9982B;--gold-light:#E8C060;--gold-pale:#F5E8C0;--gold-dark:#8A6510;
+  --navy:#0D1B3E;--navy-mid:#162558;--navy-light:#243070;
+  --crimson:#8B1A2A;--ink:#06080F;
+  --green:#1A6A3A;--green-light:#3ACF7A;
+  --warn:#6A3A1A;--warn-light:#E8942A;
+  --muted:rgba(255,255,255,.45);--silver:#C8C0B0;
+  --sidebar-w:240px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--ink);color:#fff;min-height:100vh;display:flex;}
+
+/* SIDEBAR */
+.sidebar{width:var(--sidebar-w);min-height:100vh;background:linear-gradient(180deg,#04091A 0%,#080E25 100%);border-right:1px solid rgba(201,152,43,.15);display:flex;flex-direction:column;position:fixed;top:0;left:0;z-index:100;}
+.sb-logo{padding:18px 16px;border-bottom:1px solid rgba(201,152,43,.12);display:flex;align-items:center;gap:10px;}
+.sb-logo img{width:34px;height:34px;object-fit:contain;}
+.sb-title{font-family:'Cinzel',serif;font-size:11px;font-weight:700;color:var(--gold-light);letter-spacing:1.5px;text-transform:uppercase;}
+.sb-sub{font-family:'Crimson Pro',serif;font-size:10px;color:var(--crimson);letter-spacing:2px;text-transform:uppercase;margin-top:1px;}
+.admin-badge{margin:12px 10px;background:rgba(139,26,42,.15);border:1px solid rgba(139,26,42,.35);border-radius:6px;padding:10px 12px;display:flex;align-items:center;gap:10px;}
+.ab-avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--crimson),#5A0A18);border:2px solid rgba(139,26,42,.5);display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-size:11px;font-weight:700;color:#fff;flex-shrink:0;}
+.ab-name{font-family:'Cinzel',serif;font-size:11px;color:#fff;}
+.ab-role{font-family:'Crimson Pro',serif;font-size:10px;color:var(--crimson);letter-spacing:1px;}
+.sb-nav{flex:1;padding:8px 0;overflow-y:auto;}
+.sb-sec{font-family:'Crimson Pro',serif;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:rgba(201,152,43,.4);padding:10px 16px 4px;}
+.sb-item{display:flex;align-items:center;gap:10px;padding:8px 16px;cursor:pointer;color:rgba(255,255,255,.5);font-family:'Crimson Pro',serif;font-size:13.5px;transition:all .15s;border:none;background:none;width:100%;text-align:left;border-left:2px solid transparent;}
+.sb-item:hover,.sb-item.active{color:#fff;background:rgba(201,152,43,.06);border-left-color:var(--gold);}
+.sb-icon{width:16px;height:16px;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;}
+.sb-count{margin-left:auto;font-family:'Cinzel',serif;font-size:9px;font-weight:700;padding:2px 6px;border-radius:8px;}
+.sb-bottom{padding:12px 10px;border-top:1px solid rgba(201,152,43,.12);}
+.sb-version{font-family:'Crimson Pro',serif;font-size:10px;color:rgba(255,255,255,.2);text-align:center;letter-spacing:1px;}
+
+/* MAIN */
+.main{margin-left:var(--sidebar-w);flex:1;min-height:100vh;background:#08090F;}
+
+/* TOPBAR */
+.topbar{background:rgba(4,6,16,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06);padding:0 28px;height:56px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50;}
+.tb-left{display:flex;align-items:center;gap:14px;}
+.tb-page{font-family:'Cinzel',serif;font-size:15px;font-weight:700;color:#fff;}
+.tb-breadcrumb{font-family:'Crimson Pro',serif;font-size:12px;color:rgba(255,255,255,.3);}
+.tb-right{display:flex;align-items:center;gap:10px;}
+.tb-btn{font-family:'Cinzel',serif;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:3px;cursor:pointer;transition:all .15s;text-decoration:none;border:1px solid;}
+.tb-btn.ghost{background:none;color:rgba(255,255,255,.5);border-color:rgba(255,255,255,.1);}
+.tb-btn.ghost:hover{color:#fff;border-color:rgba(255,255,255,.3);}
+.tb-btn.danger{background:rgba(139,26,42,.2);color:#FF8090;border-color:rgba(139,26,42,.4);}
+.tb-btn.gold{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--ink);border:none;}
+.tb-btn.gold:hover{transform:translateY(-1px);box-shadow:0 3px 12px rgba(201,152,43,.3);}
+.notif-dot{width:8px;height:8px;background:var(--crimson);border-radius:50%;margin-left:-12px;margin-top:-14px;border:2px solid #08090F;}
+
+/* CONTENT */
+.content{padding:26px 28px;max-width:1400px;}
+
+/* SECTION TITLE */
+.sec-title{font-family:'Cinzel',serif;font-size:14px;font-weight:700;color:#fff;margin-bottom:14px;display:flex;align-items:center;gap:10px;}
+.sec-title::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,rgba(201,152,43,.25),transparent);}
+.sec-title .sec-action{font-family:'Crimson Pro',serif;font-size:12px;font-weight:400;color:var(--gold);cursor:pointer;margin-left:8px;}
+.sec-title .sec-action::after{display:none;}
+
+/* KPI CARDS */
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px;}
+.kpi{background:linear-gradient(135deg,rgba(12,18,44,.9),rgba(8,12,30,.95));border:1px solid rgba(255,255,255,.06);border-radius:8px;padding:18px 20px;position:relative;overflow:hidden;transition:border-color .2s;}
+.kpi:hover{border-color:rgba(201,152,43,.25);}
+.kpi::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;}
+.kpi.k-gold::before{background:linear-gradient(90deg,var(--gold-dark),var(--gold-light));}
+.kpi.k-green::before{background:linear-gradient(90deg,#0A4A24,var(--green-light));}
+.kpi.k-crimson::before{background:linear-gradient(90deg,#4A0A16,var(--crimson));}
+.kpi.k-blue::before{background:linear-gradient(90deg,#0A1A4A,#5AAFFF);}
+.kpi-label{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:10px;}
+.kpi-value{font-family:'Cinzel',serif;font-size:30px;font-weight:900;color:#fff;line-height:1;margin-bottom:4px;}
+.kpi-sub{font-family:'Crimson Pro',serif;font-size:12px;color:rgba(255,255,255,.3);}
+.kpi-trend{font-family:'Crimson Pro',serif;font-size:12px;margin-top:10px;}
+.kpi-trend.up{color:var(--green-light);}
+.kpi-trend.down{color:#FF8090;}
+
+/* TABLES */
+.table-card{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06);border-radius:8px;overflow:hidden;margin-bottom:22px;}
+.table-header{padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.th-title{font-family:'Cinzel',serif;font-size:13px;font-weight:700;color:#fff;}
+.th-actions{display:flex;gap:8px;}
+.th-search{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:4px;padding:6px 12px;color:#fff;font-family:'Cormorant Garamond',serif;font-size:14px;outline:none;width:200px;}
+.th-search::placeholder{color:rgba(255,255,255,.25);}
+.th-btn{font-family:'Cinzel',serif;font-size:10px;font-weight:700;letter-spacing:1px;padding:6px 14px;border-radius:3px;cursor:pointer;border:none;background:rgba(201,152,43,.15);color:var(--gold-light);border:1px solid rgba(201,152,43,.25);transition:all .2s;}
+.th-btn:hover{background:rgba(201,152,43,.25);}
+.th-btn.primary{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--ink);border:none;}
+table{width:100%;border-collapse:collapse;}
+thead tr{background:rgba(255,255,255,.03);}
+thead th{font-family:'Cinzel',serif;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);padding:11px 18px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06);}
+tbody tr{border-bottom:1px solid rgba(255,255,255,.04);transition:background .15s;cursor:pointer;}
+tbody tr:hover{background:rgba(255,255,255,.03);}
+tbody tr:last-child{border-bottom:none;}
+tbody td{font-family:'Cormorant Garamond',serif;font-size:15px;color:rgba(255,255,255,.75);padding:12px 18px;vertical-align:middle;}
+.td-name{font-family:'Cinzel',serif;font-size:13px;color:#fff;font-weight:700;}
+.td-sub{font-family:'Crimson Pro',serif;font-size:11px;color:rgba(255,255,255,.35);margin-top:1px;}
+.badge-status{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:3px 10px;border-radius:20px;display:inline-flex;align-items:center;gap:5px;}
+.bs-active{background:rgba(26,106,58,.25);color:#5ADF90;border:1px solid rgba(26,106,58,.4);}
+.bs-pending{background:rgba(201,152,43,.15);color:var(--gold-light);border:1px solid rgba(201,152,43,.3);}
+.bs-complete{background:rgba(90,175,255,.12);color:#90CFFF;border:1px solid rgba(90,175,255,.25);}
+.bs-overdue{background:rgba(139,26,42,.2);color:#FF8090;border:1px solid rgba(139,26,42,.4);}
+.prog-cell{display:flex;align-items:center;gap:10px;}
+.prog-bar{flex:1;height:4px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden;}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--gold-dark),var(--gold-light));border-radius:2px;}
+.prog-pct{font-family:'Cinzel',serif;font-size:11px;color:var(--gold);width:32px;}
+.action-btns{display:flex;gap:6px;}
+.act-btn{font-family:'Cinzel',serif;font-size:9px;font-weight:700;letter-spacing:1px;padding:5px 10px;border-radius:3px;cursor:pointer;border:none;transition:all .15s;}
+.act-view{background:rgba(90,175,255,.12);color:#90CFFF;border:1px solid rgba(90,175,255,.2);}
+.act-email{background:rgba(201,152,43,.12);color:var(--gold-light);border:1px solid rgba(201,152,43,.2);}
+.act-del{background:rgba(139,26,42,.15);color:#FF8090;border:1px solid rgba(139,26,42,.25);}
+
+/* TWO COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:22px;}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:22px;}
+
+/* CHART BOX */
+.chart-box{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06);border-radius:8px;padding:20px;}
+.cb-title{font-family:'Cinzel',serif;font-size:13px;font-weight:700;color:#fff;margin-bottom:16px;}
+.bar-chart{display:flex;align-items:flex-end;gap:8px;height:120px;}
+.bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.bar{width:100%;border-radius:3px 3px 0 0;transition:height .3s;cursor:pointer;position:relative;}
+.bar:hover::after{content:attr(data-val);position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-family:'Cinzel',serif;font-size:10px;color:var(--gold-light);white-space:nowrap;}
+.bar-label{font-family:'Crimson Pro',serif;font-size:10px;color:rgba(255,255,255,.3);}
+.donut-wrap{display:flex;align-items:center;gap:20px;}
+.donut{position:relative;width:100px;height:100px;flex-shrink:0;}
+.donut svg{transform:rotate(-90deg);}
+.donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+.donut-val{font-family:'Cinzel',serif;font-size:18px;font-weight:900;color:#fff;}
+.donut-lbl{font-family:'Crimson Pro',serif;font-size:10px;color:rgba(255,255,255,.4);}
+.legend-list{flex:1;}
+.legend-item{display:flex;align-items:center;gap:8px;margin-bottom:7px;}
+.leg-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
+.leg-name{font-family:'Cormorant Garamond',serif;font-size:14.5px;color:rgba(255,255,255,.65);flex:1;}
+.leg-val{font-family:'Cinzel',serif;font-size:12px;color:#fff;}
+
+/* FORM MODAL-STYLE */
+.panel-card{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06);border-radius:8px;padding:20px;margin-bottom:18px;}
+.pc-title{font-family:'Cinzel',serif;font-size:13px;font-weight:700;color:#fff;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.06);}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
+.fg{display:flex;flex-direction:column;gap:5px;}
+.fg label{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(201,152,43,.7);}
+.fg input,.fg select,.fg textarea{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:4px;padding:9px 12px;color:#fff;font-family:'Cormorant Garamond',serif;font-size:15px;outline:none;transition:border-color .2s;}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--gold);}
+.fg select option{background:#0D1B3E;}
+.submit-btn{font-family:'Cinzel',serif;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--ink);padding:11px 28px;border-radius:4px;border:none;cursor:pointer;transition:all .2s;}
+.submit-btn:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(201,152,43,.35);}
+
+/* ACTIVITY LOG */
+.log-item{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.04);}
+.log-item:last-child{border-bottom:none;}
+.log-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:6px;}
+.log-text{font-family:'Cormorant Garamond',serif;font-size:15px;color:rgba(255,255,255,.65);line-height:1.5;}
+.log-time{font-family:'Crimson Pro',serif;font-size:11px;color:rgba(255,255,255,.25);margin-top:2px;}
+
+/* PAYMENT TABLE */
+.pay-amount{font-family:'Cinzel',serif;font-size:13px;font-weight:700;}
+.pay-green{color:var(--green-light);}
+.pay-gold{color:var(--gold-light);}
+.pay-method{font-family:'Crimson Pro',serif;font-size:12px;color:rgba(255,255,255,.4);letter-spacing:1px;}
+
+/* ALERT */
+.alert{display:flex;align-items:flex-start;gap:12px;background:rgba(139,26,42,.12);border:1px solid rgba(139,26,42,.3);border-radius:6px;padding:14px 18px;margin-bottom:16px;}
+.alert-icon{font-size:16px;flex-shrink:0;margin-top:1px;}
+.alert-text{font-family:'Cormorant Garamond',serif;font-size:15px;color:rgba(255,255,255,.7);line-height:1.5;}
+.alert-text strong{font-family:'Cinzel',serif;font-size:13px;color:#fff;display:block;margin-bottom:2px;}
+.alert.info{background:rgba(90,175,255,.08);border-color:rgba(90,175,255,.2);}
+.alert.success{background:rgba(26,106,58,.12);border-color:rgba(26,106,58,.3);}
+
+@media(max-width:1100px){
+  .kpi-grid{grid-template-columns:repeat(2,1fr);}
+  .three-col{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .sidebar{transform:translateX(-100%);}
+  .main{margin-left:0;}
+  .two-col{grid-template-columns:1fr;}
+  .kpi-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sb-logo">
+    <img src="data:image/png;base64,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" alt="BKS">
+    <div>
+      <div class="sb-title">BKS Admin</div>
+      <div class="sb-sub">Seminary Management</div>
+    </div>
+  </div>
+
+  <div class="admin-badge">
+    <div class="ab-avatar">JB</div>
+    <div>
+      <div class="ab-name">James Boyon</div>
+      <div class="ab-role">Seminary Director</div>
+    </div>
+  </div>
+
+  <nav class="sb-nav">
+    <div class="sb-sec">Overview</div>
+    <button class="sb-item active" onclick="showAdmin('dashboard')">
+      <span class="sb-icon">🏠</span> Dashboard
+    </button>
+    <button class="sb-item" onclick="showAdmin('analytics')">
+      <span class="sb-icon">📊</span> Analytics
+    </button>
+
+    <div class="sb-sec">Students</div>
+    <button class="sb-item" onclick="showAdmin('students')">
+      <span class="sb-icon">👥</span> All Students
+      <span class="sb-count" style="background:rgba(201,152,43,.2);color:var(--gold-light);">47</span>
+    </button>
+    <button class="sb-item" onclick="showAdmin('applications')">
+      <span class="sb-icon">📋</span> Applications
+      <span class="sb-count" style="background:rgba(139,26,42,.3);color:#FF8090;">8</span>
+    </button>
+    <button class="sb-item" onclick="showAdmin('workbooks')">
+      <span class="sb-icon">📝</span> Workbook Reviews
+      <span class="sb-count" style="background:rgba(201,152,43,.2);color:var(--gold-light);">12</span>
+    </button>
+    <button class="sb-item" onclick="showAdmin('graduates')">
+      <span class="sb-icon">🎓</span> Graduates
+      <span class="sb-count" style="background:rgba(26,106,58,.25);color:#5ADF90;">6</span>
+    </button>
+
+    <div class="sb-sec">Finance</div>
+    <button class="sb-item" onclick="showAdmin('payments')">
+      <span class="sb-icon">💰</span> Payments
+    </button>
+    <button class="sb-item" onclick="showAdmin('invoices')">
+      <span class="sb-icon">🧾</span> Invoices
+    </button>
+    <button class="sb-item" onclick="showAdmin('scholarships')">
+      <span class="sb-icon">🎁</span> Scholarships
+    </button>
+
+    <div class="sb-sec">Curriculum</div>
+    <button class="sb-item" onclick="showAdmin('courses')">
+      <span class="sb-icon">📚</span> Courses
+    </button>
+    <button class="sb-item" onclick="showAdmin('certificates')">
+      <span class="sb-icon">🏅</span> Certificates
+    </button>
+    <button class="sb-item" onclick="showAdmin('graduation')">
+      <span class="sb-icon">👑</span> Graduation Event
+    </button>
+
+    <div class="sb-sec">Communications</div>
+    <button class="sb-item" onclick="showAdmin('messages')">
+      <span class="sb-icon">💬</span> Messages
+      <span class="sb-count" style="background:rgba(139,26,42,.3);color:#FF8090;">3</span>
+    </button>
+    <button class="sb-item" onclick="showAdmin('announcements')">
+      <span class="sb-icon">📣</span> Announcements
+    </button>
+    <button class="sb-item" onclick="showAdmin('email')">
+      <span class="sb-icon">✉️</span> Email Campaigns
+    </button>
+
+    <div class="sb-sec">Portal</div>
+    <button class="sb-item" onclick="window.open('boyon_seminary_portal.html','_blank')">
+      <span class="sb-icon">🌐</span> Public Portal ↗
+    </button>
+    <button class="sb-item" onclick="window.open('student_dashboard.html','_blank')">
+      <span class="sb-icon">🎓</span> Student View ↗
+    </button>
+  </nav>
+
+  <div class="sb-bottom">
+    <div class="sb-version">Boyon Kingdom Seminary · Admin v1.0</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+  <div class="topbar">
+    <div class="tb-left">
+      <div class="tb-page" id="adminPageTitle">Dashboard</div>
+      <div class="tb-breadcrumb" id="adminBreadcrumb">Admin / Overview</div>
+    </div>
+    <div class="tb-right">
+      <span style="font-family:'Crimson Pro',serif;font-size:12px;color:rgba(255,255,255,.35);letter-spacing:1px;">Last sync: just now</span>
+      <button class="tb-btn ghost" onclick="alert('Exporting data...')">Export CSV</button>
+      <button class="tb-btn gold" onclick="showAdmin('applications')">Review Applications (8)</button>
+    </div>
+  </div>
+
+  <!-- ════════════════════ DASHBOARD ════════════════════ -->
+  <div id="admin-dashboard" class="content">
+
+    <div class="alert info">
+      <div class="alert-icon">ℹ️</div>
+      <div class="alert-text"><strong>8 New Applications Pending Review</strong>Applications from Sénégal (4), Côte d'Ivoire (2), Togo (1), and Cameroun (1) are awaiting your review and response. Oldest application: 3 days.</div>
+    </div>
+
+    <!-- KPIs -->
+    <div class="kpi-grid">
+      <div class="kpi k-gold">
+        <div class="kpi-label">Total Students</div>
+        <div class="kpi-value">47</div>
+        <div class="kpi-sub">Full Seminary: 28 · Tracks: 14 · Individual: 5</div>
+        <div class="kpi-trend up">↑ +6 this month</div>
+      </div>
+      <div class="kpi k-green">
+        <div class="kpi-label">Total Revenue</div>
+        <div class="kpi-value">€18,450</div>
+        <div class="kpi-sub">This academic year</div>
+        <div class="kpi-trend up">↑ +€3,200 this month</div>
+      </div>
+      <div class="kpi k-blue">
+        <div class="kpi-label">Completion Rate</div>
+        <div class="kpi-value">73%</div>
+        <div class="kpi-sub">Students on track</div>
+        <div class="kpi-trend up">↑ +5% vs last cohort</div>
+      </div>
+      <div class="kpi k-crimson">
+        <div class="kpi-label">Pending Workbooks</div>
+        <div class="kpi-value">12</div>
+        <div class="kpi-sub">Awaiting faculty review</div>
+        <div class="kpi-trend down">↑ +4 since last week</div>
+      </div>
+    </div>
+
+    <!-- Charts Row -->
+    <div class="two-col">
+      <div class="chart-box">
+        <div class="cb-title">Monthly Enrolments — 2025</div>
+        <div class="bar-chart">
+          <div class="bar-col"><div class="bar" style="height:30%;background:linear-gradient(to top,var(--gold-dark),var(--gold-light));" data-val="3"></div><div class="bar-label">Jan</div></div>
+          <div class="bar-col"><div class="bar" style="height:40%;background:linear-gradient(to top,var(--gold-dark),var(--gold-light));" data-val="4"></div><div class="bar-label">Feb</div></div>
+          <div class="bar-col"><div class="bar" style="height:55%;background:linear-gradient(to top,var(--gold-dark),var(--gold-light));" data-val="6"></div><div class="bar-label">Mar</div></div>
+          <div class="bar-col"><div class="bar" style="height:45%;background:linear-gradient(to top,var(--gold-dark),var(--gold-light));" data-val="5"></div><div class="bar-label">Apr</div></div>
+          <div class="bar-col"><div class="bar" style="height:70%;background:linear-gradient(to top,var(--gold-dark),var(--gold-light));" data-val="8"></div><div class="bar-label">May</div></div>
+          <div class="bar-col"><div class="bar" style="height:60%;background:linear-gradient(to top,var(--gold-dark),var(--gold-light));" data-val="7"></div><div class="bar-label">Jun</div></div>
+          <div class="bar-col"><div class="bar" style="height:80%;background:linear-gradient(to top,var(--gold-dark),var(--gold-light));" data-val="9"></div><div class="bar-label">Jul</div></div>
+          <div class="bar-col"><div class="bar" style="height:100%;background:linear-gradient(to top,var(--gold-dark),#FFE090);" data-val="↑11"></div><div class="bar-label">Aug</div></div>
+        </div>
+      </div>
+      <div class="chart-box">
+        <div class="cb-title">Enrolment by Package</div>
+        <div class="donut-wrap">
+          <div class="donut">
+            <svg width="100" height="100" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="16"/>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="var(--gold-light)" stroke-width="16" stroke-dasharray="150 251" stroke-linecap="round"/>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="var(--green-light)" stroke-width="16" stroke-dasharray="65 251" stroke-dashoffset="-150" stroke-linecap="round"/>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="#5AAFFF" stroke-width="16" stroke-dasharray="36 251" stroke-dashoffset="-215" stroke-linecap="round"/>
+            </svg>
+            <div class="donut-center"><div class="donut-val">47</div><div class="donut-lbl">students</div></div>
+          </div>
+          <div class="legend-list">
+            <div class="legend-item"><div class="leg-dot" style="background:var(--gold-light);"></div><div class="leg-name">Full Seminary</div><div class="leg-val">28</div></div>
+            <div class="legend-item"><div class="leg-dot" style="background:var(--green-light);"></div><div class="leg-name">Ministry Track</div><div class="leg-val">11</div></div>
+            <div class="legend-item"><div class="leg-dot" style="background:#5AAFFF;"></div><div class="leg-name">Foundation Track</div><div class="leg-val">5</div></div>
+            <div class="legend-item"><div class="leg-dot" style="background:rgba(255,255,255,.3);"></div><div class="leg-name">Individual Courses</div><div class="leg-val">3</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Students + Activity -->
+    <div class="two-col">
+      <div>
+        <div class="sec-title">Recent Enrolments <span class="sec-action" onclick="showAdmin('students')">View All →</span></div>
+        <div class="table-card">
+          <table>
+            <thead><tr>
+              <th>Student</th><th>Package</th><th>Progress</th><th>Status</th>
+            </tr></thead>
+            <tbody>
+              <tr onclick="showAdmin('students')">
+                <td><div class="td-name">Marie-Claire Kouassi</div><div class="td-sub">Abidjan, Côte d'Ivoire · 3 days ago</div></td>
+                <td>Full Seminary</td>
+                <td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:8%"></div></div><div class="prog-pct">8%</div></div></td>
+                <td><span class="badge-status bs-active">Active</span></td>
+              </tr>
+              <tr onclick="showAdmin('students')">
+                <td><div class="td-name">Emmanuel Kofi</div><div class="td-sub">Lomé, Togo · 1 week ago</div></td>
+                <td>Ministry Track</td>
+                <td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:15%"></div></div><div class="prog-pct">15%</div></div></td>
+                <td><span class="badge-status bs-active">Active</span></td>
+              </tr>
+              <tr onclick="showAdmin('students')">
+                <td><div class="td-name">Fatou Diallo</div><div class="td-sub">Dakar, Sénégal · 2 weeks ago</div></td>
+                <td>Full Seminary</td>
+                <td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:22%"></div></div><div class="prog-pct">22%</div></div></td>
+                <td><span class="badge-status bs-active">Active</span></td>
+              </tr>
+              <tr onclick="showAdmin('students')">
+                <td><div class="td-name">Pierre Ndiaye</div><div class="td-sub">Dakar, Sénégal · 3 weeks ago</div></td>
+                <td>Foundation Track</td>
+                <td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:55%"></div></div><div class="prog-pct">55%</div></div></td>
+                <td><span class="badge-status bs-active">Active</span></td>
+              </tr>
+              <tr onclick="showAdmin('students')">
+                <td><div class="td-name">Anastasie Mbeki</div><div class="td-sub">Yaoundé, Cameroun · 1 month ago</div></td>
+                <td>Full Seminary</td>
+                <td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:5%"></div></div><div class="prog-pct">5%</div></div></td>
+                <td><span class="badge-status bs-pending">Behind</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-title">System Activity</div>
+        <div class="panel-card" style="padding:16px;">
+          <div class="log-item">
+            <div class="log-dot" style="background:var(--green-light);"></div>
+            <div><div class="log-text">New application received — Jean-Baptiste Okonkwo, Lagos (Full Seminary)</div><div class="log-time">15 minutes ago</div></div>
+          </div>
+          <div class="log-item">
+            <div class="log-dot" style="background:var(--gold);"></div>
+            <div><div class="log-text">Payment confirmed — Emmanuel Kofi, €320 (Ministry Track)</div><div class="log-time">2 hours ago</div></div>
+          </div>
+          <div class="log-item">
+            <div class="log-dot" style="background:#5AAFFF;"></div>
+            <div><div class="log-text">Workbook submitted — Fatou Diallo, Unit 3.2 awaiting review</div><div class="log-time">5 hours ago</div></div>
+          </div>
+          <div class="log-item">
+            <div class="log-dot" style="background:var(--gold);"></div>
+            <div><div class="log-text">Certificate issued — Pierre Ndiaye, Course 01 Complete</div><div class="log-time">Yesterday</div></div>
+          </div>
+          <div class="log-item">
+            <div class="log-dot" style="background:rgba(255,255,255,.3);"></div>
+            <div><div class="log-text">Scholarship application — Amara Traoré, Bamako (pending review)</div><div class="log-time">2 days ago</div></div>
+          </div>
+          <div class="log-item">
+            <div class="log-dot" style="background:var(--green-light);"></div>
+            <div><div class="log-text">Course 02 completed — Marcelline Ako, Douala — excellent workbooks</div><div class="log-time">3 days ago</div></div>
+          </div>
+        </div>
+
+        <div class="sec-title" style="margin-top:16px;">Revenue This Month</div>
+        <div class="three-col" style="margin-bottom:0;">
+          <div class="kpi k-gold" style="padding:14px;"><div class="kpi-label" style="font-size:10px;">Full Seminary</div><div class="kpi-value" style="font-size:22px;">€2,750</div><div class="kpi-sub" style="font-size:11px;">5 × €550</div></div>
+          <div class="kpi k-green" style="padding:14px;"><div class="kpi-label" style="font-size:10px;">Tracks</div><div class="kpi-value" style="font-size:22px;">€320</div><div class="kpi-sub" style="font-size:11px;">1 × €320</div></div>
+          <div class="kpi k-blue" style="padding:14px;"><div class="kpi-label" style="font-size:10px;">Individual</div><div class="kpi-value" style="font-size:22px;">€150</div><div class="kpi-sub" style="font-size:11px;">2 × €75</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════ STUDENTS ════════════════════ -->
+  <div id="admin-students" class="content" style="display:none;">
+    <div class="sec-title">All Students (47)</div>
+    <div class="table-card">
+      <div class="table-header">
+        <div class="th-title">Student Registry</div>
+        <div class="th-actions">
+          <input type="text" class="th-search" placeholder="Search students...">
+          <button class="th-btn" onclick="alert('Filter options...')">Filter</button>
+          <button class="th-btn primary" onclick="showAdmin('applications')">+ New Enrolment</button>
+        </div>
+      </div>
+      <table>
+        <thead><tr>
+          <th>Student</th><th>Package</th><th>Country</th><th>Enrolled</th><th>Progress</th><th>Payment</th><th>Status</th><th>Actions</th>
+        </tr></thead>
+        <tbody>
+          <tr><td><div class="td-name">James Boyon</div><div class="td-sub">james.boyon@example.com</div></td><td>Full Seminary</td><td>🇸🇳 Sénégal</td><td>Jun 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:22%"></div></div><div class="prog-pct">22%</div></div></td><td><span class="pay-amount pay-green">Paid</span><div class="pay-method">Bank Transfer</div></td><td><span class="badge-status bs-active">Active</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+          <tr><td><div class="td-name">Fatou Diallo</div><div class="td-sub">f.diallo@example.com</div></td><td>Full Seminary</td><td>🇸🇳 Sénégal</td><td>Jun 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:22%"></div></div><div class="prog-pct">22%</div></div></td><td><span class="pay-amount pay-green">Paid</span><div class="pay-method">Orange Money</div></td><td><span class="badge-status bs-active">Active</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+          <tr><td><div class="td-name">Pierre Ndiaye</div><div class="td-sub">p.ndiaye@example.com</div></td><td>Foundation Track</td><td>🇸🇳 Sénégal</td><td>May 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:55%"></div></div><div class="prog-pct">55%</div></div></td><td><span class="pay-amount pay-green">Paid</span><div class="pay-method">Wave</div></td><td><span class="badge-status bs-active">Active</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+          <tr><td><div class="td-name">Marie-Claire Kouassi</div><div class="td-sub">mc.kouassi@example.com</div></td><td>Full Seminary</td><td>🇨🇮 Côte d'Ivoire</td><td>Jun 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:8%"></div></div><div class="prog-pct">8%</div></div></td><td><span class="pay-amount pay-green">Paid</span><div class="pay-method">PayPal</div></td><td><span class="badge-status bs-active">Active</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+          <tr><td><div class="td-name">Emmanuel Kofi</div><div class="td-sub">e.kofi@example.com</div></td><td>Ministry Track</td><td>🇹🇬 Togo</td><td>Jun 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:15%"></div></div><div class="prog-pct">15%</div></div></td><td><span class="pay-amount pay-green">Paid</span><div class="pay-method">Bank Transfer</div></td><td><span class="badge-status bs-active">Active</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+          <tr><td><div class="td-name">Anastasie Mbeki</div><div class="td-sub">a.mbeki@example.com</div></td><td>Full Seminary</td><td>🇨🇲 Cameroun</td><td>May 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:5%"></div></div><div class="prog-pct">5%</div></div></td><td><span class="pay-amount pay-gold">Instalment 2</span><div class="pay-method">Due Aug 15</div></td><td><span class="badge-status bs-pending">Behind</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+          <tr><td><div class="td-name">Marcelline Ako</div><div class="td-sub">m.ako@example.com</div></td><td>Full Seminary</td><td>🇨🇲 Cameroun</td><td>Apr 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:38%"></div></div><div class="prog-pct">38%</div></div></td><td><span class="pay-amount pay-green">Paid</span><div class="pay-method">Bank Transfer</div></td><td><span class="badge-status bs-active">Active</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+          <tr><td><div class="td-name">David Osei</div><div class="td-sub">d.osei@example.com</div></td><td>Individual × 3</td><td>🇬🇭 Ghana</td><td>Mar 2025</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:80%"></div></div><div class="prog-pct">80%</div></div></td><td><span class="pay-amount pay-green">Paid</span><div class="pay-method">PayPal</div></td><td><span class="badge-status bs-complete">Near Complete</span></td><td><div class="action-btns"><button class="act-btn act-view">View</button><button class="act-btn act-email">Email</button></div></td></tr>
+        </tbody>
+      </table>
+      <div style="padding:12px 18px;font-family:'Crimson Pro',serif;font-size:12px;color:rgba(255,255,255,.3);border-top:1px solid rgba(255,255,255,.06);">Showing 8 of 47 students · Page 1 of 6</div>
+    </div>
+  </div>
+
+  <!-- ════════════════════ APPLICATIONS ════════════════════ -->
+  <div id="admin-applications" class="content" style="display:none;">
+    <div class="alert">
+      <div class="alert-icon">📋</div>
+      <div class="alert-text"><strong>8 Pending Applications</strong>Review and respond to each application. Accepted students receive login credentials and course access within 24 hours of payment confirmation.</div>
+    </div>
+    <div class="sec-title">Pending Applications (8)</div>
+    <div class="table-card">
+      <div class="table-header">
+        <div class="th-title">New Applications</div>
+        <div class="th-actions">
+          <button class="th-btn primary" onclick="alert('Sending bulk acknowledgement emails...')">Send Acknowledgements</button>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>Applicant</th><th>Package Requested</th><th>Country</th><th>Applied</th><th>Language</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td><div class="td-name">Jean-Baptiste Okonkwo</div><div class="td-sub">jb.okonkwo@email.com · +234 XXX XXX</div></td><td>Full Seminary · €550</td><td>🇳🇬 Nigeria</td><td>15 min ago</td><td>English</td><td><div class="action-btns"><button class="act-btn act-view" onclick="alert('Viewing full application...')">Review</button><button class="act-btn" style="background:rgba(26,106,58,.2);color:#5ADF90;border:1px solid rgba(26,106,58,.35);" onclick="alert('Application approved! Sending welcome email and payment instructions...')">Accept</button><button class="act-btn act-del" onclick="alert('Declining application...')">Decline</button></div></td></tr>
+          <tr><td><div class="td-name">Cécile Ngo Biyong</div><div class="td-sub">cecile.ngo@email.com · Douala</div></td><td>Foundation Track · €190</td><td>🇨🇲 Cameroun</td><td>4 hrs ago</td><td>Français</td><td><div class="action-btns"><button class="act-btn act-view" onclick="alert('Viewing full application...')">Review</button><button class="act-btn" style="background:rgba(26,106,58,.2);color:#5ADF90;border:1px solid rgba(26,106,58,.35);" onclick="alert('Application approved!')">Accept</button><button class="act-btn act-del">Decline</button></div></td></tr>
+          <tr><td><div class="td-name">Amara Traoré</div><div class="td-sub">a.traore@email.com · Bamako</div></td><td>Full Seminary · Scholarship request</td><td>🇲🇱 Mali</td><td>1 day ago</td><td>Français</td><td><div class="action-btns"><button class="act-btn act-view" onclick="alert('Viewing scholarship application...')">Review</button><button class="act-btn act-email" onclick="alert('Requesting more info...')">Query</button><button class="act-btn" style="background:rgba(201,152,43,.15);color:var(--gold-light);border:1px solid rgba(201,152,43,.3);" onclick="alert('Forwarding to scholarship committee...')">Scholarship</button></div></td></tr>
+          <tr><td><div class="td-name">Théophile Manga</div><div class="td-sub">t.manga@email.com · Libreville</div></td><td>Ministry Track · €320</td><td>🇬🇦 Gabon</td><td>2 days ago</td><td>Français</td><td><div class="action-btns"><button class="act-btn act-view">Review</button><button class="act-btn" style="background:rgba(26,106,58,.2);color:#5ADF90;border:1px solid rgba(26,106,58,.35);" onclick="alert('Application approved!')">Accept</button><button class="act-btn act-del">Decline</button></div></td></tr>
+          <tr><td><div class="td-name">Grace Asante</div><div class="td-sub">g.asante@email.com · Accra</div></td><td>Full Seminary · €550</td><td>🇬🇭 Ghana</td><td>2 days ago</td><td>English</td><td><div class="action-btns"><button class="act-btn act-view">Review</button><button class="act-btn" style="background:rgba(26,106,58,.2);color:#5ADF90;border:1px solid rgba(26,106,58,.35);" onclick="alert('Application approved!')">Accept</button><button class="act-btn act-del">Decline</button></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ════════════════════ WORKBOOKS ════════════════════ -->
+  <div id="admin-workbooks" class="content" style="display:none;">
+    <div class="alert info">
+      <div class="alert-icon">📝</div>
+      <div class="alert-text"><strong>12 Workbooks Awaiting Faculty Review</strong>Students receive feedback within 5–7 days of submission. Currently the oldest submission is 4 days old — within target.</div>
+    </div>
+    <div class="sec-title">Workbooks Pending Review (12)</div>
+    <div class="table-card">
+      <div class="table-header">
+        <div class="th-title">Workbook Queue</div>
+        <div class="th-actions">
+          <button class="th-btn primary" onclick="alert('Opening batch review interface...')">Batch Review</button>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>Student</th><th>Course / Unit</th><th>Submitted</th><th>Priority</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td><div class="td-name">Fatou Diallo</div></td><td>C03 · Unit 3 — Spirit Baptism</td><td>5 hours ago</td><td><span class="badge-status bs-active">Normal</span></td><td><div class="action-btns"><button class="act-btn act-view" onclick="alert('Opening workbook for review...')">Review & Mark</button></div></td></tr>
+          <tr><td><div class="td-name">Marcelline Ako</div></td><td>C02 · Unit 4 — Atonement Models</td><td>1 day ago</td><td><span class="badge-status bs-active">Normal</span></td><td><div class="action-btns"><button class="act-btn act-view" onclick="alert('Opening workbook for review...')">Review & Mark</button></div></td></tr>
+          <tr><td><div class="td-name">Emmanuel Kofi</div></td><td>C04 · Unit 1 — Apostolic Church</td><td>2 days ago</td><td><span class="badge-status bs-active">Normal</span></td><td><div class="action-btns"><button class="act-btn act-view" onclick="alert('Opening workbook for review...')">Review & Mark</button></div></td></tr>
+          <tr><td><div class="td-name">David Osei</div></td><td>C09 · Unit 4 — Marriage Theology</td><td>4 days ago</td><td><span class="badge-status bs-pending">Overdue Soon</span></td><td><div class="action-btns"><button class="act-btn act-view" onclick="alert('Opening workbook for review...')">Review & Mark</button></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sec-title" style="margin-top:20px;">Recently Reviewed</div>
+    <div class="table-card">
+      <table>
+        <thead><tr><th>Student</th><th>Course / Unit</th><th>Reviewed</th><th>Score</th><th>Reviewer</th></tr></thead>
+        <tbody>
+          <tr><td><div class="td-name">James Boyon</div></td><td>C03 · Unit 2</td><td>4 days ago</td><td><span style="font-family:'Cinzel',serif;font-size:13px;color:var(--green-light);">Excellent</span></td><td>Faculty</td></tr>
+          <tr><td><div class="td-name">Pierre Ndiaye</div></td><td>C01 · Unit 4</td><td>5 days ago</td><td><span style="font-family:'Cinzel',serif;font-size:13px;color:var(--gold-light);">Good</span></td><td>Faculty</td></tr>
+          <tr><td><div class="td-name">Marie-Claire Kouassi</div></td><td>C01 · Unit 1</td><td>1 week ago</td><td><span style="font-family:'Cinzel',serif;font-size:13px;color:var(--green-light);">Excellent</span></td><td>Faculty</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ════════════════════ PAYMENTS ════════════════════ -->
+  <div id="admin-payments" class="content" style="display:none;">
+    <div class="kpi-grid">
+      <div class="kpi k-gold"><div class="kpi-label">Total Collected</div><div class="kpi-value">€18,450</div><div class="kpi-sub">This academic year</div></div>
+      <div class="kpi k-green"><div class="kpi-label">This Month</div><div class="kpi-value">€3,220</div><div class="kpi-sub">Aug 2025</div></div>
+      <div class="kpi k-blue"><div class="kpi-label">Outstanding</div><div class="kpi-value">€1,040</div><div class="kpi-sub">3 instalments due</div></div>
+      <div class="kpi k-crimson"><div class="kpi-label">Scholarships Given</div><div class="kpi-value">€900</div><div class="kpi-sub">3 students supported</div></div>
+    </div>
+    <div class="sec-title">Recent Transactions</div>
+    <div class="table-card">
+      <div class="table-header">
+        <div class="th-title">Payment Ledger</div>
+        <div class="th-actions">
+          <button class="th-btn" onclick="alert('Exporting payment data to CSV...')">Export</button>
+          <button class="th-btn primary" onclick="alert('Recording new payment...')">+ Record Payment</button>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>Date</th><th>Student</th><th>Package</th><th>Amount</th><th>Method</th><th>Status</th><th>Receipt</th></tr></thead>
+        <tbody>
+          <tr><td style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.5);">Aug 14, 2025</td><td><div class="td-name">Emmanuel Kofi</div></td><td>Ministry Track</td><td><span class="pay-amount pay-green">€320</span></td><td><div class="pay-method">Bank Transfer</div></td><td><span class="badge-status bs-complete">Confirmed</span></td><td><button class="act-btn act-view" onclick="alert('Opening receipt...')">Receipt</button></td></tr>
+          <tr><td style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.5);">Aug 12, 2025</td><td><div class="td-name">Marie-Claire Kouassi</div></td><td>Full Seminary</td><td><span class="pay-amount pay-green">€550</span></td><td><div class="pay-method">PayPal</div></td><td><span class="badge-status bs-complete">Confirmed</span></td><td><button class="act-btn act-view" onclick="alert('Opening receipt...')">Receipt</button></td></tr>
+          <tr><td style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.5);">Aug 10, 2025</td><td><div class="td-name">Anastasie Mbeki</div></td><td>Full Seminary (Instalment 1)</td><td><span class="pay-amount pay-green">€190</span></td><td><div class="pay-method">Bank Transfer</div></td><td><span class="badge-status bs-complete">Confirmed</span></td><td><button class="act-btn act-view" onclick="alert('Opening receipt...')">Receipt</button></td></tr>
+          <tr style="background:rgba(201,152,43,.04);"><td style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.5);">Aug 15, 2025</td><td><div class="td-name">Anastasie Mbeki</div></td><td>Full Seminary (Instalment 2)</td><td><span class="pay-amount" style="color:var(--warn-light);">€190</span></td><td><div class="pay-method">Due today</div></td><td><span class="badge-status bs-pending">Due</span></td><td><button class="act-btn act-email" onclick="alert('Sending payment reminder...')">Remind</button></td></tr>
+          <tr><td style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.5);">Aug 5, 2025</td><td><div class="td-name">David Osei</div></td><td>Individual C01 + C02</td><td><span class="pay-amount pay-green">€150</span></td><td><div class="pay-method">PayPal</div></td><td><span class="badge-status bs-complete">Confirmed</span></td><td><button class="act-btn act-view" onclick="alert('Opening receipt...')">Receipt</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ════════════════════ GRADUATION ════════════════════ -->
+  <div id="admin-graduation" class="content" style="display:none;">
+    <div class="alert success">
+      <div class="alert-icon">👑</div>
+      <div class="alert-text"><strong>2025 Graduation & Ordination Ceremony — Planning in Progress</strong>Target date: December 2025 · Venue: Église CIEL Sénégal, Dakar · Projected graduates: 8–12 students</div>
+    </div>
+    <div class="two-col">
+      <div>
+        <div class="sec-title">Graduation Planning</div>
+        <div class="panel-card">
+          <div class="pc-title">Event Details</div>
+          <div class="form-row">
+            <div class="fg"><label>Event Date</label><input type="date" value="2025-12-06"></div>
+            <div class="fg"><label>Venue</label><input type="text" value="Église CIEL Sénégal, Dakar"></div>
+          </div>
+          <div class="form-row">
+            <div class="fg"><label>Time</label><input type="time" value="10:00"></div>
+            <div class="fg"><label>Expected Attendees</label><input type="number" value="150"></div>
+          </div>
+          <div class="fg" style="margin-bottom:14px;"><label>Theme / Charge Scripture</label><input type="text" value="Ephesians 4:11–12 — For the Equipping of the Saints"></div>
+          <div class="fg" style="margin-bottom:16px;"><label>Charge Preacher</label><input type="text" value="Rev. Dr. James Boyon — Boyon Kingdom Seminary"></div>
+          <button class="submit-btn" onclick="alert('Event details saved!')">Save Event Details</button>
+        </div>
+      </div>
+      <div>
+        <div class="sec-title">Graduation Candidates (6 confirmed)</div>
+        <div class="panel-card" style="padding:14px;">
+          <div class="log-item"><div class="log-dot" style="background:var(--green-light);"></div><div><div class="log-text" style="font-family:'Cinzel',serif;font-size:12px;">Grace Asante — Full Seminary — 94% complete</div><div class="log-time">Ordination: Evangelist</div></div></div>
+          <div class="log-item"><div class="log-dot" style="background:var(--green-light);"></div><div><div class="log-text" style="font-family:'Cinzel',serif;font-size:12px;">David Osei — 80% — Projected Dec</div><div class="log-time">Ordination: Teacher</div></div></div>
+          <div class="log-item"><div class="log-dot" style="background:var(--gold);"></div><div><div class="log-text" style="font-family:'Cinzel',serif;font-size:12px;">Pierre Ndiaye — 55% — On track</div><div class="log-time">Ordination: Pastor</div></div></div>
+          <div class="log-item"><div class="log-dot" style="background:var(--gold);"></div><div><div class="log-text" style="font-family:'Cinzel',serif;font-size:12px;">Marcelline Ako — 38% — Needs to accelerate</div><div class="log-time">Ordination: Prophet</div></div></div>
+          <div class="log-item"><div class="log-dot" style="background:rgba(255,255,255,.3);"></div><div><div class="log-text" style="font-family:'Cinzel',serif;font-size:12px;">Fatou Diallo — 22% — Unlikely Dec</div><div class="log-time">Targeting: June 2026</div></div></div>
+          <div class="log-item"><div class="log-dot" style="background:rgba(255,255,255,.3);"></div><div><div class="log-text" style="font-family:'Cinzel',serif;font-size:12px;">James Boyon — 22% — Director track</div><div class="log-time">Targeting: June 2026</div></div></div>
+        </div>
+        <div class="sec-title" style="margin-top:16px;">Ordination Documents</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:6px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;"><span style="font-family:'Cormorant Garamond',serif;font-size:15px;">Certificate of Ordination Template</span><button class="act-btn act-view" onclick="window.open('church_constitution_doctrinal_graduation.html','_blank')">Open →</button></div>
+          <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:6px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;"><span style="font-family:'Cormorant Garamond',serif;font-size:15px;">Graduation Programme Order of Service</span><button class="act-btn act-view" onclick="window.open('church_constitution_doctrinal_graduation.html','_blank')">Open →</button></div>
+          <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:6px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;"><span style="font-family:'Cormorant Garamond',serif;font-size:15px;">Minister's Covenant Declaration</span><button class="act-btn act-view" onclick="window.open('seminary_master_index.html','_blank')">Open →</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PLACEHOLDER VIEWS -->
+  <div id="admin-analytics" class="content" style="display:none;"><div class="welcome-banner" style="background:linear-gradient(135deg,rgba(13,27,62,.9),rgba(22,37,88,.6));border:1px solid rgba(201,152,43,.25);border-radius:12px;padding:28px;margin-bottom:24px;"><div class="wb-text"><h2 style="font-family:'Cinzel',serif;font-size:24px;font-weight:700;color:#fff;margin-bottom:6px;">Analytics <span style="color:var(--gold-light);">Dashboard</span></h2><p style="font-family:'Cormorant Garamond',serif;font-size:17px;color:rgba(255,255,255,.55);">Detailed analytics across student performance, revenue, geographic reach, and course completion rates. All metrics updated in real-time.</p></div></div><div class="kpi-grid"><div class="kpi k-gold"><div class="kpi-label">Avg Progress</div><div class="kpi-value">34%</div><div class="kpi-sub">Across all students</div></div><div class="kpi k-green"><div class="kpi-label">Completion Rate</div><div class="kpi-value">73%</div><div class="kpi-sub">On-track students</div></div><div class="kpi k-blue"><div class="kpi-label">Countries</div><div class="kpi-value">11</div><div class="kpi-sub">Across Africa</div></div><div class="kpi k-crimson"><div class="kpi-label">Avg Revenue/Student</div><div class="kpi-value">€392</div><div class="kpi-sub">This cohort</div></div></div></div>
+
+  <div id="admin-graduates" class="content" style="display:none;"><div class="sec-title">Seminary Graduates (6)</div><div class="table-card"><table><thead><tr><th>Graduate</th><th>Ordination Office</th><th>Graduated</th><th>Location</th><th>Certificate</th></tr></thead><tbody><tr><td><div class="td-name">Rev. Théodore Mensah</div></td><td>Apostle</td><td>Dec 2024</td><td>🇬🇭 Accra, Ghana</td><td><button class="act-btn act-view" onclick="alert('Opening certificate...')">View</button></td></tr><tr><td><div class="td-name">Rev. Chantal Bopda</div></td><td>Prophet</td><td>Dec 2024</td><td>🇨🇲 Douala, Cameroun</td><td><button class="act-btn act-view" onclick="alert('Opening certificate...')">View</button></td></tr><tr><td><div class="td-name">Rev. Samuel Ouédraogo</div></td><td>Evangelist</td><td>Jun 2024</td><td>🇧🇫 Ouagadougou, Burkina</td><td><button class="act-btn act-view" onclick="alert('Opening certificate...')">View</button></td></tr></tbody></table></div></div>
+
+  <div id="admin-messages" class="content" style="display:none;"><div class="alert"><div class="alert-icon">💬</div><div class="alert-text"><strong>3 Unread Messages</strong>Student inquiries awaiting response. Target response time: 48 hours.</div></div><div class="sec-title">Student Messages (3 unread)</div><div class="panel-card" style="padding:0;overflow:hidden;"><div style="padding:16px 18px;border-bottom:1px solid rgba(255,255,255,.06);display:flex;gap:14px;cursor:pointer;background:rgba(201,152,43,.04);"><div style="width:36px;height:36px;border-radius:50%;background:var(--navy-mid);display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-size:13px;color:var(--gold);flex-shrink:0;">EA</div><div><div style="font-family:'Cinzel',serif;font-size:13px;color:#fff;margin-bottom:2px;">Emmanuel Kofi — Workbook Question</div><div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:rgba(255,255,255,.55);">"I have a question about the Seven-Step Exegetical Method in Course 05..."</div><div style="font-family:'Crimson Pro',serif;font-size:11px;color:rgba(255,255,255,.3);margin-top:4px;">2 hours ago · Unread</div></div></div><div style="padding:16px 18px;border-bottom:1px solid rgba(255,255,255,.06);display:flex;gap:14px;cursor:pointer;background:rgba(201,152,43,.04);"><div style="width:36px;height:36px;border-radius:50%;background:var(--navy-mid);display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-size:13px;color:var(--gold);flex-shrink:0;">FD</div><div><div style="font-family:'Cinzel',serif;font-size:13px;color:#fff;margin-bottom:2px;">Fatou Diallo — Payment Receipt Request</div><div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:rgba(255,255,255,.55);">"Bonjour Pasteur, pourriez-vous m'envoyer mon reçu de paiement..."</div><div style="font-family:'Crimson Pro',serif;font-size:11px;color:rgba(255,255,255,.3);margin-top:4px;">Yesterday · Unread</div></div></div><div style="padding:16px 18px;display:flex;gap:14px;cursor:pointer;background:rgba(201,152,43,.04);"><div style="width:36px;height:36px;border-radius:50%;background:var(--navy-mid);display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-size:13px;color:var(--gold);flex-shrink:0;">AT</div><div><div style="font-family:'Cinzel',serif;font-size:13px;color:#fff;margin-bottom:2px;">Amara Traoré — Scholarship Follow-up</div><div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:rgba(255,255,255,.55);">"Je voulais savoir si ma demande de bourse a été examinée..."</div><div style="font-family:'Crimson Pro',serif;font-size:11px;color:rgba(255,255,255,.3);margin-top:4px;">3 days ago · Unread</div></div></div></div></div>
+
+  <div id="admin-courses" class="content" style="display:none;"><div class="sec-title">Course Management</div><div class="table-card"><table><thead><tr><th>Course</th><th>Enrolled Students</th><th>Avg Progress</th><th>Workbooks Pending</th><th>Actions</th></tr></thead><tbody><tr><td><div class="td-name">C01 — Prolegomena</div></td><td>47</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:78%"></div></div><div class="prog-pct">78%</div></div></td><td>0</td><td><button class="act-btn act-view" onclick="window.open('course_01_prolegomena_bibliology.html','_blank')">Open Course</button></td></tr><tr><td><div class="td-name">C02 — Theology Proper</div></td><td>38</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:62%"></div></div><div class="prog-pct">62%</div></div></td><td>2</td><td><button class="act-btn act-view" onclick="window.open('course_02_theology_christology.html','_blank')">Open Course</button></td></tr><tr><td><div class="td-name">C03 — Pneumatology</div></td><td>24</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:35%"></div></div><div class="prog-pct">35%</div></div></td><td>5</td><td><button class="act-btn act-view" onclick="window.open('course_03_pneumatology_soteriology.html','_blank')">Open Course</button></td></tr><tr><td><div class="td-name">C04 — Church History</div></td><td>12</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:20%"></div></div><div class="prog-pct">20%</div></div></td><td>3</td><td><button class="act-btn act-view" onclick="window.open('course_04_church_history_pentecostal.html','_blank')">Open Course</button></td></tr><tr><td><div class="td-name">C07/08 — Fivefold Ministry</div></td><td>8</td><td><div class="prog-cell"><div class="prog-bar"><div class="prog-fill" style="width:15%"></div></div><div class="prog-pct">15%</div></div></td><td>2</td><td><button class="act-btn act-view" onclick="window.open('course_07_08_fivefold_practical.html','_blank')">Open Course</button></td></tr></tbody></table></div></div>
+
+</main>
+
+<script>
+function showAdmin(name) {
+  document.querySelectorAll('[id^="admin-"]').forEach(v => v.style.display = 'none');
+  document.querySelectorAll('.sb-item').forEach(n => n.classList.remove('active'));
+  const el = document.getElementById('admin-' + name);
+  if(el) el.style.display = 'block';
+  const titles = {
+    dashboard:'Dashboard', students:'Students', applications:'Applications',
+    workbooks:'Workbook Reviews', graduates:'Graduates', payments:'Payments',
+    invoices:'Invoices', scholarships:'Scholarships', courses:'Courses',
+    certificates:'Certificates', graduation:'Graduation Event',
+    messages:'Messages', announcements:'Announcements', email:'Email Campaigns',
+    analytics:'Analytics'
+  };
+  document.getElementById('adminPageTitle').textContent = titles[name] || name;
+  document.getElementById('adminBreadcrumb').textContent = 'Admin / ' + (titles[name] || name);
+}
+</script>
+</body>
+</html>

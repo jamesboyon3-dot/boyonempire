@@ -1,0 +1,2628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fivefold Ministry Seminary — Complete Training Manual</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #B8860B;
+    --gold-light: #DAA520;
+    --gold-pale: #F5EDD0;
+    --crimson: #7B1520;
+    --navy: #1A2340;
+    --ink: #1C1C1E;
+    --parchment: #FAF6EE;
+    --warm-white: #FDFBF7;
+    --mid: #5A4A3A;
+    --rule: #C9A84C;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Crimson Pro', Georgia, serif;
+    background: var(--warm-white);
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.85;
+    counter-reset: chapter;
+  }
+
+  /* COVER PAGE */
+  .cover {
+    min-height: 100vh;
+    background: linear-gradient(160deg, var(--navy) 0%, #0D1526 50%, #1A2340 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 60px;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 40% at 50% 20%, rgba(184,134,11,0.15) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 80% 80%, rgba(123,21,32,0.2) 0%, transparent 60%);
+  }
+
+  .cover-seal {
+    width: 120px;
+    height: 120px;
+    border: 3px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 40px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-seal::before {
+    content: '✦';
+    font-size: 48px;
+    color: var(--gold-light);
+  }
+
+  .cover-rule {
+    width: 200px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 28px auto;
+  }
+
+  .cover-subtitle-top {
+    font-family: 'Crimson Pro', serif;
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    position: relative;
+    z-index: 1;
+    margin-bottom: 20px;
+  }
+
+  .cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 62px);
+    color: #FFFFFF;
+    font-weight: 900;
+    line-height: 1.15;
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+  }
+
+  .cover h1 em {
+    color: var(--gold-light);
+    font-style: italic;
+  }
+
+  .cover-volume {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--gold-pale);
+    font-style: italic;
+    margin-top: 10px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-desc {
+    font-family: 'Crimson Pro', serif;
+    font-size: 16px;
+    color: rgba(255,255,255,0.7);
+    max-width: 580px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    line-height: 1.7;
+  }
+
+  .cover-footer {
+    position: absolute;
+    bottom: 50px;
+    left: 0; right: 0;
+    text-align: center;
+    font-family: 'Crimson Pro', serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(184,134,11,0.7);
+    z-index: 1;
+  }
+
+  /* NAVIGATION / TOC */
+  .toc-page {
+    background: var(--parchment);
+    padding: 80px 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-bottom: 3px solid var(--gold);
+  }
+
+  .toc-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .toc-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 48px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .toc-part {
+    margin-bottom: 32px;
+  }
+
+  .toc-part-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--crimson);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  .toc-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 6px 0;
+    border-bottom: 1px dotted #C9A84C55;
+    font-family: 'Crimson Pro', serif;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  .toc-entry a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .toc-entry a:hover { color: var(--crimson); }
+
+  .toc-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    color: var(--gold);
+    min-width: 40px;
+  }
+
+  /* MAIN LAYOUT */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  /* PART DIVIDER */
+  .part-divider {
+    background: linear-gradient(135deg, var(--navy) 0%, #0D1526 100%);
+    padding: 100px 60px;
+    text-align: center;
+    page-break-before: always;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .part-divider::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 50% at 50% 50%, rgba(184,134,11,0.12) 0%, transparent 70%);
+  }
+
+  .part-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--gold);
+    position: relative;
+    z-index: 1;
+    margin-bottom: 16px;
+  }
+
+  .part-divider h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    color: white;
+    font-weight: 800;
+    position: relative;
+    z-index: 1;
+    line-height: 1.2;
+  }
+
+  .part-divider h2 em {
+    color: var(--gold-light);
+    font-style: italic;
+  }
+
+  .part-desc {
+    font-family: 'Crimson Pro', serif;
+    font-size: 17px;
+    color: rgba(255,255,255,0.65);
+    max-width: 560px;
+    margin: 20px auto 0;
+    position: relative;
+    z-index: 1;
+    line-height: 1.75;
+  }
+
+  /* CHAPTER */
+  .chapter {
+    padding: 80px 0;
+    border-bottom: 1px solid #E8DCC8;
+  }
+
+  .chapter-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    counter-increment: chapter;
+  }
+
+  .chapter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 3vw, 40px);
+    color: var(--navy);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .chapter-rule {
+    width: 60px;
+    height: 3px;
+    background: var(--crimson);
+    margin: 20px 0 32px;
+  }
+
+  /* SECTION */
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--crimson);
+    font-weight: 700;
+    margin: 40px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #E0CCA0;
+  }
+
+  h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: var(--navy);
+    font-weight: 700;
+    margin: 28px 0 10px;
+    font-style: italic;
+  }
+
+  h5 {
+    font-family: 'Crimson Pro', serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--mid);
+    font-weight: 600;
+    margin: 22px 0 8px;
+  }
+
+  p {
+    margin-bottom: 16px;
+    font-size: 17px;
+    color: #2C2416;
+    line-height: 1.9;
+  }
+
+  /* SCRIPTURE BLOCK */
+  .scripture {
+    background: var(--parchment);
+    border-left: 4px solid var(--gold);
+    padding: 24px 32px;
+    margin: 28px 0;
+    position: relative;
+    border-radius: 0 6px 6px 0;
+  }
+
+  .scripture::before {
+    content: '\201C';
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    color: var(--gold-light);
+    opacity: 0.3;
+    line-height: 1;
+  }
+
+  .scripture p {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 16px;
+    color: var(--navy);
+    font-style: italic;
+    line-height: 1.8;
+    margin: 0 0 6px;
+  }
+
+  .scripture cite {
+    font-family: 'Crimson Pro', serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-style: normal;
+    display: block;
+    margin-top: 8px;
+  }
+
+  /* CALL-OUT / KEY TRUTH */
+  .callout {
+    background: linear-gradient(135deg, var(--navy), #0D1526);
+    color: white;
+    padding: 32px 40px;
+    margin: 32px 0;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .callout::before {
+    content: '✦';
+    position: absolute;
+    right: 30px;
+    top: 20px;
+    font-size: 48px;
+    color: rgba(184,134,11,0.2);
+  }
+
+  .callout strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .callout p {
+    font-family: 'Crimson Pro', serif;
+    font-size: 19px;
+    color: white;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* WARNING / HERESY BOX */
+  .warning {
+    background: #FFF5F5;
+    border: 1px solid #E8AAAA;
+    border-left: 4px solid var(--crimson);
+    padding: 22px 28px;
+    margin: 28px 0;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .warning strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--crimson);
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .warning p { font-size: 15.5px; color: #5C2020; margin: 0; }
+
+  /* DEFINITION BOX */
+  .definition {
+    background: #F0F4FA;
+    border: 1px solid #C0CCE0;
+    padding: 20px 28px;
+    margin: 22px 0;
+    border-radius: 4px;
+  }
+
+  .definition strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--navy);
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .definition p { font-size: 15.5px; color: #2A3050; margin: 0; }
+
+  /* WORKBOOK SECTION */
+  .workbook {
+    background: linear-gradient(135deg, #FFFDF4, #FFF8E6);
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    padding: 36px 44px;
+    margin: 40px 0;
+  }
+
+  .workbook-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .workbook-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .workbook-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .workbook-subtitle {
+    font-family: 'Crimson Pro', serif;
+    font-size: 13px;
+    color: var(--mid);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .wb-question {
+    margin-bottom: 22px;
+  }
+
+  .wb-q-text {
+    font-family: 'Crimson Pro', serif;
+    font-size: 16px;
+    color: var(--navy);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .wb-lines {
+    border-bottom: 1px solid #C9A84C55;
+    min-height: 36px;
+    margin-bottom: 6px;
+  }
+
+  /* PRACTICAL GUIDE */
+  .practical-guide {
+    background: white;
+    border: 1px solid #D4C4A0;
+    border-top: 4px solid var(--navy);
+    border-radius: 0 0 6px 6px;
+    padding: 32px 40px;
+    margin: 32px 0;
+  }
+
+  .pg-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--navy);
+    margin-bottom: 16px;
+  }
+
+  .pg-steps {
+    list-style: none;
+    counter-reset: step;
+  }
+
+  .pg-steps li {
+    counter-increment: step;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+    font-family: 'Crimson Pro', serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+
+  .pg-steps li::before {
+    content: counter(step);
+    min-width: 30px;
+    height: 30px;
+    background: var(--navy);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* MINISTRY PROFILE CARD */
+  .ministry-card {
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 28px 0;
+  }
+
+  .mc-header {
+    background: var(--navy);
+    padding: 20px 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .mc-icon {
+    font-size: 30px;
+    width: 52px;
+    height: 52px;
+    background: rgba(184,134,11,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-light);
+    flex-shrink: 0;
+  }
+
+  .mc-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: white;
+    font-weight: 700;
+  }
+
+  .mc-ref {
+    font-family: 'Crimson Pro', serif;
+    font-size: 14px;
+    color: var(--gold-light);
+  }
+
+  .mc-body {
+    padding: 24px 28px;
+    background: var(--parchment);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .mc-section h5 {
+    margin-top: 0;
+    color: var(--crimson);
+  }
+
+  .mc-section ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .mc-section ul li {
+    font-family: 'Crimson Pro', serif;
+    font-size: 15.5px;
+    color: var(--ink);
+    padding: 4px 0;
+    border-bottom: 1px dotted #D4C4A055;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+  }
+
+  .mc-section ul li::before {
+    content: '◆';
+    color: var(--gold);
+    font-size: 8px;
+    margin-top: 7px;
+    flex-shrink: 0;
+  }
+
+  /* CREED / CONFESSION */
+  .creed-box {
+    background: var(--parchment);
+    border: 1px solid var(--rule);
+    padding: 36px 48px;
+    margin: 32px 0;
+    text-align: center;
+    position: relative;
+  }
+
+  .creed-box::before, .creed-box::after {
+    content: '— ✦ —';
+    display: block;
+    color: var(--gold);
+    font-size: 14px;
+    letter-spacing: 6px;
+    margin: 8px 0;
+  }
+
+  .creed-box p {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 15.5px;
+    font-style: italic;
+    color: var(--navy);
+    text-align: center;
+    line-height: 1.9;
+    max-width: 640px;
+    margin: 10px auto;
+  }
+
+  /* TABLE */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 28px 0;
+    font-family: 'Crimson Pro', serif;
+    font-size: 15.5px;
+  }
+
+  th {
+    background: var(--navy);
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 18px;
+    text-align: left;
+    font-weight: 600;
+  }
+
+  td {
+    padding: 12px 18px;
+    border-bottom: 1px solid #E8DCC8;
+    color: var(--ink);
+    vertical-align: top;
+    line-height: 1.65;
+  }
+
+  tr:nth-child(even) td { background: var(--parchment); }
+  tr:hover td { background: #F0E8D4; }
+
+  /* TIMELINE */
+  .timeline {
+    position: relative;
+    padding: 10px 0;
+    margin: 28px 0;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 18px;
+    top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), var(--crimson));
+  }
+
+  .timeline-item {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .tl-dot {
+    width: 36px;
+    height: 36px;
+    background: var(--navy);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+    z-index: 1;
+  }
+
+  .tl-content h5 {
+    margin: 0 0 4px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--navy);
+    text-transform: none;
+    letter-spacing: 0;
+    font-style: italic;
+    font-weight: 700;
+  }
+
+  .tl-year {
+    font-family: 'Crimson Pro', serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-bottom: 4px;
+    text-transform: uppercase;
+  }
+
+  .tl-content p { font-size: 15.5px; margin: 0; }
+
+  /* LISTS */
+  ul, ol {
+    padding-left: 28px;
+    margin-bottom: 16px;
+  }
+
+  li {
+    font-family: 'Crimson Pro', serif;
+    font-size: 16.5px;
+    line-height: 1.8;
+    color: #2C2416;
+    margin-bottom: 5px;
+  }
+
+  ul li::marker { color: var(--gold); }
+
+  /* FOOTNOTE STYLE */
+  .footnote {
+    font-family: 'Crimson Pro', serif;
+    font-size: 13.5px;
+    color: var(--mid);
+    border-top: 1px solid #D4C4A0;
+    padding-top: 14px;
+    margin-top: 36px;
+    font-style: italic;
+  }
+
+  /* PRINT / PAGE BREAK */
+  @media print {
+    .cover { page-break-after: always; }
+    .part-divider { page-break-before: always; }
+    .chapter { page-break-inside: avoid; }
+  }
+
+  /* FLOATING NAVIGATION */
+  .nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(26, 35, 64, 0.97);
+    backdrop-filter: blur(8px);
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    overflow-x: auto;
+    border-bottom: 1px solid rgba(184,134,11,0.3);
+  }
+
+  .nav-bar a {
+    font-family: 'Crimson Pro', serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    padding: 14px 18px;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+
+  .nav-bar a:hover {
+    color: var(--gold-light);
+    border-bottom-color: var(--gold);
+  }
+
+  .chapter-intro {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 17px;
+    font-style: italic;
+    color: var(--mid);
+    line-height: 1.9;
+    margin-bottom: 32px;
+    padding: 20px 0;
+    border-top: 1px solid #D4C4A0;
+    border-bottom: 1px solid #D4C4A0;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    margin: 20px 0;
+  }
+
+  @media (max-width: 700px) {
+    .two-col { grid-template-columns: 1fr; }
+    .mc-body { grid-template-columns: 1fr; }
+    .container { padding: 0 20px; }
+    .cover { padding: 60px 30px; }
+    .toc-page { padding: 50px 30px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════ COVER PAGE ════════════════════════ -->
+<div class="cover" id="top">
+  <p class="cover-subtitle-top">Boyon Leadership Academy University</p>
+  <div class="cover-rule"></div>
+  <div class="cover-seal"></div>
+  <h1>The <em>Complete Seminary</em> for Fivefold Ministry</h1>
+  <p class="cover-volume">A Full Theological & Practical Training Manual for Pastors, Ministers, and Church Leaders</p>
+  <div class="cover-rule"></div>
+  <p class="cover-desc">
+    From foundational theology and church history through Pentecostal revival, biblical hermeneutics, apologetics, ethics, and the full exercise of the Apostle, Prophet, Evangelist, Pastor, and Teacher—this is your complete equipping for ministry.
+  </p>
+  <div class="cover-footer">Prepared for the Training of Ministers · Église CIEL Sénégal · Red Carpet Emissions</div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav-bar">
+  <a href="#toc">Contents</a>
+  <a href="#part1">Part I: Foundations</a>
+  <a href="#part2">Part II: History</a>
+  <a href="#part3">Part III: Pentecostal</a>
+  <a href="#part4">Part IV: Hermeneutics</a>
+  <a href="#part5">Part V: Apologetics</a>
+  <a href="#part6">Part VI: Fivefold</a>
+  <a href="#part7">Part VII: Ethics</a>
+  <a href="#part8">Part VIII: Practical</a>
+</nav>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc-page" id="toc">
+  <p class="toc-title">Seminary Curriculum</p>
+  <h2 class="toc-heading">Table of Contents</h2>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part I — Theological Foundations</p>
+    <div class="toc-entry"><a href="#ch1"><span class="toc-num">1.</span> Prolegomena: The Nature & Method of Theology</a></div>
+    <div class="toc-entry"><a href="#ch2"><span class="toc-num">2.</span> Bibliology: The Doctrine of Scripture</a></div>
+    <div class="toc-entry"><a href="#ch3"><span class="toc-num">3.</span> Theology Proper: The Doctrine of God</a></div>
+    <div class="toc-entry"><a href="#ch4"><span class="toc-num">4.</span> Christology: The Doctrine of Christ</a></div>
+    <div class="toc-entry"><a href="#ch5"><span class="toc-num">5.</span> Pneumatology: The Doctrine of the Holy Spirit</a></div>
+    <div class="toc-entry"><a href="#ch6"><span class="toc-num">6.</span> Anthropology & Hamartiology: Man & Sin</a></div>
+    <div class="toc-entry"><a href="#ch7"><span class="toc-num">7.</span> Soteriology: The Doctrine of Salvation</a></div>
+    <div class="toc-entry"><a href="#ch8"><span class="toc-num">8.</span> Ecclesiology: The Doctrine of the Church</a></div>
+    <div class="toc-entry"><a href="#ch9"><span class="toc-num">9.</span> Eschatology: The Doctrine of Last Things</a></div>
+  </div>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part II — Church History</p>
+    <div class="toc-entry"><a href="#ch10"><span class="toc-num">10.</span> The Apostolic & Early Church (A.D. 30–313)</a></div>
+    <div class="toc-entry"><a href="#ch11"><span class="toc-num">11.</span> The Ecumenical Councils & Creeds (313–787)</a></div>
+    <div class="toc-entry"><a href="#ch12"><span class="toc-num">12.</span> The Medieval Church & Scholasticism (787–1500)</a></div>
+    <div class="toc-entry"><a href="#ch13"><span class="toc-num">13.</span> The Protestant Reformation (1517–1648)</a></div>
+    <div class="toc-entry"><a href="#ch14"><span class="toc-num">14.</span> Pietism, Revivals & Evangelical Awakenings (1648–1900)</a></div>
+  </div>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part III — Pentecostal & Charismatic Movements</p>
+    <div class="toc-entry"><a href="#ch15"><span class="toc-num">15.</span> The Azusa Street Revival & Birth of Pentecostalism</a></div>
+    <div class="toc-entry"><a href="#ch16"><span class="toc-num">16.</span> The Charismatic Renewal (1950s–1970s)</a></div>
+    <div class="toc-entry"><a href="#ch17"><span class="toc-num">17.</span> The Third Wave & African Pentecostalism</a></div>
+    <div class="toc-entry"><a href="#ch18"><span class="toc-num">18.</span> Core Pentecostal Doctrines & Practices</a></div>
+  </div>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part IV — Biblical Hermeneutics & Interpretation</p>
+    <div class="toc-entry"><a href="#ch19"><span class="toc-num">19.</span> Principles of Biblical Interpretation</a></div>
+    <div class="toc-entry"><a href="#ch20"><span class="toc-num">20.</span> Exegesis: Methods & Practice</a></div>
+    <div class="toc-entry"><a href="#ch21"><span class="toc-num">21.</span> Biblical Genres, Types & Figures</a></div>
+    <div class="toc-entry"><a href="#ch22"><span class="toc-num">22.</span> Preaching & Expository Ministry</a></div>
+  </div>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part V — Apologetics</p>
+    <div class="toc-entry"><a href="#ch23"><span class="toc-num">23.</span> Introduction to Christian Apologetics</a></div>
+    <div class="toc-entry"><a href="#ch24"><span class="toc-num">24.</span> Responding to Major Heresies & Cults</a></div>
+    <div class="toc-entry"><a href="#ch25"><span class="toc-num">25.</span> Apologetics in the African Context</a></div>
+  </div>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part VI — The Fivefold Ministry</p>
+    <div class="toc-entry"><a href="#ch26"><span class="toc-num">26.</span> The Biblical Basis of the Fivefold Ministry</a></div>
+    <div class="toc-entry"><a href="#ch27"><span class="toc-num">27.</span> The Apostle: Foundation & Mission</a></div>
+    <div class="toc-entry"><a href="#ch28"><span class="toc-num">28.</span> The Prophet: Voice & Vision</a></div>
+    <div class="toc-entry"><a href="#ch29"><span class="toc-num">29.</span> The Evangelist: Harvest & Proclamation</a></div>
+    <div class="toc-entry"><a href="#ch30"><span class="toc-num">30.</span> The Pastor: Shepherding & Care</a></div>
+    <div class="toc-entry"><a href="#ch31"><span class="toc-num">31.</span> The Teacher: Doctrine & Discipleship</a></div>
+  </div>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part VII — Ministry Ethics</p>
+    <div class="toc-entry"><a href="#ch32"><span class="toc-num">32.</span> The Character & Calling of a Minister</a></div>
+    <div class="toc-entry"><a href="#ch33"><span class="toc-num">33.</span> Ethics of Pastoral Care & Counselling</a></div>
+    <div class="toc-entry"><a href="#ch34"><span class="toc-num">34.</span> Church Leadership, Authority & Accountability</a></div>
+    <div class="toc-entry"><a href="#ch35"><span class="toc-num">35.</span> Finances, Stewardship & Integrity in Ministry</a></div>
+  </div>
+
+  <div class="toc-part">
+    <p class="toc-part-title">Part VIII — Practical Ministry & Workbooks</p>
+    <div class="toc-entry"><a href="#ch36"><span class="toc-num">36.</span> Practical Guide: Planting & Leading a Church</a></div>
+    <div class="toc-entry"><a href="#ch37"><span class="toc-num">37.</span> Practical Guide: Preaching & Teaching</a></div>
+    <div class="toc-entry"><a href="#ch38"><span class="toc-num">38.</span> Practical Guide: Prayer, Fasting & Spiritual Warfare</a></div>
+    <div class="toc-entry"><a href="#ch39"><span class="toc-num">39.</span> Ministry Workbooks & Self-Assessment</a></div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════════
+     PART I — THEOLOGICAL FOUNDATIONS
+════════════════════════════════════════════════════════════════ -->
+<div class="part-divider" id="part1">
+  <p class="part-number">Part One</p>
+  <h2><em>Theological</em> Foundations</h2>
+  <p class="part-desc">Every minister must be built upon the rock of sound doctrine. Before you open your mouth to preach, you must know what you believe and why you believe it. Theology is not merely academic — it is the oxygen of faithful ministry.</p>
+</div>
+
+<div class="container">
+
+<!-- CHAPTER 1 -->
+<div class="chapter" id="ch1">
+  <p class="chapter-number">Chapter One</p>
+  <h2>Prolegomena: The Nature & Method of Theology</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">Before we study what the Bible teaches, we must ask: What is theology? How do we study it? What are its sources, limits, and purposes? These foundational questions determine everything that follows.</p>
+
+  <h3>1.1 What Is Theology?</h3>
+  <p>The word <em>theology</em> comes from the Greek <em>theos</em> (God) and <em>logos</em> (word, reason, or study). Theology is therefore the organized, disciplined study of God — who He is, what He has done, what He requires, and what He has promised. It is not a dry intellectual exercise; it is the most practical pursuit a human being can undertake, because every decision, every sermon, every pastoral act flows from one's conception of God.</p>
+
+  <div class="scripture">
+    <p>Study to show yourself approved to God, a worker who does not need to be ashamed, rightly dividing the word of truth.</p>
+    <cite>2 Timothy 2:15 (NKJV)</cite>
+  </div>
+
+  <h4>Branches of Theology</h4>
+  <table>
+    <thead>
+      <tr><th>Branch</th><th>Focus</th><th>Key Question</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Biblical Theology</td><td>The progressive unfolding of God's revelation in Scripture</td><td>What does this text mean in its redemptive-historical context?</td></tr>
+      <tr><td>Systematic Theology</td><td>Organizing all biblical teaching by topic</td><td>What does the whole Bible teach about this?</td></tr>
+      <tr><td>Historical Theology</td><td>How the Church has understood doctrine through the ages</td><td>What did the Church fathers and reformers believe?</td></tr>
+      <tr><td>Practical Theology</td><td>Applying theological truth to ministry practice</td><td>How do we live and minister faithfully?</td></tr>
+      <tr><td>Apologetic Theology</td><td>Defending the faith against objections</td><td>Why should we believe Christianity is true?</td></tr>
+    </tbody>
+  </table>
+
+  <h3>1.2 Sources of Theology</h3>
+  <p>Protestant theology organizes its sources using a famous phrase from the Reformation: <em>Sola Scriptura</em> — Scripture alone as the supreme and final authority. However, this does not mean Scripture is the only resource a theologian uses. It means Scripture is the norming norm — the ultimate judge of all other sources.</p>
+
+  <div class="definition">
+    <strong>The Wesleyan Quadrilateral</strong>
+    <p>A helpful framework for theological method: Scripture (primary authority), Tradition (the Church's historical teaching), Reason (God-given human logic), and Experience (the witness of the Spirit in the believer's life). Scripture always governs and corrects the other three.</p>
+  </div>
+
+  <h3>1.3 The Goal of Theological Study</h3>
+  <p>A minister studies theology not to accumulate knowledge but to be transformed by it. The goal is doxology — the worship of God — and faithful service to His people. Knowledge that puffs up is dangerous; knowledge that builds up is gold. Let every theological truth you learn become an act of worship, a tool of ministry, and a weapon in spiritual warfare.</p>
+
+  <div class="callout">
+    <strong>Key Principle for Every Minister</strong>
+    <p>Theology without doxology is dead orthodoxy. Knowledge without love is spiritual pride. Let your study of God always drive you to your knees before Him and into the lives of those He has called you to serve.</p>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 1</div>
+        <div class="workbook-subtitle">Prolegomena & Theological Method</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. In your own words, define theology and explain why it matters for your specific ministry calling.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. What has been your primary source of theological knowledge until now? How have you confirmed it against Scripture?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">3. Read 2 Timothy 3:16–17. List the four purposes of Scripture mentioned and give a practical ministry application for each.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHAPTER 2 -->
+<div class="chapter" id="ch2">
+  <p class="chapter-number">Chapter Two</p>
+  <h2>Bibliology: The Doctrine of Scripture</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">The Bible is not merely a great religious book — it is the living Word of the living God. How we treat Scripture determines the health of everything else in ministry. A high view of Scripture produces strong ministers; a low view produces drifting churches.</p>
+
+  <h3>2.1 Revelation: How God Speaks</h3>
+  <h4>General Revelation</h4>
+  <p>God reveals Himself to all humanity through creation (Romans 1:19–20) and conscience (Romans 2:14–15). This revelation is sufficient to render all people without excuse before God but is insufficient to save. It tells us <em>that</em> God exists; it does not tell us <em>who</em> God is or how sinners may be reconciled to Him.</p>
+
+  <h4>Special Revelation</h4>
+  <p>God has revealed Himself supremely through His Word — the Old and New Testaments — and through His Son, Jesus Christ (Hebrews 1:1–2). Special revelation is salvific: it tells us the way of salvation, the nature of God, the purposes of history, and the obligations of the redeemed.</p>
+
+  <h3>2.2 Inspiration of Scripture</h3>
+  <div class="scripture">
+    <p>All Scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness, that the man of God may be complete, thoroughly equipped for every good work.</p>
+    <cite>2 Timothy 3:16–17 (NKJV)</cite>
+  </div>
+
+  <div class="definition">
+    <strong>Verbal, Plenary Inspiration</strong>
+    <p>The doctrine that the Holy Spirit so superintended the human authors of Scripture that every word (<em>verbal</em>) in the entirety (<em>plenary</em>) of the original manuscripts is exactly what God intended, without error. The human authors wrote genuinely — in their own personalities, languages, and styles — but God's Spirit guided the whole process (2 Peter 1:20–21).</p>
+  </div>
+
+  <h4>What Inspiration Does NOT Mean</h4>
+  <ul>
+    <li>It does not mean mechanical dictation (God did not bypass human personality)</li>
+    <li>It does not mean every Bible translation is equally inspired (inspiration applies to original manuscripts)</li>
+    <li>It does not mean Scripture was written without use of historical research, personal memory, or literary convention</li>
+  </ul>
+
+  <h3>2.3 Inerrancy & Infallibility</h3>
+  <p><strong>Inerrancy</strong> means the original Scriptures contain no errors in anything they affirm — historically, scientifically, theologically, or morally. <strong>Infallibility</strong> means Scripture cannot fail in its purposes: it will always accomplish what God intends (Isaiah 55:11). Every minister must settle this conviction: the Word of God is trustworthy in its entirety.</p>
+
+  <h3>2.4 The Canon of Scripture</h3>
+  <p>The word <em>canon</em> means "measuring rod" or "standard." The canon refers to the 66 books (39 Old Testament, 27 New Testament) recognized by the Church as the authoritative Word of God. The Church did not create the canon — it recognized and received what God had already inspired.</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">📖 Practical Guide — Preaching From a High View of Scripture</p>
+    <ol class="pg-steps">
+      <li>Always begin sermon preparation with the question: "What does this text say?" — not "What do I want to say?"</li>
+      <li>Treat every text as equally inspired: do not avoid difficult passages or over-emphasize only favorite portions.</li>
+      <li>Distinguish between what Scripture describes (narrative) and what it prescribes (command) — both are inspired, but they function differently.</li>
+      <li>Let the text set the agenda for application, not cultural pressure or congregational preferences.</li>
+      <li>Always read passages in their canonical context — the Bible is one book with one Author and one story.</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 2</div>
+        <div class="workbook-subtitle">Bibliology — The Doctrine of Scripture</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. What is the difference between inspiration and illumination? Give a scriptural reference for each.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. Why is a high view of Scripture essential for effective ministry? What happens when a minister treats the Bible as merely human wisdom?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">3. Memorize and write out 2 Peter 1:20–21 in full. What does it teach about the role of the Holy Spirit in producing Scripture?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHAPTER 3 -->
+<div class="chapter" id="ch3">
+  <p class="chapter-number">Chapter Three</p>
+  <h2>Theology Proper: The Doctrine of God</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">Who is God? This is the most fundamental question a minister must answer — not merely intellectually, but existentially. Your theology of God determines the kind of ministry you will have, the way you pray, the way you lead, and the way you face suffering.</p>
+
+  <h3>3.1 The Existence of God</h3>
+  <p>Scripture does not attempt to prove God's existence — it assumes it: "In the beginning, God..." (Genesis 1:1). Yet classical theology has offered robust arguments for God's existence as tools of apologetics:</p>
+  <ul>
+    <li><strong>Cosmological Argument:</strong> Every effect requires a cause; the universe had a beginning; therefore it requires an uncaused First Cause.</li>
+    <li><strong>Teleological Argument:</strong> The design and complexity of creation implies an intelligent Designer.</li>
+    <li><strong>Ontological Argument:</strong> The very concept of a maximally perfect Being implies His existence.</li>
+    <li><strong>Moral Argument:</strong> The universal human sense of moral obligation implies a moral Lawgiver.</li>
+  </ul>
+
+  <h3>3.2 The Attributes of God</h3>
+  <h4>Incommunicable Attributes (Unique to God)</h4>
+  <table>
+    <thead>
+      <tr><th>Attribute</th><th>Definition</th><th>Key Scripture</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Aseity</td><td>God is self-existent; He depends on nothing outside Himself</td><td>Exodus 3:14; John 5:26</td></tr>
+      <tr><td>Omniscience</td><td>God knows all things — actual and possible, past and future</td><td>Psalm 139:1–4; Isaiah 46:10</td></tr>
+      <tr><td>Omnipotence</td><td>God is all-powerful; nothing is impossible for Him</td><td>Jeremiah 32:17; Matthew 19:26</td></tr>
+      <tr><td>Omnipresence</td><td>God is fully present everywhere simultaneously</td><td>Psalm 139:7–12; Jeremiah 23:24</td></tr>
+      <tr><td>Immutability</td><td>God does not change in His being, character, or purposes</td><td>Malachi 3:6; Hebrews 13:8</td></tr>
+      <tr><td>Eternity</td><td>God has no beginning or end; He transcends time</td><td>Psalm 90:2; Revelation 1:8</td></tr>
+    </tbody>
+  </table>
+
+  <h4>Communicable Attributes (Reflected in Humans)</h4>
+  <p>These are attributes God shares (in derivative form) with humanity, created in His image: Love, Holiness, Righteousness, Wisdom, Knowledge, Faithfulness, Goodness, and Mercy.</p>
+
+  <h3>3.3 The Trinity</h3>
+  <p>Christianity is robustly monotheistic — there is only one God (Deuteronomy 6:4). Yet the one God eternally subsists in three distinct Persons: Father, Son, and Holy Spirit. This is the doctrine of the Trinity, the most distinctively Christian teaching about God.</p>
+
+  <div class="creed-box">
+    <p>We worship one God in Trinity, and Trinity in Unity; neither confounding the Persons, nor dividing the Substance. For there is one Person of the Father, another of the Son, and another of the Holy Spirit. But the Godhead of the Father, of the Son, and of the Holy Spirit, is all one; the Glory equal, the Majesty co-eternal.</p>
+    <cite style="text-align:center; display:block; font-family:'Crimson Pro'; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin-top:12px;">The Athanasian Creed (excerpt)</cite>
+  </div>
+
+  <div class="warning">
+    <strong>⚠ Common Trinitarian Errors to Reject</strong>
+    <p><strong>Modalism</strong> (Oneness Pentecostalism): claims God is one Person who appears in three modes. <strong>Arianism</strong> (Jehovah's Witnesses): claims the Son is a created being, less than the Father. <strong>Tritheism</strong>: treats the three Persons as three separate Gods. All three are heretical and must be refuted from Scripture.</p>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 3</div>
+        <div class="workbook-subtitle">Theology Proper — The Doctrine of God</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Choose three of God's incommunicable attributes and explain how each one should practically shape your prayer life and ministry.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. How would you explain the Trinity to a new convert using only Scripture? Write out your explanation below.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHAPTER 4 -->
+<div class="chapter" id="ch4">
+  <p class="chapter-number">Chapter Four</p>
+  <h2>Christology: The Doctrine of Christ</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">Jesus Christ is the center of all theology and the heart of all ministry. To know Christ rightly is to know the sum of all wisdom. Every heresy ultimately distorts the person or work of Christ; every truth of the faith ultimately radiates from Him.</p>
+
+  <h3>4.1 The Pre-Existence of Christ</h3>
+  <div class="scripture">
+    <p>In the beginning was the Word, and the Word was with God, and the Word was God... And the Word became flesh and dwelt among us, and we beheld His glory, the glory as of the only begotten of the Father, full of grace and truth.</p>
+    <cite>John 1:1, 14 (NKJV)</cite>
+  </div>
+  <p>Christ did not begin at Bethlehem. He is the eternal Son of God, co-equal and co-eternal with the Father and the Spirit. He was the agent of creation (Colossians 1:16), the Angel of the LORD who appeared to the patriarchs, and the divine Word who became incarnate for our salvation.</p>
+
+  <h3>4.2 The Hypostatic Union</h3>
+  <div class="definition">
+    <strong>The Hypostatic Union</strong>
+    <p>The doctrine, affirmed at the Council of Chalcedon (A.D. 451), that in the one Person of Jesus Christ there are two complete natures — fully divine and fully human — without confusion, change, division, or separation. Jesus is not half-God and half-man; He is wholly God and wholly man, in one Person, forever.</p>
+  </div>
+
+  <p>This truth is not a philosophical puzzle — it is the foundation of our salvation. He had to be <em>man</em> to represent us and die in our place (Hebrews 2:14–17). He had to be <em>God</em> for His sacrifice to have infinite worth and for Him to rise from the dead in triumph over sin and death.</p>
+
+  <h3>4.3 The Offices of Christ</h3>
+  <p>Scripture reveals Christ functioning in three offices: <strong>Prophet</strong> (He speaks God's Word — Deuteronomy 18:15; John 1:18), <strong>Priest</strong> (He represents us before God and makes atonement — Hebrews 7:24–25), and <strong>King</strong> (He rules over all things — Psalm 2; Revelation 19:16). These three offices are the lens through which we understand all of His ministry.</p>
+
+  <h3>4.4 The Atonement</h3>
+  <p>The atoning death of Christ is the central act of redemptive history. Scripture teaches multiple facets of what the cross accomplished:</p>
+  <ul>
+    <li><strong>Substitution:</strong> Christ bore our sin in our place (Isaiah 53:5–6; 2 Corinthians 5:21)</li>
+    <li><strong>Propitiation:</strong> Christ satisfied God's holy wrath against sin (Romans 3:25; 1 John 2:2)</li>
+    <li><strong>Redemption:</strong> Christ purchased our freedom from slavery to sin (Galatians 3:13; Ephesians 1:7)</li>
+    <li><strong>Reconciliation:</strong> Christ restored our broken relationship with God (2 Corinthians 5:18–19)</li>
+    <li><strong>Expiation:</strong> Christ removed the guilt and stain of our sin (Psalm 103:12; Colossians 2:14)</li>
+  </ul>
+
+  <h3>4.5 The Resurrection & Exaltation</h3>
+  <p>The resurrection of Jesus Christ is the cornerstone of Christian faith (1 Corinthians 15:14–19). A bodily, historical resurrection — not a spiritual metaphor. The same body that was buried emerged glorified and transformed. He now reigns at the right hand of the Father (Hebrews 1:3), interceding for His people, and will return visibly and bodily to judge the living and the dead (Acts 1:11; 1 Thessalonians 4:16–17).</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 4</div>
+        <div class="workbook-subtitle">Christology — The Doctrine of Christ</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Why is the physical resurrection of Christ non-negotiable for Christian faith? What would be lost theologically if the resurrection were denied?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. In your preaching, how do you ensure that Christ is the center of every sermon, even when preaching from the Old Testament?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHAPTER 5 -->
+<div class="chapter" id="ch5">
+  <p class="chapter-number">Chapter Five</p>
+  <h2>Pneumatology: The Doctrine of the Holy Spirit</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">For those of us in Pentecostal and charismatic tradition, the Holy Spirit is not a doctrine to be merely studied — He is the very life and power of our ministry. Yet precisely because we value His person and gifts so highly, we must know the Scripture thoroughly on this subject.</p>
+
+  <h3>5.1 The Person of the Holy Spirit</h3>
+  <p>The Holy Spirit is not a force, energy, or divine influence. He is the third Person of the Trinity — fully God (Acts 5:3–4), possessing all divine attributes (omniscience: 1 Corinthians 2:10–11; omnipresence: Psalm 139:7), and expressing personality through intellect, will, and emotion (Romans 8:27; Ephesians 4:30).</p>
+
+  <h3>5.2 The Work of the Holy Spirit</h3>
+  <h4>In Creation & Providence</h4>
+  <p>The Spirit hovered over the waters of chaos (Genesis 1:2), sustains all life (Psalm 104:30), and sovereignly moves in human history to advance God's redemptive purposes.</p>
+
+  <h4>In Salvation (Ordo Salutis)</h4>
+  <ul>
+    <li><strong>Conviction:</strong> The Spirit convicts the world of sin, righteousness, and judgment (John 16:8)</li>
+    <li><strong>Regeneration:</strong> The Spirit imparts new life (John 3:5–6; Titus 3:5)</li>
+    <li><strong>Indwelling:</strong> Every believer is permanently indwelt by the Spirit (Romans 8:9–11)</li>
+    <li><strong>Sealing:</strong> The Spirit is the guarantee of our final redemption (Ephesians 1:13–14)</li>
+    <li><strong>Sanctification:</strong> The Spirit progressively transforms believers into Christ's image (2 Corinthians 3:18)</li>
+  </ul>
+
+  <h4>In the Church & Ministry</h4>
+  <ul>
+    <li><strong>Baptism in the Spirit:</strong> A Pentecostal distinctive — an experience of empowerment for witness subsequent to regeneration (Acts 1:8; 2:4)</li>
+    <li><strong>Gifts of the Spirit (Charismata):</strong> Supernatural endowments for the edification of the Body (1 Corinthians 12:4–11)</li>
+    <li><strong>Fruit of the Spirit:</strong> Character transformation evidenced in love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control (Galatians 5:22–23)</li>
+  </ul>
+
+  <h3>5.3 The Gifts of the Spirit</h3>
+  <table>
+    <thead>
+      <tr><th>Gift Category</th><th>Gifts</th><th>Primary Reference</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Revelatory Gifts</td><td>Word of wisdom, Word of knowledge, Discerning of spirits</td><td>1 Corinthians 12:8–10</td></tr>
+      <tr><td>Power Gifts</td><td>Faith, Gifts of healings, Working of miracles</td><td>1 Corinthians 12:9–10</td></tr>
+      <tr><td>Utterance Gifts</td><td>Prophecy, Tongues, Interpretation of tongues</td><td>1 Corinthians 12:10</td></tr>
+      <tr><td>Ministry Gifts</td><td>Apostle, Prophet, Evangelist, Pastor, Teacher</td><td>Ephesians 4:11</td></tr>
+      <tr><td>Service Gifts</td><td>Serving, Teaching, Exhortation, Giving, Leadership, Mercy</td><td>Romans 12:6–8</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>For Every Spirit-Filled Minister</strong>
+    <p>Do not pursue the gifts of the Spirit as ends in themselves. The goal of all spiritual gifts is the edification of the Body and the glorification of Christ (1 Corinthians 14:12; John 16:14). Pursue the Giver more than the gifts, and the gifts will follow in proper order.</p>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 5</div>
+        <div class="workbook-subtitle">Pneumatology — The Holy Spirit</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. What spiritual gifts has God placed in your life? How are you currently exercising them? How can they be more fully developed?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. What is the relationship between the fruit of the Spirit and the gifts of the Spirit? Why must both be present in a minister's life?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHAPTERS 6–9: Condensed but complete -->
+<div class="chapter" id="ch6">
+  <p class="chapter-number">Chapter Six</p>
+  <h2>Anthropology & Hamartiology: Man & Sin</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>6.1 The Origin & Nature of Man</h3>
+  <p>Man is not an accident of evolution but the crowning work of direct divine creation, made uniquely in the <em>imago Dei</em> — the image of God (Genesis 1:26–27). This image includes rationality, morality, relationality, creativity, and spiritual capacity. No other creature bears this distinction. Ministry is therefore always to creatures of dignity, not objects of manipulation.</p>
+
+  <h3>6.2 The Trichotomy/Dichotomy Debate</h3>
+  <p>Christians debate whether man is two-part (body and soul/spirit as one immaterial dimension — dichotomy) or three-part (body, soul, and spirit as distinct — trichotomy). Pentecostal and Holiness traditions often favor trichotomy (1 Thessalonians 5:23; Hebrews 4:12), which provides a framework for understanding spirit-baptism as an experience distinct from regeneration.</p>
+
+  <h3>6.3 The Fall & Original Sin</h3>
+  <div class="scripture">
+    <p>Therefore, just as through one man sin entered the world, and death through sin, and thus death spread to all men, because all sinned...</p>
+    <cite>Romans 5:12 (NKJV)</cite>
+  </div>
+  <p>Adam's sin in the Garden of Eden (Genesis 3) was not merely a personal moral failure — it was a catastrophic rupture in the God-humanity relationship with universal consequences: spiritual death (separation from God), physical death (mortality), and total depravity (the corruption of every aspect of human nature). Every person born of Adam inherits this fallen nature (Psalm 51:5; Romans 3:10–23).</p>
+
+  <h3>6.4 Total Depravity</h3>
+  <p>Total depravity does not mean every person is as wicked as they could be. It means that sin has corrupted every dimension of human nature — mind, will, emotions, conscience, and body. No part of unregenerate humanity is unaffected by sin's influence. This is why new birth is not optional improvement but absolute necessity (John 3:3).</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 6</div>
+        <div class="workbook-subtitle">Man, Sin & the Fall</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. How does the doctrine of the <em>imago Dei</em> shape the way you treat and minister to people, including the poor, the broken, and those who have sinned deeply?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. Why is it important for a minister to have a robust theology of sin? What happens in pastoral ministry when sin is minimized or redefined?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch7">
+  <p class="chapter-number">Chapter Seven</p>
+  <h2>Soteriology: The Doctrine of Salvation</h2>
+  <div class="chapter-rule"></div>
+  <p class="chapter-intro">Salvation is the great theme of Scripture — from the first promise in Genesis 3:15 to the final consummation of Revelation 22. Every minister must understand and be able to articulate the full scope of what God has done to save sinners through Jesus Christ.</p>
+
+  <h3>7.1 The Order of Salvation (Ordo Salutis)</h3>
+  <table>
+    <thead>
+      <tr><th>Stage</th><th>Definition</th><th>Key Verse</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Election</td><td>God's sovereign choice of those who will be saved</td><td>Ephesians 1:4–5</td></tr>
+      <tr><td>Calling / Conviction</td><td>The Spirit's drawing a person to Christ</td><td>John 6:44; John 16:8</td></tr>
+      <tr><td>Repentance & Faith</td><td>Turning from sin and trusting in Christ</td><td>Acts 20:21; Romans 10:9</td></tr>
+      <tr><td>Regeneration</td><td>New birth — being made spiritually alive by the Spirit</td><td>John 3:3; Titus 3:5</td></tr>
+      <tr><td>Justification</td><td>Being declared righteous before God on the basis of Christ's righteousness</td><td>Romans 3:24; 5:1</td></tr>
+      <tr><td>Adoption</td><td>Entering into the family of God as His children</td><td>Romans 8:15; Galatians 4:5</td></tr>
+      <tr><td>Sanctification</td><td>Progressive transformation into the image of Christ</td><td>1 Thessalonians 4:3; Romans 8:29</td></tr>
+      <tr><td>Glorification</td><td>Final and complete redemption of body and soul at resurrection</td><td>Romans 8:30; 1 Corinthians 15:52</td></tr>
+    </tbody>
+  </table>
+
+  <h3>7.2 The Full Gospel</h3>
+  <p>Pentecostal-charismatic tradition speaks of the <strong>Full Gospel</strong> — presenting Jesus as Savior, Sanctifier, Spirit-Baptizer, Healer, and Coming King. This fivefold Gospel reflects the comprehensive scope of Christ's redemptive work. Every minister should be equipped to proclaim all five dimensions:</p>
+  <ul>
+    <li><strong>Salvation:</strong> Forgiveness of sins and new birth through faith in Christ</li>
+    <li><strong>Sanctification:</strong> Being set apart and progressively transformed by the Spirit</li>
+    <li><strong>Spirit Baptism:</strong> The empowering presence of the Holy Spirit for witness and ministry</li>
+    <li><strong>Divine Healing:</strong> Physical healing as part of Christ's atoning provision (Isaiah 53:5; James 5:14–15)</li>
+    <li><strong>Second Coming:</strong> The imminent, bodily return of Christ to consummate His Kingdom</li>
+  </ul>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 7</div>
+        <div class="workbook-subtitle">Soteriology — The Doctrine of Salvation</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Write out a clear, complete gospel presentation that covers the key elements of soteriology. Practice until you can deliver it naturally in 3 minutes.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. How do you preach the "full gospel" to your congregation? Are all five aspects regularly proclaimed? Which area needs more emphasis in your current ministry context?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch8">
+  <p class="chapter-number">Chapter Eight</p>
+  <h2>Ecclesiology: The Doctrine of the Church</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>8.1 The Nature of the Church</h3>
+  <p>The Church (<em>ekklesia</em>) is the called-out assembly of God's covenant people. She exists in two inseparable forms: the <strong>universal Church</strong> (all true believers in all ages and places, known only to God) and the <strong>local church</strong> (a visible, gathered community of believers in a specific place, organized for worship, instruction, fellowship, and mission).</p>
+
+  <h3>8.2 Four Marks of the Church</h3>
+  <p>The Nicene Creed identifies four marks of the true Church: <strong>One</strong> (united in Christ), <strong>Holy</strong> (set apart for God), <strong>Catholic</strong> (universal in scope), and <strong>Apostolic</strong> (grounded in apostolic teaching). Pentecostal ecclesiology affirms all four marks and adds the dynamic dimension of the Holy Spirit's visible power and presence.</p>
+
+  <h3>8.3 The Purpose of the Church</h3>
+  <ul>
+    <li><strong>Worship:</strong> The Church gathers to honor God through prayer, praise, and proclamation</li>
+    <li><strong>Edification:</strong> Building up believers in faith, doctrine, and spiritual maturity</li>
+    <li><strong>Fellowship (Koinonia):</strong> Genuine community of shared life, mutual care, and accountability</li>
+    <li><strong>Mission (Evangelism & Discipleship):</strong> Going into the world to make disciples of all nations (Matthew 28:18–20)</li>
+    <li><strong>Service (Diakonia):</strong> Meeting physical and social needs in the name of Christ</li>
+  </ul>
+
+  <h3>8.4 Church Government</h3>
+  <p>Scripture presents several models of church government — Episcopal (bishops lead), Presbyterian (elders lead), Congregational (the assembly leads), and Apostolic-network (apostles and fivefold ministers provide oversight across multiple congregations). Most Pentecostal and independent charismatic churches operate with a modified episcopal model, where the senior leader exercises significant authority within a framework of elder accountability and apostolic oversight.</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 8</div>
+        <div class="workbook-subtitle">Ecclesiology — The Church</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Draw or outline the governance structure of your current church. How does it align with or differ from New Testament patterns?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. What is the mission statement of your church? Does it reflect all five purposes of the Church? If not, what is missing?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch9">
+  <p class="chapter-number">Chapter Nine</p>
+  <h2>Eschatology: The Doctrine of Last Things</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>9.1 Individual Eschatology</h3>
+  <p>At physical death, the soul of every person immediately enters either the presence of Christ (for the redeemed — Philippians 1:23; 2 Corinthians 5:8) or a state of conscious separation from God awaiting final judgment (Luke 16:23). Purgatory is not taught in Scripture and is to be rejected.</p>
+
+  <h3>9.2 Cosmic Eschatology</h3>
+  <p>The Bible speaks consistently of a future sequence of events centered on Christ's return: the resurrection of the dead, the final judgment of all humanity, the destruction of the present fallen order, and the creation of a new heaven and new earth where righteousness dwells (2 Peter 3:13; Revelation 21–22). Ministers must preach with eternity in view.</p>
+
+  <h3>9.3 The Millennium — Major Views</h3>
+  <table>
+    <thead>
+      <tr><th>View</th><th>Summary</th><th>Common In</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Premillennialism</td><td>Christ returns before a literal 1,000-year reign on earth. Dominant in Pentecostal tradition.</td><td>Pentecostal, Evangelical, Baptist</td></tr>
+      <tr><td>Amillennialism</td><td>The millennium is the present reign of Christ from heaven. Revelation 20 is symbolic.</td><td>Reformed, Lutheran, Anglican</td></tr>
+      <tr><td>Postmillennialism</td><td>The Church will Christianize the world before Christ returns.</td><td>Reformed, Dominionist</td></tr>
+    </tbody>
+  </table>
+
+  <p>Pentecostal tradition is characteristically <strong>premillennial and pretribulational</strong>, expecting the rapture of the Church before a seven-year Tribulation period, followed by Christ's visible return and millennial reign. Ministers should know their eschatological framework and be able to teach it clearly from Scripture.</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 9</div>
+        <div class="workbook-subtitle">Eschatology — Last Things</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. How does a clear eschatological hope shape the urgency of your evangelism and the perseverance of your pastoral ministry?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end container Part I -->
+
+<!-- ════════════════════════ PART II ════════════════════════ -->
+<div class="part-divider" id="part2">
+  <p class="part-number">Part Two</p>
+  <h2><em>Church</em> History</h2>
+  <p class="part-desc">Those who do not know history are condemned to repeat its errors. The Church has fought and won great battles over doctrine. A minister who knows this history will not be deceived by old errors dressed in new clothes.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ch10">
+  <p class="chapter-number">Chapter Ten</p>
+  <h2>The Apostolic & Early Church (A.D. 30–313)</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>10.1 Pentecost and the Birth of the Church</h3>
+  <p>The Church was born on the Day of Pentecost (Acts 2) with explosive supernatural power: the outpouring of the Holy Spirit, speaking in tongues, bold proclamation, mass conversion, and signs and wonders. From a gathered 120 (Acts 1:15), the Church grew to 3,000 in one day — and multiplied throughout the Roman world within a generation. The early Church was not a quiet, staid institution; it was a Spirit-empowered movement that turned the world upside down (Acts 17:6).</p>
+
+  <h3>10.2 Apostolic Fathers</h3>
+  <p>Following the Apostles, a generation of leaders known as the Apostolic Fathers guided the Church: Clement of Rome (c. A.D. 96), Ignatius of Antioch (d. A.D. 110), Polycarp of Smyrna (d. A.D. 155), and others. Their writings preserve the theology and practice of the early Church and testify to the centrality of Scripture, the authority of bishops, the reality of martyrdom, and the power of the resurrection.</p>
+
+  <h3>10.3 Persecution & Martyrdom</h3>
+  <p>The early Church grew under intense Roman persecution. From Nero (A.D. 64) through Diocletian (A.D. 303–312), Christians faced imprisonment, torture, and death. Rather than destroying the Church, persecution purified and expanded it. Tertullian's famous observation: "The blood of the martyrs is the seed of the Church." Martyrdom is not merely historical — in many parts of Africa and the world today, the same reality continues.</p>
+
+  <h3>10.4 Theological Battles: Early Heresies</h3>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="tl-dot">1</div>
+      <div class="tl-content">
+        <p class="tl-year">1st–2nd Century</p>
+        <h5>Gnosticism</h5>
+        <p>Claimed salvation through secret spiritual knowledge. Denied the goodness of material creation and the true humanity of Christ. Refuted by Irenaeus of Lyon in <em>Against Heresies</em>.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-dot">2</div>
+      <div class="tl-content">
+        <p class="tl-year">2nd Century</p>
+        <h5>Marcionism</h5>
+        <p>Taught that the God of the Old Testament was different from the God of the New Testament, and rejected the entire OT. Refuted by Tertullian and others.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-dot">3</div>
+      <div class="tl-content">
+        <p class="tl-year">3rd–4th Century</p>
+        <h5>Arianism</h5>
+        <p>Taught by Arius of Alexandria that the Son was the highest created being, not co-eternal with the Father. Condemned at the Council of Nicaea (A.D. 325). Athanasius stood alone against the world: <em>Athanasius contra mundum</em>.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch11">
+  <p class="chapter-number">Chapter Eleven</p>
+  <h2>The Ecumenical Councils & Creeds (313–787)</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>11.1 The Era of the Great Councils</h3>
+  <p>Following Constantine's Edict of Milan (A.D. 313), which ended official persecution, the Church entered a period of rapid institutional development and fierce theological controversy. Seven Ecumenical Councils were convened to settle major doctrinal disputes. Every minister should know these councils and their outcomes.</p>
+
+  <table>
+    <thead>
+      <tr><th>Council</th><th>Year</th><th>Issue</th><th>Decision</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Nicaea I</td><td>325</td><td>Arianism (nature of Christ)</td><td>Christ is fully divine; homoousios — same substance as the Father</td></tr>
+      <tr><td>Constantinople I</td><td>381</td><td>Macedonianism (Holy Spirit)</td><td>Holy Spirit is fully divine, co-equal with Father and Son</td></tr>
+      <tr><td>Ephesus</td><td>431</td><td>Nestorianism (two persons in Christ)</td><td>Christ is one Person; Mary rightly called Theotokos (God-bearer)</td></tr>
+      <tr><td>Chalcedon</td><td>451</td><td>Eutychianism (one nature in Christ)</td><td>Christ has two complete natures in one Person: fully God, fully man</td></tr>
+      <tr><td>Constantinople II</td><td>553</td><td>Three Chapters controversy</td><td>Confirmed Chalcedonian Christology</td></tr>
+    </tbody>
+  </table>
+
+  <h3>11.2 The Nicene Creed</h3>
+  <div class="creed-box">
+    <p>We believe in one God, the Father Almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the only-begotten Son of God, begotten of the Father before all worlds; God of God, Light of Light, very God of very God; begotten, not made, being of one substance with the Father, by whom all things were made. Who, for us men and for our salvation, came down from heaven, and was incarnate by the Holy Spirit of the Virgin Mary, and was made man; and was crucified also for us under Pontius Pilate; He suffered and was buried; and the third day He rose again, according to the Scriptures; and ascended into heaven, and sits on the right hand of the Father; and He shall come again, with glory, to judge the quick and the dead; whose kingdom shall have no end. And we believe in the Holy Ghost, the Lord and Giver of Life; who proceeds from the Father and the Son; who with the Father and the Son together is worshipped and glorified; who spoke by the prophets. And we believe in one holy catholic and apostolic Church. We acknowledge one baptism for the remission of sins. And we look for the resurrection of the dead, and the life of the world to come. Amen.</p>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 11</div>
+        <div class="workbook-subtitle">The Creeds & Councils</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Why did the early Church invest such enormous energy in defining Christology precisely? What was at stake if they got it wrong?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. The Nicene Creed has been called the "summary of the faith." Memorize it this week and be prepared to recite it and explain each article.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch13">
+  <p class="chapter-number">Chapter Thirteen</p>
+  <h2>The Protestant Reformation (1517–1648)</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>13.1 The Background: A Church in Need of Reformation</h3>
+  <p>By the 16th century, the medieval Roman Catholic Church had accumulated centuries of theological error and institutional corruption: the sale of indulgences, a works-based soteriology, an unbiblical papal authority, the withholding of Scripture from the laity, and the exaltation of tradition over Scripture. God raised up a German monk named Martin Luther to strike the match that ignited the Reformation.</p>
+
+  <h3>13.2 The Five Solas of the Reformation</h3>
+  <div class="two-col">
+    <div class="definition">
+      <strong>Sola Scriptura — Scripture Alone</strong>
+      <p>The Bible, not Church tradition or papal decree, is the supreme and final authority for Christian faith and practice.</p>
+    </div>
+    <div class="definition">
+      <strong>Sola Gratia — Grace Alone</strong>
+      <p>Salvation is entirely the gift of God's undeserved favour; it cannot be earned, merited, or purchased.</p>
+    </div>
+    <div class="definition">
+      <strong>Sola Fide — Faith Alone</strong>
+      <p>Justification before God is received through faith alone — not faith plus works, sacraments, or merit.</p>
+    </div>
+    <div class="definition">
+      <strong>Solus Christus — Christ Alone</strong>
+      <p>Jesus Christ is the only mediator between God and humanity; no priest, saint, or Mary can take His place.</p>
+    </div>
+    <div class="definition">
+      <strong>Soli Deo Gloria — To God's Glory Alone</strong>
+      <p>All of salvation and all of life exists for the glory of God alone, not for human boasting or institutional prestige.</p>
+    </div>
+  </div>
+
+  <h3>13.3 Key Reformers and Their Contributions</h3>
+  <table>
+    <thead>
+      <tr><th>Reformer</th><th>Location</th><th>Key Contribution</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Martin Luther (1483–1546)</td><td>Germany</td><td>95 Theses, justification by faith, German Bible translation</td></tr>
+      <tr><td>John Calvin (1509–1564)</td><td>Geneva</td><td>Institutes of the Christian Religion, Reformed theology, church governance</td></tr>
+      <tr><td>Ulrich Zwingli (1484–1531)</td><td>Zürich</td><td>Reform of worship, Scripture's authority in civic life</td></tr>
+      <tr><td>John Knox (1514–1572)</td><td>Scotland</td><td>Presbyterian church government, Scottish Reformation</td></tr>
+      <tr><td>William Tyndale (1494–1536)</td><td>England</td><td>English Bible translation — martyred for the Word of God</td></tr>
+    </tbody>
+  </table>
+
+  <h3>13.4 The Reformation's Legacy for Pentecostal Ministry</h3>
+  <p>The Reformation recovered the biblical Gospel: justification by grace through faith alone. Pentecostalism stands in continuity with Reformation principles — its high view of Scripture (<em>Sola Scriptura</em>), its evangelical gospel, and its insistence on the priesthood of all believers. Pentecostal ministers have inherited a priceless theological heritage. Know it. Guard it. Pass it on.</p>
+</div>
+
+<div class="chapter" id="ch14">
+  <p class="chapter-number">Chapter Fourteen</p>
+  <h2>Pietism, Revivals & Evangelical Awakenings (1648–1900)</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>14.1 Pietism (1670s)</h3>
+  <p>Philip Jakob Spener and the Pietist movement reacted against cold orthodoxy in the Lutheran church by emphasizing personal devotion, small-group Bible study (<em>collegia pietatis</em>), and practical holiness. Pietism was a precursor to later revival movements and deeply shaped John Wesley and the Methodists.</p>
+
+  <h3>14.2 The Wesleyan-Methodist Revival (1738–1800s)</h3>
+  <p>John Wesley's Aldersgate experience (1738) — "I felt my heart strangely warmed" — launched one of the most powerful revival movements in Church history. Wesley's open-air preaching with George Whitefield reached the masses of England. His theology of entire sanctification — the possibility of a second work of grace that cleanses the heart from the roots of sin — became the direct theological ancestor of the Holiness Movement and, ultimately, Pentecostalism.</p>
+
+  <h3>14.3 The Great Awakenings</h3>
+  <p>America experienced two Great Awakenings (1730s–40s and 1790s–1840s) that transformed the social and spiritual landscape. Jonathan Edwards, George Whitefield, and Charles Finney were key figures. The camp meetings of the Second Great Awakening featured manifestations of the Spirit — falling, crying out, trembling — that directly prefigured Pentecostal worship. Charles Finney's theology of revival as "not a miracle but the right use of appointed means" influenced later revivalists and church planters.</p>
+
+  <h3>14.4 The Holiness Movement</h3>
+  <p>Out of Methodism grew the Holiness Movement of the 19th century, which emphasized Wesley's doctrine of entire sanctification as a definite, datable second work of grace. This movement birthed the Keswick Convention, the Salvation Army (William Booth), and multiple Holiness denominations. The theological groundwork for Pentecostalism — two distinct post-conversion works of grace — was laid here. The critical difference at Azusa Street would be the identification of the baptism of the Holy Spirit (the "third blessing") with the evidence of speaking in tongues.</p>
+</div>
+
+</div><!-- end Part II container -->
+
+<!-- ════════════════════════ PART III — PENTECOSTAL ════════════════════════ -->
+<div class="part-divider" id="part3">
+  <p class="part-number">Part Three</p>
+  <h2><em>Pentecostal</em> & Charismatic Movements</h2>
+  <p class="part-desc">The outpouring of the Holy Spirit in the 20th century stands as one of the most remarkable works of God in church history. To minister in this stream, you must know where you came from and what God has entrusted to you.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ch15">
+  <p class="chapter-number">Chapter Fifteen</p>
+  <h2>The Azusa Street Revival & Birth of Pentecostalism</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>15.1 Background: The Prayer for Revival</h3>
+  <p>By the turn of the 20th century, a global hunger for revival had been building. Charles Fox Parham opened Bethel Bible College in Topeka, Kansas in 1900, where students sought a specific biblical evidence for Spirit baptism. On January 1, 1901, Agnes Ozman was the first to speak in tongues after prayer. Parham taught that tongues was the biblical evidence of Spirit baptism — the key distinctve of classical Pentecostalism.</p>
+
+  <h3>15.2 Azusa Street (1906–1909)</h3>
+  <p>One of Parham's students, an African-American preacher named <strong>William J. Seymour</strong>, took the message to Los Angeles. Beginning in April 1906 at 312 Azusa Street, the Azusa Street Mission became the epicenter of the greatest spiritual outpouring since Pentecost. People from around the world came and returned to their nations carrying the fire. Key characteristics of the revival:</p>
+  <ul>
+    <li>Multiracial worship — extraordinary for 1906 America</li>
+    <li>Spontaneous worship, prayer, and manifestations of the Spirit</li>
+    <li>Speaking in tongues, healings, deliverances, prophetic utterances</li>
+    <li>Radical equality: women preached, the poor were welcomed, color barriers collapsed</li>
+    <li>Missionary zeal: hundreds of missionaries went to the nations</li>
+  </ul>
+
+  <div class="callout">
+    <strong>Historical Marker</strong>
+    <p>Within 50 years of Azusa Street, Pentecostalism had spread to every nation on earth. Today it is the fastest-growing Christian movement in history, with over 600 million adherents worldwide — and its greatest growth has been in Africa, Latin America, and Asia.</p>
+  </div>
+
+  <h3>15.3 Core Pentecostal Doctrines</h3>
+  <ul>
+    <li><strong>Initial Evidence:</strong> Speaking in other tongues as the initial physical evidence of Spirit baptism (Acts 2:4; 10:46; 19:6)</li>
+    <li><strong>Glossolalia in Worship:</strong> Tongues as a prayer language and means of personal edification (1 Corinthians 14:2, 4)</li>
+    <li><strong>Prophecy:</strong> The Spirit continues to speak through His people for edification, exhortation, and comfort (1 Corinthians 14:3)</li>
+    <li><strong>Divine Healing:</strong> Healing in the atonement; the Church is to pray for and expect the healing of the sick (James 5:14–15)</li>
+    <li><strong>Deliverance:</strong> Christ's victory over demons is to be exercised through the Church (Mark 16:17; Luke 10:19)</li>
+    <li><strong>Eschatological Urgency:</strong> The baptism of the Spirit is "Latter Rain" — final outpouring before Christ's return (Joel 2:23–29; Acts 2:17)</li>
+  </ul>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 15</div>
+        <div class="workbook-subtitle">The Pentecostal Heritage</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. What does the Azusa Street Revival tell us about the kind of church God uses for revival? What conditions were present there that we should pursue today?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. How do you personally understand the baptism in the Holy Spirit? What was your experience, and how has it shaped your ministry?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch17">
+  <p class="chapter-number">Chapter Seventeen</p>
+  <h2>African Pentecostalism & the Spirit-Led Church in Africa</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>17.1 The African Soil for Revival</h3>
+  <p>Africa was not merely a recipient of Western Pentecostalism — it was fertile, prophesied soil. African Independent Churches (AICs) were already expressing Spirit-centered Christianity indigenously from the early 1900s. William Harris in West Africa, Simon Kimbangu in Congo, and Isaiah Shembe in South Africa — all before or contemporaneous with Azusa — testified that the Spirit was moving sovereignly across the continent.</p>
+
+  <h3>17.2 Explosive Growth</h3>
+  <p>Africa today is the most Christian continent on earth in terms of practicing believers, and Pentecostal/charismatic Christianity is its dominant expression. From the Redeemed Christian Church of God (Nigeria) to the International Central Gospel Church (Ghana), from Deeper Life Bible Church to the prophetic movements of East Africa and the prayer movements of Francophone West Africa — the Spirit is at work with extraordinary power. Ministers in this tradition must understand themselves as part of a continent-wide move of God.</p>
+
+  <h3>17.3 Unique Theological Themes in African Pentecostalism</h3>
+  <ul>
+    <li><strong>Pneumatic Power:</strong> Emphasis on the manifest presence and power of the Holy Spirit</li>
+    <li><strong>Prophetic Ministry:</strong> High regard for prophetic voices and prophetic church culture</li>
+    <li><strong>Spiritual Warfare:</strong> Active confrontation of demonic powers, witchcraft, and ancestral bondages</li>
+    <li><strong>Healing & Deliverance:</strong> Expectation of physical healing, deliverance from evil spirits, and freedom from generational curses</li>
+    <li><strong>Prosperity & Kingdom:</strong> A positive theology of material blessing, though this requires careful biblical calibration</li>
+    <li><strong>Community & Ubuntu:</strong> Ministry is communal; the pastor is the spiritual father of a family, not merely a religious professional</li>
+  </ul>
+
+  <h3>17.4 Critical Issues & Corrections</h3>
+  <div class="warning">
+    <strong>⚠ Areas Requiring Theological Correction</strong>
+    <p><strong>Hyper-prosperity gospel:</strong> Teaching that financial wealth is always God's will and a sign of faith distorts the cross and creates exploitative ministry. <strong>False prophecy:</strong> The prophetic office must be held to strict biblical accountability (Deuteronomy 18:22). <strong>Pastoral authoritarianism:</strong> Leadership without accountability destroys churches and injures souls. <strong>Syncretism:</strong> Incorporating traditional African religious practices under a Christian veneer is spiritual compromise and must be rejected.</p>
+  </div>
+</div>
+
+</div><!-- end Part III container -->
+
+<!-- ════════════════════════ PART IV — HERMENEUTICS ════════════════════════ -->
+<div class="part-divider" id="part4">
+  <p class="part-number">Part Four</p>
+  <h2>Biblical <em>Hermeneutics</em> & Interpretation</h2>
+  <p class="part-desc">The minister who cannot rightly divide the Word of Truth will inevitably wound the flock rather than feed it. Skilled interpretation is not optional — it is the core competency of every teacher and preacher.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ch19">
+  <p class="chapter-number">Chapter Nineteen</p>
+  <h2>Principles of Biblical Interpretation</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>19.1 Foundational Principles of Hermeneutics</h3>
+  <p><strong>Hermeneutics</strong> is the science and art of biblical interpretation. It asks: How do we correctly understand what the Bible means? The following principles are foundational:</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">🔍 The Seven Golden Rules of Biblical Interpretation</p>
+    <ol class="pg-steps">
+      <li><strong>The Literal Rule:</strong> Interpret Scripture in its plain, natural, historical, grammatical sense. Do not spiritualize or allegorize passages that are meant literally.</li>
+      <li><strong>The Contextual Rule:</strong> A text without its context is a pretext. Always interpret a passage in its immediate context (paragraph, chapter), its book context, its Testament context, and its canonical context.</li>
+      <li><strong>The Scripture-Interprets-Scripture Rule:</strong> The Bible is its own best commentary. Let clearer passages illuminate more obscure ones. Never build doctrine on a single ambiguous text.</li>
+      <li><strong>The Authorial Intent Rule:</strong> The meaning of a text is determined by what the human author intended to communicate, under the guidance of the Holy Spirit. We do not have the right to impose our own meaning on the text.</li>
+      <li><strong>The Historical-Cultural Rule:</strong> Understand the original historical, cultural, and geographical setting of the text. What did these words mean to the original audience?</li>
+      <li><strong>The Grammatical Rule:</strong> Pay close attention to the grammar, syntax, tenses, and vocabulary of the original languages (Hebrew for the OT, Greek for the NT). Even without knowing the languages, tools like lexicons and interlinears are accessible.</li>
+      <li><strong>The Progressive Revelation Rule:</strong> God revealed His redemptive purposes progressively across Scripture. The New Testament does not contradict the Old — it fulfills, clarifies, and completes it. Interpret OT passages in light of their NT fulfillment in Christ.</li>
+    </ol>
+  </div>
+
+  <h3>19.2 Pitfalls in Biblical Interpretation</h3>
+  <div class="warning">
+    <strong>⚠ Dangerous Interpretive Errors</strong>
+    <p><strong>Eisegesis:</strong> Reading your own ideas into the text rather than drawing out the author's meaning. <strong>Proof-texting:</strong> Pulling isolated verses out of context to support a predetermined conclusion. <strong>Over-allegorizing:</strong> Treating historical narrative as merely symbolic, stripping away its historical reality. <strong>Under-applying:</strong> Treating all cultural-contextual passages as eternally binding without recognizing their local or temporal application.</p>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 19</div>
+        <div class="workbook-subtitle">Hermeneutics in Practice</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Take Romans 8:28. Apply each of the Seven Golden Rules to this verse. What do you discover that you did not previously notice?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. Find a verse that is commonly proof-texted in your ministry context. Study it in its full context and write out what the passage actually teaches.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch22">
+  <p class="chapter-number">Chapter Twenty-Two</p>
+  <h2>Preaching & Expository Ministry</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>22.1 The Nature of Preaching</h3>
+  <div class="scripture">
+    <p>Preach the word! Be ready in season and out of season. Convince, rebuke, exhort, with all longsuffering and teaching.</p>
+    <cite>2 Timothy 4:2 (NKJV)</cite>
+  </div>
+  <p>Preaching is not the sharing of personal opinions. It is the heralding of a message that does not originate with the preacher. The Greek word <em>kēryssō</em> — to preach — means "to herald, to proclaim as a town crier." The preacher is not the originator of the message; he is its courier. This understanding demands humility, precision, and dependence on the Spirit.</p>
+
+  <h3>22.2 Types of Sermons</h3>
+  <table>
+    <thead>
+      <tr><th>Type</th><th>Description</th><th>Best Used For</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Expository</td><td>Works systematically through a biblical text or book, explaining and applying the author's intended meaning</td><td>Regular preaching, discipleship, doctrinal teaching</td></tr>
+      <tr><td>Topical</td><td>Addresses a specific topic by gathering biblical references on that subject</td><td>Special occasions, targeted needs, thematic series</td></tr>
+      <tr><td>Textual</td><td>Takes a specific verse or passage as the launching point and develops the theme of that text</td><td>Evangelism, special services</td></tr>
+      <tr><td>Narrative</td><td>Tells the biblical story and draws out its theological and practical significance</td><td>Evangelism, children, cross-cultural contexts</td></tr>
+    </tbody>
+  </table>
+
+  <h3>22.3 The Anatomy of an Expository Sermon</h3>
+  <div class="practical-guide">
+    <p class="pg-header">📣 Building a Biblical Sermon — Step by Step</p>
+    <ol class="pg-steps">
+      <li><strong>Select the Text:</strong> Choose your passage prayerfully. Let it be guided by the Spirit, the needs of the congregation, and a systematic plan of preaching through Scripture.</li>
+      <li><strong>Exegete the Text:</strong> Study the passage deeply — its context, grammar, original language, historical background, and theological meaning. Do not write your sermon before you understand your text.</li>
+      <li><strong>Identify the Big Idea (Proposition):</strong> Every great sermon has one main point. What is the text saying in a single complete sentence? This is your proposition.</li>
+      <li><strong>Develop Points That Arise From the Text:</strong> Your sermon points should emerge naturally from the structure of the text, not be imposed upon it.</li>
+      <li><strong>Illustrate:</strong> Use illustrations that illuminate the truth — stories, analogies, historical examples, personal testimony. Illustrations are windows that let light in.</li>
+      <li><strong>Apply Specifically:</strong> Application must be concrete, relevant, and demanding. Answer the question: "So what?" What should the congregation do, think, or believe differently because of this text?</li>
+      <li><strong>Craft the Introduction:</strong> Begin with a hook that creates need for the text. The introduction should make the congregation hungry for what you are about to say.</li>
+      <li><strong>Write the Conclusion:</strong> The conclusion should bring the sermon to a decisive climax — a call to action, a prayer, an invitation, or a moment of worship. Never fade out; land the plane.</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 22 (Sermon Builder)</div>
+        <div class="workbook-subtitle">Complete This For Your Next Sermon</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">Text:</p><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Context (What comes before and after?):</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Big Idea / Proposition (One complete sentence):</p><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Main Points (arising from the text):</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Primary Application for my congregation:</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Illustration I will use:</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Conclusion / Invitation:</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+</div><!-- end Part IV container -->
+
+<!-- ════════════════════════ PART V — APOLOGETICS ════════════════════════ -->
+<div class="part-divider" id="part5">
+  <p class="part-number">Part Five</p>
+  <h2>Christian <em>Apologetics</em></h2>
+  <p class="part-desc">Every minister will face challenges to the faith — from educated skeptics, followers of Islam or traditional religion, or members of cults. Apologetics equips you to give a reasoned defence of the hope within you.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ch23">
+  <p class="chapter-number">Chapter Twenty-Three</p>
+  <h2>Introduction to Christian Apologetics</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="scripture">
+    <p>But sanctify the Lord God in your hearts, and always be ready to give a defense to everyone who asks you a reason for the hope that is in you, with meekness and fear.</p>
+    <cite>1 Peter 3:15 (NKJV)</cite>
+  </div>
+
+  <h3>23.1 What Is Apologetics?</h3>
+  <p>The Greek word <em>apologia</em> means "a defence" — a formal legal response to an accusation. Christian apologetics is the reasoned defence of the truth of Christianity. It does not mean apologizing for the faith; it means standing for it, explaining it, and defending it before critics and questioners. Apologetics serves both the Church (building faith) and the world (removing intellectual obstacles to belief).</p>
+
+  <h3>23.2 Three Apologetic Methods</h3>
+  <ul>
+    <li><strong>Classical Apologetics:</strong> Begins with philosophical arguments for God's existence (cosmological, teleological, moral), then presents evidence for the historical reliability of Scripture and the resurrection (Thomas Aquinas, C.S. Lewis, William Lane Craig).</li>
+    <li><strong>Evidentialist Apologetics:</strong> Focuses primarily on historical, archaeological, and scientific evidence for the truth of Christianity (Josh McDowell, Lee Strobel).</li>
+    <li><strong>Presuppositional Apologetics:</strong> Argues that all reasoning depends on presuppositions; challenges the unbeliever to examine the internal consistency of their worldview. Without God, logic, morality, and science are incoherent (Cornelius Van Til, Greg Bahnsen).</li>
+  </ul>
+
+  <h3>23.3 Defending the Resurrection</h3>
+  <p>The resurrection of Jesus Christ is the most historically well-attested event in ancient history. The minimal facts argument (accepted by the majority of critical scholars) includes: Jesus died by crucifixion; the tomb was empty; multiple individuals and groups claimed to have seen the risen Jesus; those disciples were transformed and willing to die for this claim; Paul converted from being a persecutor of Christians after a resurrection appearance; James, the skeptical brother of Jesus, converted after a resurrection appearance.</p>
+
+  <p>The only adequate explanation for all these facts is the bodily resurrection of Jesus Christ. Alternative theories (swoon theory, hallucination theory, legend theory, theft theory) all fail to account for the totality of the evidence.</p>
+</div>
+
+<div class="chapter" id="ch24">
+  <p class="chapter-number">Chapter Twenty-Four</p>
+  <h2>Responding to Major Heresies & Cults</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>24.1 Jehovah's Witnesses</h3>
+  <p>Founded by Charles Taze Russell (1872), the Jehovah's Witnesses deny the Trinity, the full deity of Christ (they call Him a created being, "a god" but not "the God"), the personality of the Holy Spirit, the bodily resurrection, and eternal conscious punishment. Their New World Translation of the Bible contains deliberate mistranslations.</p>
+  <p><strong>Key Response Texts:</strong> John 1:1 ("the Word was God" — not "a god," as in the original Greek <em>theos</em> without an article, followed by the copula — the grammar supports the traditional reading); Colossians 1:16–17 (Christ created "all things" — if He was created, He is included in "all things"); John 8:58 ("I AM" — identifying with the divine name of Exodus 3:14).</p>
+
+  <h3>24.2 Islam</h3>
+  <p>Islam affirms the existence of one God (Allah), the prophethood of Muhammad, and reveres Jesus as a great prophet who did not die on the cross and was not the Son of God. Points of engagement for Christian apologists:</p>
+  <ul>
+    <li>The New Testament documents predate the Quran by 600 years; their historical reliability is established by manuscript evidence</li>
+    <li>The Quran affirms the authority of the Torah and Gospel (Injil) — yet these texts affirm Christ's deity and crucifixion</li>
+    <li>The resurrection of Christ is a historical claim that demands engagement</li>
+    <li>The deity of Christ is not a late corruption but present in the earliest Christian documents (Paul's letters, A.D. 49–62)</li>
+  </ul>
+
+  <h3>24.3 Traditional African Religions & Animism</h3>
+  <p>In the African context, ministers frequently encounter belief systems involving ancestor veneration, animism, traditional medicine, witchcraft, and the fear of curses. The Gospel speaks directly to these concerns:</p>
+  <ul>
+    <li><strong>Ancestors:</strong> The dead are not a bridge to God; Christ alone is mediator (1 Timothy 2:5)</li>
+    <li><strong>Curses:</strong> Christ has redeemed us from the curse of the law (Galatians 3:13); no curse can stand against those who are in Christ</li>
+    <li><strong>Fear of spirits:</strong> Greater is He who is in us than he who is in the world (1 John 4:4); Christ has disarmed all principalities and powers (Colossians 2:15)</li>
+    <li><strong>Traditional medicine:</strong> Distinguish between physical remedies (which may be legitimate) and occult practices (which must be rejected)</li>
+  </ul>
+</div>
+
+</div><!-- end Part V container -->
+
+<!-- ════════════════════════ PART VI — FIVEFOLD MINISTRY ════════════════════════ -->
+<div class="part-divider" id="part6">
+  <p class="part-number">Part Six</p>
+  <h2>The <em>Fivefold</em> Ministry</h2>
+  <p class="part-desc">God did not give the Church a single kind of leader. He gave five — Apostle, Prophet, Evangelist, Pastor, and Teacher — each bearing a distinct grace, function, and glory. Understanding your place in this fivefold order is foundational to your effectiveness and integrity in ministry.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ch26">
+  <p class="chapter-number">Chapter Twenty-Six</p>
+  <h2>The Biblical Basis of the Fivefold Ministry</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="scripture">
+    <p>And He Himself gave some to be apostles, some prophets, some evangelists, and some pastors and teachers, for the equipping of the saints for the work of ministry, for the edifying of the body of Christ, till we all come to the unity of the faith and of the knowledge of the Son of God, to a perfect man, to the measure of the stature of the fullness of Christ.</p>
+    <cite>Ephesians 4:11–13 (NKJV)</cite>
+  </div>
+
+  <h3>26.1 Christ the Giver of the Fivefold Gifts</h3>
+  <p>The fivefold ministry gifts are not institutional offices invented by the Church. They are grace-gifts (<em>domata</em>) given by the ascended Christ to His Body. The Source is Christ Himself (Ephesians 4:7–8, quoting Psalm 68:18). This means every person who holds a fivefold calling carries something of the character and mission of Christ in a distinctive way.</p>
+
+  <h3>26.2 Purpose of the Fivefold Ministry</h3>
+  <p>Ephesians 4:12–13 gives three purposes: (1) the equipping/perfecting of the saints; (2) the work of ministry; (3) the edifying of the Body. The goal is the maturity of every believer — "the measure of the stature of the fullness of Christ." The fivefold ministry exists not to do all the ministry but to equip God's people to do it.</p>
+
+  <div class="callout">
+    <strong>A Paradigm Shift for Every Minister</strong>
+    <p>The fivefold minister is not the performer of ministry while the congregation watches. The minister is the equipper of the saints so that the saints perform the ministry. Your success is measured not by how much you do, but by how much those under your care can do.</p>
+  </div>
+
+  <h3>26.3 Continuity: Are the Fivefold Gifts for Today?</h3>
+  <p>Some in the Reformed tradition argue that apostles and prophets ceased with the closing of the canon (cessationism). Pentecostal and charismatic tradition robustly affirms continuationism — that all five gifts continue until "we all come to the unity of the faith" (Ephesians 4:13), a condition not yet fulfilled. The New Testament never signals that any of these gifts would cease before Christ's return. The burden of proof lies with those who claim cessation.</p>
+</div>
+
+<!-- EACH FIVEFOLD OFFICE -->
+<div class="chapter" id="ch27">
+  <p class="chapter-number">Chapter Twenty-Seven</p>
+  <h2>The Apostle: Foundation & Mission</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="ministry-card">
+    <div class="mc-header">
+      <div class="mc-icon">⚓</div>
+      <div>
+        <div class="mc-title">The Apostolic Office</div>
+        <div class="mc-ref">Ephesians 2:20; 4:11; 1 Corinthians 12:28; Acts 13:1–4</div>
+      </div>
+    </div>
+    <div class="mc-body">
+      <div class="mc-section">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Church planting across new territories</li>
+          <li>Establishing doctrinal foundations</li>
+          <li>Providing apostolic covering and oversight</li>
+          <li>Translocal ministry and network leadership</li>
+          <li>Breaking spiritual ground in new regions</li>
+          <li>Raising up and releasing other ministers</li>
+        </ul>
+      </div>
+      <div class="mc-section">
+        <h5>Character Marks</h5>
+        <ul>
+          <li>Extraordinary sacrificial commitment</li>
+          <li>Authority that produces lasting fruit</li>
+          <li>Fatherly nurture of younger ministers</li>
+          <li>Signs, wonders, and apostolic authority</li>
+          <li>Strategic vision and missionary zeal</li>
+          <li>Willingness to suffer for the Gospel</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>27.1 Two Tiers of Apostleship</h3>
+  <p>Scripture distinguishes between the Twelve Apostles of the Lamb (Revelation 21:14) — eyewitnesses of the risen Christ who laid the unique, unrepeatable foundation of the Church — and the broader category of apostles as gifted ministers sent to extend the Church across new territories (Paul, Barnabas, Apollos, Silas, Timothy, Epaphroditus). The former office is closed; the latter continues as a functional gift of mission and church-planting leadership.</p>
+
+  <h3>27.2 The Apostle and Church Planting</h3>
+  <div class="practical-guide">
+    <p class="pg-header">🌍 Apostolic Church-Planting Strategy (Pauline Model)</p>
+    <ol class="pg-steps">
+      <li><strong>Prayer and Divine Direction:</strong> Paul was sent by the Holy Spirit (Acts 13:2–4). No apostolic work begins without prayer and a clear sense of divine commissioning.</li>
+      <li><strong>Strategic Urban Centers:</strong> Paul targeted cities — Antioch, Ephesus, Corinth, Rome — from which the Gospel radiated outward. Modern apostles should think strategically about geography.</li>
+      <li><strong>Team Ministry:</strong> Apostles do not work alone. Paul always had a team. Build apostolic teams of complementary gifted people.</li>
+      <li><strong>Establish, Entrust, Release:</strong> Paul planted, established elders, and moved on (Acts 14:23). The apostle's goal is not to create permanent dependency but lasting churches.</li>
+      <li><strong>Maintain Apostolic Relationship:</strong> Paul wrote letters and sent emissaries. Modern apostles maintain relational oversight through visits, communication, and apostolic covering — not control.</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 27</div>
+        <div class="workbook-subtitle">The Apostolic Calling</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Do you have an apostolic calling? What evidences (fruit, authority, recognition, missional drive) support this? What is your apostolic "territory" or sphere?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. Who are you currently raising up and releasing into ministry? Name them, describe their gifts, and outline your intentional development plan for each.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch28">
+  <p class="chapter-number">Chapter Twenty-Eight</p>
+  <h2>The Prophet: Voice & Vision</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="ministry-card">
+    <div class="mc-header">
+      <div class="mc-icon">🔥</div>
+      <div>
+        <div class="mc-title">The Prophetic Office</div>
+        <div class="mc-ref">Ephesians 4:11; 1 Corinthians 14:3; Acts 2:17–18</div>
+      </div>
+    </div>
+    <div class="mc-body">
+      <div class="mc-section">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Hearing and declaring the word of the Lord</li>
+          <li>Edification, exhortation, and comfort (1 Cor 14:3)</li>
+          <li>Calling the Church to repentance and alignment</li>
+          <li>Revealing hidden things by the Spirit</li>
+          <li>Intercession and prophetic prayer</li>
+          <li>Confirming divine direction for leaders</li>
+        </ul>
+      </div>
+      <div class="mc-section">
+        <h5>Character Marks</h5>
+        <ul>
+          <li>Deep intimacy with God in prayer</li>
+          <li>Sensitivity to the Spirit's movement</li>
+          <li>Boldness to speak uncomfortable truth</li>
+          <li>Willingness to be tested and accountable</li>
+          <li>Freedom from the need for human approval</li>
+          <li>Love that governs prophetic delivery</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>28.1 The Prophet and Scripture</h3>
+  <p>The New Covenant prophet does not add to Scripture (the canon is closed — Revelation 22:18–19; Jude 3). Rather, the prophet applies, illuminates, and declares the Word of God to specific situations with Holy Spirit authority. All prophetic words must be judged by Scripture (1 Corinthians 14:29; 1 Thessalonians 5:20–21). If any prophetic word contradicts Scripture, it is to be rejected entirely, regardless of the reputation of the one who gave it (Galatians 1:8).</p>
+
+  <h3>28.2 Testing Prophecy</h3>
+  <div class="practical-guide">
+    <p class="pg-header">✓ How to Test Prophetic Words</p>
+    <ol class="pg-steps">
+      <li><strong>Does it align with Scripture?</strong> Any word that contradicts the Bible is false, regardless of how it was delivered or who gave it.</li>
+      <li><strong>Does it glorify Jesus?</strong> The spirit of prophecy is the testimony of Jesus (Revelation 19:10). True prophecy exalts Christ, not the prophet.</li>
+      <li><strong>Does it produce life or manipulation?</strong> True prophecy edifies, exhorts, and comforts (1 Corinthians 14:3). Controlling or manipulative prophecy is a red flag.</li>
+      <li><strong>Does it come to pass?</strong> For predictive prophecy, the test of fulfillment applies (Deuteronomy 18:22).</li>
+      <li><strong>Is the prophet's life consistent with the word?</strong> False prophets are known by their fruit (Matthew 7:15–20).</li>
+      <li><strong>Has it been confirmed by other witnesses?</strong> Significant prophetic direction should be confirmed by at least two or three witnesses (2 Corinthians 13:1).</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 28</div>
+        <div class="workbook-subtitle">The Prophetic Office</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. What prophetic experiences have you had? How did you test them, and what was their fruit?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. What are the dangers of an unaccountable prophetic ministry? How does the structure of your local church protect both the prophet and the congregation?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch29">
+  <p class="chapter-number">Chapter Twenty-Nine</p>
+  <h2>The Evangelist: Harvest & Proclamation</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="ministry-card">
+    <div class="mc-header">
+      <div class="mc-icon">🌾</div>
+      <div>
+        <div class="mc-title">The Evangelistic Office</div>
+        <div class="mc-ref">Ephesians 4:11; Acts 8:4–8; 21:8; 2 Timothy 4:5</div>
+      </div>
+    </div>
+    <div class="mc-body">
+      <div class="mc-section">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Proclamation of the Gospel to the unsaved</li>
+          <li>Leading people to personal faith in Christ</li>
+          <li>Mass evangelism and crusade ministry</li>
+          <li>Equipping the Church for personal evangelism</li>
+          <li>Signs and wonders that confirm the Gospel</li>
+          <li>Harvesting in spiritually ripe fields</li>
+        </ul>
+      </div>
+      <div class="mc-section">
+        <h5>Character Marks</h5>
+        <ul>
+          <li>Burning love for the lost</li>
+          <li>Clarity and urgency in gospel proclamation</li>
+          <li>Expectation of the Spirit's convicting work</li>
+          <li>Relational bridge-building with unbelievers</li>
+          <li>Joy in the salvation of souls</li>
+          <li>Willingness to go to the least-reached</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>29.1 The Evangelist's Gospel</h3>
+  <p>The evangelist must have a razor-sharp understanding of the gospel message. The proclamation must include: the reality of sin and its consequence (Romans 3:23; 6:23); the person and work of Christ — His sinless life, atoning death, and bodily resurrection (1 Corinthians 15:3–4); the call to repentance and faith (Acts 20:21); and the promise of new life, forgiveness, and the gift of the Holy Spirit (Acts 2:38).</p>
+
+  <h3>29.2 Evangelistic Methods</h3>
+  <ul>
+    <li><strong>Open-Air Preaching:</strong> Following the model of Jesus, John the Baptist, Peter at Pentecost, and Philip in Samaria</li>
+    <li><strong>Crusade Ministry:</strong> Large-scale gatherings with proclamation, music, prayer for healing, and invitation</li>
+    <li><strong>Personal Evangelism:</strong> One-on-one sharing of the gospel — the most reproducible form</li>
+    <li><strong>Media Evangelism:</strong> Radio, television, social media, online platforms — critical in the African context</li>
+    <li><strong>Signs & Wonders:</strong> Healings and miracles that create openness to the gospel message (Acts 8:6–8)</li>
+  </ul>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 29</div>
+        <div class="workbook-subtitle">Evangelistic Ministry</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Write out your personal evangelism strategy. What specific methods will you use to reach your city? What is your goal for souls won this year?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. How are you equipping your congregation for personal evangelism? List three specific training initiatives you will implement.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch30">
+  <p class="chapter-number">Chapter Thirty</p>
+  <h2>The Pastor: Shepherding & Care</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="ministry-card">
+    <div class="mc-header">
+      <div class="mc-icon">🐑</div>
+      <div>
+        <div class="mc-title">The Pastoral Office</div>
+        <div class="mc-ref">Ephesians 4:11; John 10:11–15; 1 Peter 5:2–4; Acts 20:28–31</div>
+      </div>
+    </div>
+    <div class="mc-body">
+      <div class="mc-section">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Feeding and nourishing the flock through the Word</li>
+          <li>Protecting the flock from false teaching</li>
+          <li>Pastoral counselling and soul care</li>
+          <li>Walking with people through crisis and grief</li>
+          <li>Creating a culture of belonging and family</li>
+          <li>Administering sacraments (baptism, Lord's Supper)</li>
+        </ul>
+      </div>
+      <div class="mc-section">
+        <h5>Character Marks</h5>
+        <ul>
+          <li>Genuine love for people (not ministry position)</li>
+          <li>Patience with the slow process of growth</li>
+          <li>Willingness to lay down one's life</li>
+          <li>Stability and long-term commitment</li>
+          <li>Emotional health and personal security</li>
+          <li>Above reproach in all areas of life</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>30.1 The Qualifications of an Elder/Pastor</h3>
+  <p>Scripture gives two detailed lists of pastoral qualifications in 1 Timothy 3:1–7 and Titus 1:6–9. These are primarily character qualifications, not competency qualifications. Note: the word used is "above reproach" — not "perfect." A pastor must be a person of proven, observable, godly character. Key areas include: marriage and family life, self-control, not given to wine, not violent, not greedy, hospitable, able to teach, and having a good reputation with outsiders.</p>
+
+  <h3>30.2 The Threefold Pastoral Role: Feed, Lead, Guard</h3>
+  <p><strong>Feed (John 21:15–17):</strong> The primary pastoral task is spiritual nutrition — systematic, faithful, Spirit-empowered preaching and teaching of God's Word. Pastors who neglect the Word for programs and administration are not shepherding; they are managing an organization.</p>
+  <p><strong>Lead (1 Peter 5:2–3):</strong> Shepherd the flock "not by compulsion but willingly; not for dishonest gain but eagerly; not as being lords over those entrusted to you, but being examples." Pastoral leadership is servant leadership modeled on Christ's own kenotic self-giving.</p>
+  <p><strong>Guard (Acts 20:28–31):</strong> Paul's farewell to the Ephesian elders is a solemn charge: "Therefore take heed to yourselves and to all the flock... For I know this, that after my departure savage wolves will come in among you, not sparing the flock." Doctrinal protection of the congregation is not optional — it is pastoral responsibility.</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 30</div>
+        <div class="workbook-subtitle">Pastoral Ministry Self-Assessment</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Using 1 Timothy 3:1–7, conduct an honest self-assessment of your character qualifications. In which areas are you strong? Where do you need growth?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. Describe your pastoral care system. How do you ensure that every member of your congregation is being genuinely shepherded, not just attending services?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">3. Have you identified any "wolves" — false teachers, manipulative influences, or divisive individuals — in your congregation? How are you guarding the flock?</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch31">
+  <p class="chapter-number">Chapter Thirty-One</p>
+  <h2>The Teacher: Doctrine & Discipleship</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="ministry-card">
+    <div class="mc-header">
+      <div class="mc-icon">📚</div>
+      <div>
+        <div class="mc-title">The Teaching Office</div>
+        <div class="mc-ref">Ephesians 4:11; Romans 12:7; James 3:1; 2 Timothy 2:2</div>
+      </div>
+    </div>
+    <div class="mc-body">
+      <div class="mc-section">
+        <h5>Core Functions</h5>
+        <ul>
+          <li>Systematic teaching of biblical doctrine</li>
+          <li>Training and discipling other leaders</li>
+          <li>Producing educational materials and curricula</li>
+          <li>Clarifying complex theological issues</li>
+          <li>Grounding the Church in truth</li>
+          <li>Refuting false doctrine with Scripture</li>
+        </ul>
+      </div>
+      <div class="mc-section">
+        <h5>Character Marks</h5>
+        <ul>
+          <li>Deep love for Scripture and study</li>
+          <li>Clarity and accuracy in communication</li>
+          <li>Patience with learners at every level</li>
+          <li>Humility that acknowledges limitations</li>
+          <li>Accountability for the power of the tongue</li>
+          <li>Living what one teaches</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>31.1 The Solemn Responsibility of the Teacher</h3>
+  <div class="scripture">
+    <p>My brethren, let not many of you become teachers, knowing that we shall receive a stricter judgment.</p>
+    <cite>James 3:1 (NKJV)</cite>
+  </div>
+  <p>Teaching carries unique spiritual accountability. The teacher who mishandles the Word injures many people at once. This is why James warns against a rush toward the teaching office. Every person who stands before God's people to teach must be marked by accuracy, humility, and personal holiness. Your theology must match your biography.</p>
+
+  <h3>31.2 The Discipleship Process</h3>
+  <div class="practical-guide">
+    <p class="pg-header">📘 A Discipleship Framework (2 Timothy 2:2)</p>
+    <ol class="pg-steps">
+      <li><strong>Faithful men:</strong> Invest in people who are faithful — not necessarily the most gifted, but the most reliable and genuinely committed.</li>
+      <li><strong>Intentional teaching:</strong> What you pour in must go in intentionally — systematic, progressive, comprehensive instruction in the Word and ways of God.</li>
+      <li><strong>Observed modeling:</strong> Paul said "imitate me as I imitate Christ" (1 Corinthians 11:1). Discipleship is not just classroom instruction — it is life-on-life modeling.</li>
+      <li><strong>Deploying to teach others:</strong> The goal of discipleship is reproduction. Every disciple must become a discipler. Measure your success by the multiplication of disciple-makers, not the quality of your own classroom.</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 31</div>
+        <div class="workbook-subtitle">The Teaching Gift</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Who are you currently discipling? Name them and describe the intentional process you are using with each person.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. What doctrines are most poorly understood in your congregation? Develop a 4-session teaching plan to address the most critical gap.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end Part VI container -->
+
+<!-- ════════════════════════ PART VII — ETHICS ════════════════════════ -->
+<div class="part-divider" id="part7">
+  <p class="part-number">Part Seven</p>
+  <h2>Ministry <em>Ethics</em></h2>
+  <p class="part-desc">The graveyard of ministry is littered with gifted men and women who knew doctrine but lacked character. Your calling requires more than skill — it requires holiness, integrity, and a life that matches your message.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ch32">
+  <p class="chapter-number">Chapter Thirty-Two</p>
+  <h2>The Character & Calling of a Minister</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>32.1 Character Before Calling</h3>
+  <p>The most dangerous minister in any church is the one with a great calling but poor character. Gifts can take you to places that character cannot sustain. God's pattern in Scripture is consistent: He shapes character before He deploys calling. Moses spent 40 years in the wilderness before the burning bush. David was anointed king as a teenager but waited years of suffering before he sat on the throne. Joseph spent years in prison between his dream and his destiny. The desert is not a detour — it is the curriculum.</p>
+
+  <h3>32.2 The Moral Baseline: Integrity in All Areas</h3>
+  <ul>
+    <li><strong>Sexual Purity:</strong> Flee sexual immorality (1 Corinthians 6:18). More ministries have been destroyed by sexual sin than by theological error. Establish guardrails — accountability, boundaries with the opposite sex, transparent marriage, digital discipline.</li>
+    <li><strong>Financial Integrity:</strong> "The love of money is a root of all kinds of evil" (1 Timothy 6:10). Ministers must be completely transparent with finances — personal and ministry. Never use the ministry for personal enrichment without accountability.</li>
+    <li><strong>Tongue and Truthfulness:</strong> "Let your 'Yes' be 'Yes'" (Matthew 5:37). A minister's word must be absolutely reliable. No exaggeration, no manipulation, no flattery.</li>
+    <li><strong>Humility and Power:</strong> Leadership is the greatest test of character. The corruption of power is the fall of leaders. Every minister needs people in their life who can speak truth to them without fear of retribution.</li>
+  </ul>
+
+  <h3>32.3 Accountability Structures</h3>
+  <div class="practical-guide">
+    <p class="pg-header">🛡 Building Personal Accountability</p>
+    <ol class="pg-steps">
+      <li><strong>Identify an accountability partner:</strong> Choose someone who loves you, knows your weaknesses, and is not impressed by your position. Meet regularly.</li>
+      <li><strong>Submit to a spiritual covering:</strong> Every minister needs to be under spiritual authority — an apostolic figure or elder board who can speak into major decisions and provide correction when needed.</li>
+      <li><strong>Establish financial oversight:</strong> Ministry finances should be handled by a board or oversight committee, not by the minister alone. Transparency prevents both temptation and accusation.</li>
+      <li><strong>Cultivate a healthy marriage and family:</strong> Your family is your first congregation. A minister whose home is in disorder has no credibility to lead a church (1 Timothy 3:5).</li>
+      <li><strong>Maintain spiritual disciplines:</strong> The minister who is too busy to pray, read Scripture, and rest is too busy. Sustainability requires rhythm — work and rest, output and input.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="chapter" id="ch33">
+  <p class="chapter-number">Chapter Thirty-Three</p>
+  <h2>Ethics of Pastoral Care & Counselling</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>33.1 The Pastor as Counsellor</h3>
+  <p>Pastoral counselling is not professional therapy — though trained therapists have much to contribute. It is primarily the ministry of the Word and Spirit to specific human need. The pastor comes to a counselling situation armed with Scripture, prayer, empathy, and the wisdom of God. This is both a privilege and a solemn responsibility.</p>
+
+  <h3>33.2 Core Counselling Ethics</h3>
+  <ul>
+    <li><strong>Confidentiality:</strong> "A talebearer reveals secrets, but he who is of a faithful spirit conceals a matter" (Proverbs 11:13). What is shared in the pastoral counselling context must remain confidential, with the narrow exceptions of imminent harm to self or others, or criminal activity involving children.</li>
+    <li><strong>Appropriate Boundaries:</strong> Never counsel someone of the opposite sex alone. Always have a third person present or counsel in a visible, glass-walled setting. This protects both the counsellee and the minister.</li>
+    <li><strong>Referral:</strong> Know your limits. Serious psychiatric illness, addiction, trauma, and suicidality may require professional clinical intervention. The pastor's role is to support, pray, and walk alongside — not to replace professional care where it is genuinely needed.</li>
+    <li><strong>No Exploitation:</strong> The counselling relationship must never be used for financial, sexual, or emotional exploitation of vulnerable people. The power differential in pastoral relationships is real and must be honored with the utmost integrity.</li>
+    <li><strong>Non-Judgmental Presence:</strong> People must feel safe to tell the truth before they can receive help. Create an environment of unconditional acceptance — not of sin, but of the person.</li>
+  </ul>
+</div>
+
+<div class="chapter" id="ch34">
+  <p class="chapter-number">Chapter Thirty-Four</p>
+  <h2>Church Leadership, Authority & Accountability</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>34.1 The Servant-Leader Model</h3>
+  <div class="scripture">
+    <p>But Jesus called them to Himself and said, "You know that the rulers of the Gentiles lord it over them, and those who are great exercise authority over them. Yet it shall not be so among you; but whoever desires to become great among you, let him be your servant."</p>
+    <cite>Matthew 20:25–26 (NKJV)</cite>
+  </div>
+  <p>Jesus directly contrasted Kingdom leadership with worldly leadership. Worldly leadership is about position, privilege, and the exercise of power over others. Kingdom leadership is about sacrifice, service, and the empowerment of others. The greatest in God's Kingdom is not the one with the most authority but the one who serves most faithfully.</p>
+
+  <h3>34.2 The Misuse of Spiritual Authority</h3>
+  <div class="warning">
+    <strong>⚠ Warning Against Spiritual Abuse</strong>
+    <p>Spiritual abuse occurs when spiritual authority is used to control, manipulate, shame, or exploit people rather than to serve and liberate them. Warning signs include: demand for unquestioning obedience, isolation of members from outside relationships, using Scripture to justify dominance, financial exploitation, emotional manipulation, and punishing those who ask questions. These are manifestations of ungodly leadership and must be actively resisted and repented of.</p>
+  </div>
+
+  <h3>34.3 Building Healthy Leadership Culture</h3>
+  <p>Healthy churches are built by leaders who model vulnerability, practice transparency, invite accountability, celebrate others' success, raise up successors, and lead with Christlike love rather than fear or force. Invest in your team. Create safety for honest feedback. Welcome correction from those you serve. The measure of your leadership is not your title but your fruit.</p>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Workbook — Chapter 34</div>
+        <div class="workbook-subtitle">Leadership Ethics Self-Examination</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">1. Do you have an accountability structure in place? Who in your life can correct you freely? Describe it honestly.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">2. Is there any area of your ministry where you exercise authority in a way that may be more controlling than serving? Ask God to search you on this and write what He shows you.</p>
+      <div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div>
+    </div>
+  </div>
+</div>
+
+<div class="chapter" id="ch35">
+  <p class="chapter-number">Chapter Thirty-Five</p>
+  <h2>Finances, Stewardship & Integrity in Ministry</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>35.1 Biblical Theology of Money in Ministry</h3>
+  <p>Scripture both affirms the right of ministers to receive financial support (1 Corinthians 9:9–11; Luke 10:7; 1 Timothy 5:17–18) and warns urgently against the love of money as a ministry motive (1 Timothy 3:3; 6:6–10; Titus 1:7). The minister is a steward of resources belonging to God and entrusted by His people. This stewardship demands the highest standard of transparency, accountability, and generosity.</p>
+
+  <h3>35.2 A Theology of Giving and Prosperity</h3>
+  <p>Scripture clearly teaches tithing (Malachi 3:10), generous giving (2 Corinthians 9:6–7), and God's ability to bless His people materially (Deuteronomy 28; 3 John 1:2). However, the "hyper-prosperity gospel" that ties all blessing to financial seed-gifts, treats God as a vending machine, and enriches ministers while exploiting the poor is a serious distortion of Scripture and an offence to the cross (1 Corinthians 1:18). A balanced prosperity theology acknowledges:</p>
+  <ul>
+    <li>God is our provider and delights in blessing His children</li>
+    <li>Material blessing is one form of God's provision — not the only or primary one</li>
+    <li>Wealth is for generosity and Kingdom investment, not personal accumulation</li>
+    <li>Suffering and material need do not indicate lack of faith (Paul, the apostles, and Jesus Himself were often materially poor by worldly standards)</li>
+    <li>Ministers are held to the highest standard of financial integrity and transparency</li>
+  </ul>
+</div>
+
+</div><!-- end Part VII container -->
+
+<!-- ════════════════════════ PART VIII — PRACTICAL MINISTRY ════════════════════════ -->
+<div class="part-divider" id="part8">
+  <p class="part-number">Part Eight</p>
+  <h2>Practical Ministry <em>& Workbooks</em></h2>
+  <p class="part-desc">Theology that does not issue in practice is academic. This final section is your field manual — the tools, guides, and workbooks you take with you into the daily reality of ministry.</p>
+</div>
+
+<div class="container">
+
+<div class="chapter" id="ch36">
+  <p class="chapter-number">Chapter Thirty-Six</p>
+  <h2>Practical Guide: Planting & Leading a Church</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="practical-guide">
+    <p class="pg-header">🏛 Phase 1: Foundations — Before You Launch (3–12 months)</p>
+    <ol class="pg-steps">
+      <li><strong>Receive the vision clearly:</strong> Fast and pray until you have clarity about location, people group, and initial core values. Write the vision plainly (Habakkuk 2:2).</li>
+      <li><strong>Gather a core team:</strong> A church-plant team of 8–20 committed people is far more sustainable than a lone-ranger plant. Identify those with complementary fivefold gifts.</li>
+      <li><strong>Secure apostolic covering:</strong> Submit the plant to apostolic oversight. You need spiritual authority, wisdom, and protection from isolation.</li>
+      <li><strong>Define your ecclesiological DNA:</strong> What values, practices, and culture will define this church? Write a church covenant or statement of mission, values, and doctrine.</li>
+      <li><strong>Prayer-walk the territory:</strong> Identify and spiritually engage the strongholds in your area. Strategic intercession precedes effective church planting.</li>
+    </ol>
+  </div>
+
+  <div class="practical-guide">
+    <p class="pg-header">🏛 Phase 2: Launch — The First Year</p>
+    <ol class="pg-steps">
+      <li><strong>Launch worship services:</strong> Establish a regular, sustainable rhythm of gathered worship with strong preaching, genuine encounter, and intentional community.</li>
+      <li><strong>Build small group infrastructure:</strong> Sunday services alone do not make disciples. Small groups are where genuine pastoral care, accountability, and growth occur.</li>
+      <li><strong>Develop a giving culture:</strong> Teach biblical stewardship from the beginning. A church that does not give is not healthy.</li>
+      <li><strong>Establish leadership development:</strong> From Day 1, identify potential leaders and invest in them systematically.</li>
+      <li><strong>Connect to the community:</strong> Mission, service, and evangelism must be built into the church's DNA from the start — not added later as an afterthought.</li>
+    </ol>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Church-Planting Workbook</div>
+        <div class="workbook-subtitle">Complete This Before Launching</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">Vision Statement (What God has called this church to be and do — one clear sentence):</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Target community (Who specifically will this church reach? Be specific about demographics, geography, culture):</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Core team names and their primary gifts:</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Apostolic covering (Name of overseeing apostolic leader and network):</p><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Core values (List the 5–7 non-negotiable values that will define this church's culture):</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Financial plan (Initial budget, sources of income, financial oversight structure):</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Launch date and location:</p><div class="wb-lines"></div></div>
+  </div>
+</div>
+
+<div class="chapter" id="ch38">
+  <p class="chapter-number">Chapter Thirty-Eight</p>
+  <h2>Practical Guide: Prayer, Fasting & Spiritual Warfare</h2>
+  <div class="chapter-rule"></div>
+
+  <h3>38.1 The Priority of Prayer</h3>
+  <p>Every ministry without prayer is a human enterprise. Prayer is not preparation for the real work — prayer IS the work. The apostles' most famous decision was to give themselves to "prayer and the ministry of the word" (Acts 6:4). Everything else was delegated. Pray before you preach. Pray before you counsel. Pray before you plant. Pray before you decide. A prayerless minister is a powerless minister.</p>
+
+  <h3>38.2 Corporate Fasting</h3>
+  <p>Fasting is not a technique for manipulation — it is an act of spiritual hunger and focused surrender. Jesus assumed His disciples would fast ("when you fast" — Matthew 6:16–17, not "if you fast"). Fasting breaks stubborn spiritual strongholds (Isaiah 58:6), brings prophetic clarity, and releases breakthrough. Establish a fasting culture in your church — weekly personal fasting, monthly corporate fasting, annual extended fasts.</p>
+
+  <h3>38.3 Spiritual Warfare</h3>
+  <div class="scripture">
+    <p>For we do not wrestle against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this age, against spiritual hosts of wickedness in the heavenly places.</p>
+    <cite>Ephesians 6:12 (NKJV)</cite>
+  </div>
+  <p>Every minister in the African context knows that spiritual warfare is not theological abstraction — it is daily reality. Territorial spirits, ancestral bondages, witchcraft, and demonic oppression are genuine. The minister's weapons are not carnal but mighty through God (2 Corinthians 10:4). The armor of God (Ephesians 6:13–18) is not decorative — it is functional and essential.</p>
+
+  <div class="practical-guide">
+    <p class="pg-header">⚔ The Minister's Daily Spiritual Warfare Protocol</p>
+    <ol class="pg-steps">
+      <li><strong>Clothe yourself in the full armor (Ephesians 6):</strong> Verbally and prayerfully put on the belt of truth (integrity), breastplate of righteousness (personal holiness), shoes of peace (gospel readiness), shield of faith (active trust), helmet of salvation (secured identity), and sword of the Spirit (the spoken Word).</li>
+      <li><strong>Pray with authority:</strong> You have been given authority over all the power of the enemy (Luke 10:19). Use it. Bind demonic activity. Loose God's purposes. Declare Scripture over your life, family, and ministry.</li>
+      <li><strong>Stand in intercessory covering:</strong> Create a team of intercessors who pray specifically for you, your family, and your ministry. Invest in those who carry the intercessory gift.</li>
+      <li><strong>Identify strongholds in your territory:</strong> Research the spiritual history of your region. What patterns of sin, oppression, and darkness are dominant? Target them with sustained, informed intercession.</li>
+      <li><strong>Walk in unity:</strong> Division weakens spiritual warfare. The enemy's primary tactic is to divide leaders, create offence, and break relational covering. Guard unity aggressively (Ephesians 4:3).</li>
+    </ol>
+  </div>
+</div>
+
+<div class="chapter" id="ch39">
+  <p class="chapter-number">Chapter Thirty-Nine</p>
+  <h2>Final Ministry Workbooks & Self-Assessment</h2>
+  <div class="chapter-rule"></div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Annual Ministry Review</div>
+        <div class="workbook-subtitle">Complete This at the End of Each Ministry Year</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">1. What were the three greatest victories/fruit of this ministry year?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">2. Where did I fail, fall short, or make costly mistakes? What did I learn?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">3. How is my personal walk with God? Am I genuinely growing, or am I ministering from a depleted place?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">4. Who am I discipling? Name them and describe their growth.</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">5. What new leaders have I raised up and released this year?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">6. How is my family? Is my marriage strong? Are my children honoring God?</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">7. What are the three priorities God is laying on my heart for the coming year?</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">8. What book of theology, church history, or ministry practice will I commit to studying this coming year?</p><div class="wb-lines"></div></div>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Fivefold Ministry Gift Identification</div>
+        <div class="workbook-subtitle">Prayerfully Complete This Assessment</div>
+      </div>
+    </div>
+    <div class="wb-question">
+      <p class="wb-q-text">Rate yourself honestly from 1 (low) to 5 (strong) in each area, and give one piece of evidence:</p>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Ministry Gift</th><th>Self-Rating (1–5)</th><th>Evidence in My Ministry</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Apostolic (church-planting, foundational, translocal)</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+        <tr><td>Prophetic (hearing God, edifying, forthtelling)</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+        <tr><td>Evangelistic (leading lost to Christ, harvest anointing)</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+        <tr><td>Pastoral (shepherding, care, long-term nurture)</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+        <tr><td>Teaching (doctrinal clarity, discipleship, training)</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      </tbody>
+    </table>
+    <div class="wb-question"><p class="wb-q-text">My primary fivefold calling is (and why I believe this):</p><div class="wb-lines"></div><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">The secondary gifts that support my primary calling:</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Who else has confirmed this calling in me (name at least 2–3 trusted leaders):</p><div class="wb-lines"></div><div class="wb-lines"></div></div>
+  </div>
+
+  <div class="workbook">
+    <div class="workbook-header">
+      <div class="workbook-icon">📓</div>
+      <div>
+        <div class="workbook-title">Personal Spiritual Disciplines Covenant</div>
+        <div class="workbook-subtitle">Write This Out and Sign It</div>
+      </div>
+    </div>
+    <div class="wb-question"><p class="wb-q-text">I covenant before God to maintain the following spiritual disciplines:</p></div>
+    <div class="wb-question"><p class="wb-q-text">Daily prayer (time, duration, method):</p><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Bible reading plan:</p><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Fasting schedule (weekly/monthly):</p><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Sabbath rest practice:</p><div class="wb-lines"></div></div>
+    <div class="wb-question"><p class="wb-q-text">Accountability relationship:</p><div class="wb-lines"></div></div>
+    <div class="wb-question">
+      <p class="wb-q-text">Signature: _____________________________ &nbsp;&nbsp;&nbsp; Date: ________________</p>
+    </div>
+  </div>
+</div>
+
+</div><!-- end Part VIII container -->
+
+<!-- CLOSING PAGE -->
+<div class="part-divider" style="background: linear-gradient(160deg, #0D1526 0%, var(--crimson) 100%);">
+  <p class="part-number">A Final Word</p>
+  <h2>Go and Make <em>Disciples</em></h2>
+  <p class="part-desc" style="color: rgba(255,255,255,0.8);">You have received much. Now go and give much. The Church of Jesus Christ in Senegal, in Africa, in the world needs ministers who are theologically grounded, Spirit-empowered, character-formed, and missionally focused. Go in the name of the Father, the Son, and the Holy Spirit. Go and build. Go and plant. Go and preach. Go and make disciples. The King is returning. Work while it is day.</p>
+  <div style="margin-top: 40px; position: relative; z-index: 1;">
+    <div class="cover-rule"></div>
+    <p style="font-family: 'Crimson Pro', serif; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: rgba(184,134,11,0.8); margin-top: 20px;">Boyon Leadership Academy University · Église CIEL Sénégal · Red Carpet Emissions</p>
+  </div>
+</div>
+
+</body>
+</html>

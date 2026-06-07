@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Church Constitution, Doctrinal Statement & Graduation Programme | Boyon Leadership Academy University</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#B8860B;--gold-light:#DAA520;--gold-pale:#F5EDD0;
+  --crimson:#7B1520;--navy:#1A2340;--ink:#1C1C1E;
+  --parchment:#FAF6EE;--warm:#FDFBF7;--mid:#5A4A3A;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm);color:var(--ink);font-size:17px;line-height:1.9;}
+
+/* ── COVERS ── */
+.doc-cover{min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 60px;position:relative;overflow:hidden;}
+.dc-navy{background:linear-gradient(150deg,#080818 0%,#1A2340 100%);}
+.dc-crimson{background:linear-gradient(150deg,#100008 0%,#3A0A18 100%);}
+.dc-gold{background:linear-gradient(150deg,#0A0800 0%,#2A1A00 100%);}
+.doc-cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 30%,rgba(184,134,11,.18) 0%,transparent 65%);}
+.dc-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:12px;}
+.dc-rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto;}
+.dc-icon{font-size:52px;position:relative;z-index:1;margin-bottom:16px;opacity:.88;}
+.doc-cover h1{font-family:'Playfair Display',serif;font-size:clamp(32px,4.5vw,58px);color:#fff;font-weight:900;line-height:1.12;position:relative;z-index:1;max-width:720px;margin-bottom:8px;}
+.doc-cover h1 em{color:var(--gold-light);font-style:italic;}
+.dc-sub{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.55);max-width:520px;margin:0 auto;position:relative;z-index:1;line-height:1.75;}
+.dc-footer{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.5);margin-top:20px;position:relative;z-index:1;}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:100;background:rgba(5,5,16,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,134,11,.3);display:flex;align-items:center;overflow-x:auto;padding:0 30px;}
+.nav-brand{font-family:'Playfair Display',serif;font-size:13px;color:var(--gold);padding:13px 15px 13px 0;border-right:1px solid rgba(184,134,11,.3);margin-right:6px;white-space:nowrap;}
+.nav a{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;padding:13px 13px;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;}
+.nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold);}
+
+/* ── WRAP ── */
+.wrap{max-width:880px;margin:0 auto;padding:0 44px;}
+
+/* ── DOCUMENT STRUCTURE ── */
+.doc-section{padding:50px 0;}
+.doc-title{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,34px);color:var(--navy);font-weight:800;margin-bottom:6px;}
+.doc-rule{width:52px;height:3px;background:var(--crimson);margin:14px 0 20px;}
+.article{background:white;border:1px solid #D4C4A0;border-radius:6px;padding:24px 30px;margin-bottom:16px;}
+.art-header{display:flex;align-items:center;gap:14px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #E8DCC8;}
+.art-num{min-width:40px;height:40px;background:var(--navy);color:var(--gold-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;font-weight:700;flex-shrink:0;}
+.art-title{font-family:'Playfair Display',serif;font-size:18px;color:var(--navy);font-weight:700;}
+.art-body p{font-size:16.5px;color:#2C2416;line-height:1.9;margin-bottom:12px;}
+.art-body p:last-child{margin-bottom:0;}
+.art-body ul{padding-left:22px;margin-bottom:10px;}
+.art-body ul li{font-family:'Crimson Pro',serif;font-size:16px;line-height:1.8;color:#2C2416;margin-bottom:3px;}
+.art-body ul li::marker{color:var(--gold);}
+.sub-article{background:var(--parchment);border-left:3px solid var(--gold);padding:14px 18px;margin:12px 0;border-radius:0 4px 4px 0;}
+.sub-article h5{font-family:'Playfair Display',serif;font-size:14px;color:var(--navy);font-weight:700;margin-bottom:5px;font-style:italic;text-transform:none;letter-spacing:0;}
+.sub-article p{font-size:15.5px;color:#2C2416;margin:0;line-height:1.75;}
+.signature-block{background:var(--parchment);border:1px solid #D4C4A0;padding:28px 32px;margin:24px 0;border-radius:4px;}
+.sig-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:20px;}
+.sig-item{text-align:center;}
+.sig-line{border-bottom:1px solid var(--ink);min-height:44px;margin-bottom:6px;}
+.sig-label{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);}
+
+/* ── DOCTRINE STATEMENT ── */
+.belief-card{background:white;border:1px solid #D4C4A0;border-left:5px solid var(--navy);padding:20px 26px;margin-bottom:14px;border-radius:0 6px 6px 0;}
+.belief-num{font-family:'Crimson Pro',serif;font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.belief-title{font-family:'Playfair Display',serif;font-size:18px;color:var(--navy);font-weight:700;margin-bottom:8px;}
+.belief-body{font-size:16px;color:#2C2416;line-height:1.85;margin-bottom:8px;}
+.belief-ref{font-family:'Crimson Pro',serif;font-size:13px;color:var(--gold);font-style:italic;letter-spacing:1px;}
+
+/* ── GRADUATION PROGRAMME ── */
+.grad-cover{background:linear-gradient(160deg,#000510 0%,#050A20 50%,#0A0A10 100%);padding:80px 60px;text-align:center;position:relative;overflow:hidden;}
+.grad-cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 40%,rgba(184,134,11,.2) 0%,transparent 65%);}
+.grad-seal{width:120px;height:120px;border:3px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 28px;position:relative;z-index:1;}
+.grad-seal::before{content:'✦';font-size:48px;color:var(--gold-light);}
+.grad-cover h2{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,52px);color:white;font-weight:900;position:relative;z-index:1;margin-bottom:8px;}
+.grad-cover h2 em{color:var(--gold-light);}
+.grad-cover p{font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);position:relative;z-index:1;line-height:1.75;}
+.prog-block{background:white;border:1px solid #D4C4A0;border-radius:6px;overflow:hidden;margin-bottom:12px;}
+.prog-header{background:var(--navy);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;}
+.prog-title{font-family:'Playfair Display',serif;font-size:16px;color:white;font-weight:700;}
+.prog-time{font-family:'Crimson Pro',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-light);}
+.prog-body{padding:16px 24px;}
+.prog-body p{font-size:15.5px;color:#2C2416;margin:0 0 6px;}
+.prog-body p:last-child{margin:0;}
+.grad-order{background:var(--parchment);border:2px solid var(--gold);border-radius:6px;padding:32px 40px;margin:24px 0;}
+.grad-order h3{font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);text-align:center;margin-bottom:20px;}
+.order-item{display:flex;gap:16px;margin-bottom:16px;align-items:flex-start;}
+.order-num{min-width:32px;height:32px;background:var(--crimson);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:13px;font-weight:700;flex-shrink:0;}
+.order-content h5{font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:700;margin-bottom:3px;}
+.order-content p{font-size:15px;color:#3A2A18;margin:0;}
+.order-content .instr{font-family:'Crimson Pro',serif;font-size:13.5px;color:var(--mid);font-style:italic;margin-top:3px;}
+
+/* ── SCRIPTURE ── */
+.scripture{background:var(--parchment);border-left:4px solid var(--gold);padding:18px 26px;margin:20px 0;border-radius:0 5px 5px 0;position:relative;}
+.scripture::before{content:'\201C';position:absolute;top:-8px;left:14px;font-family:'Playfair Display',serif;font-size:64px;color:var(--gold-light);opacity:.2;line-height:1;}
+.scripture p{font-family:'Libre Baskerville',serif;font-size:16px;color:var(--navy);font-style:italic;line-height:1.8;margin:0 0 4px;}
+.scripture cite{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-style:normal;display:block;margin-top:5px;}
+
+/* ── GENERAL ── */
+h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--crimson);font-weight:700;margin:32px 0 12px;padding-bottom:6px;border-bottom:1px solid #E0CCA0;}
+h4{font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin:22px 0 8px;font-style:italic;}
+p{margin-bottom:14px;font-size:17px;color:#2C2416;line-height:1.9;}
+.callout{background:linear-gradient(135deg,var(--navy),#0D1526);color:white;padding:26px 34px;margin:22px 0;border-radius:4px;position:relative;overflow:hidden;}
+.callout::before{content:'✦';position:absolute;right:22px;top:14px;font-size:42px;color:rgba(184,134,11,.2);}
+.callout .lbl{font-family:'Playfair Display',serif;font-size:10.5px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:7px;}
+.callout p{font-family:'Crimson Pro',serif;font-size:18px;color:white;font-style:italic;line-height:1.7;margin:0;}
+.site-footer{background:linear-gradient(135deg,var(--navy),#0D1526);padding:50px 60px;text-align:center;margin-top:60px;}
+.sf-title{font-family:'Playfair Display',serif;font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:10px;}
+.sf-verse{font-family:'Libre Baskerville',serif;font-size:17px;font-style:italic;color:rgba(255,255,255,.65);margin-bottom:8px;}
+.sf-rule{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:14px auto;}
+.sf-meta{font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(184,134,11,.55);}
+@media(max-width:700px){.sig-grid{grid-template-columns:1fr;}.wrap{padding:0 20px;}.doc-cover{padding:50px 24px;}.grad-cover{padding:60px 24px;}}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════
+     DOCUMENT 1 — CHURCH CONSTITUTION TEMPLATE
+══════════════════════════════════════════════ -->
+<div class="doc-cover dc-navy" id="constitution">
+  <p class="dc-label">Boyon Leadership Academy University — Legal & Governance Template</p>
+  <div class="dc-rule"></div>
+  <div class="dc-icon">⚖️</div>
+  <h1>Church <em>Constitution</em><br>& Bylaws Template</h1>
+  <p class="dc-sub">A Complete, Biblically Grounded Template for the Governance of a Local Pentecostal-Charismatic Church — Adaptable to Any Ecclesiastical Context</p>
+  <div class="dc-rule"></div>
+  <p class="dc-footer">Boyon Leadership Academy University · Adapt and Customize for Your Church</p>
+</div>
+
+<nav class="nav">
+  <span class="nav-brand">Documents</span>
+  <a href="#constitution">Constitution</a>
+  <a href="#doctrinal">Doctrinal Statement</a>
+  <a href="#graduation">Graduation Programme</a>
+  <a href="#covenant">Member Covenant</a>
+  <a href="#assessment">Self-Assessment</a>
+</nav>
+
+<div class="wrap">
+
+<div class="doc-section">
+  <p style="font-family:'Crimson Pro',serif;font-size:14px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;">Complete Template</p>
+  <div class="doc-title">CONSTITUTION AND BYLAWS OF</div>
+  <div style="font-family:'Playfair Display',serif;font-size:28px;color:var(--crimson);font-style:italic;margin-bottom:6px;">[Name of Church]</div>
+  <div class="doc-rule"></div>
+  <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:16px;color:var(--mid);">Adopted on _____________ · Revised on _____________ · Located at _____________</p>
+
+  <div class="scripture">
+    <p>And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.</p>
+    <cite>Hebrews 10:24–25 (ESV)</cite>
+  </div>
+
+  <!-- ARTICLE 1 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">I</div>
+      <div class="art-title">Name, Identity, and Legal Status</div>
+    </div>
+    <div class="art-body">
+      <div class="sub-article">
+        <h5>Section 1.1 — Official Name</h5>
+        <p>The name of this church shall be <strong>[Full Official Church Name]</strong>, hereinafter referred to as "the Church" or "this Church."</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 1.2 — Nature and Identity</h5>
+        <p>This Church is a local assembly of baptized believers in Jesus Christ who voluntarily covenant together for worship, instruction, fellowship, ministry, and mission. It is a non-profit religious organization constituted under the laws of [Country/Region] and governed by Holy Scripture as interpreted in accordance with the doctrinal statement contained herein.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 1.3 — Denominational Affiliation</h5>
+        <p>This Church is [affiliated with / an autonomous member of / under the apostolic covering of] [Name of Network/Denomination]. Where this Constitution conflicts with any requirements of that body, this Constitution shall govern matters of internal governance, while the apostolic relationship shall govern matters of theological accountability and ministerial oversight.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 1.4 — Location</h5>
+        <p>The primary meeting location of this Church is [Address]. The Church may establish additional campuses, satellite locations, or mission sites as the leadership deems appropriate and as resources permit.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE 2 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">II</div>
+      <div class="art-title">Mission, Vision, and Core Values</div>
+    </div>
+    <div class="art-body">
+      <div class="sub-article">
+        <h5>Section 2.1 — Mission Statement</h5>
+        <p>[Insert one-sentence mission statement — what exists, for whom, for what purpose. Example: "To make fully devoted followers of Jesus Christ by proclaiming the Gospel, building disciples, and sending laborers to the unreached."]</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 2.2 — Vision Statement</h5>
+        <p>[Insert vision statement — where the church is going, what it will look like when it fulfills its calling. A 3–5 year vision horizon is most useful.]</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 2.3 — Core Values</h5>
+        <p>The following values shall govern all decisions, programmes, and relationships of this Church:</p>
+        <ul>
+          <li><strong>[Value 1]:</strong> [Brief description and biblical basis]</li>
+          <li><strong>[Value 2]:</strong> [Brief description and biblical basis]</li>
+          <li><strong>[Value 3]:</strong> [Brief description and biblical basis]</li>
+          <li><strong>[Value 4]:</strong> [Brief description and biblical basis]</li>
+          <li><strong>[Value 5]:</strong> [Brief description and biblical basis]</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE 3 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">III</div>
+      <div class="art-title">Doctrinal Statement</div>
+    </div>
+    <div class="art-body">
+      <p>This Church affirms and teaches the Holy Scriptures of the Old and New Testaments as the verbally inspired, inerrant, and authoritative Word of God, and subscribes to the following doctrinal statement as its expression of the principal truths of the Christian faith. [See full Doctrinal Statement, Article below.] No teaching that contradicts this doctrinal statement shall be permitted in any gathering, ministry, or publication of this Church.</p>
+    </div>
+  </div>
+
+  <!-- ARTICLE 4 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">IV</div>
+      <div class="art-title">Church Membership</div>
+    </div>
+    <div class="art-body">
+      <div class="sub-article">
+        <h5>Section 4.1 — Qualifications for Membership</h5>
+        <p>Membership in this Church is open to any person who: (a) has made a personal profession of faith in Jesus Christ as Lord and Savior; (b) has been baptized by full immersion following their conversion; (c) demonstrates a credible profession of faith through their life and conduct; (d) has completed the New Members Orientation; and (e) has signed and submitted the Church Membership Covenant.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 4.2 — New Members Orientation</h5>
+        <p>Prior to formal membership, all candidates shall complete the Church's New Members Orientation Programme — a minimum of [4–6] sessions covering: the Church's doctrinal statement, vision and values, expectations of membership, church governance, financial stewardship, and spiritual gifts discovery. The Senior Pastor or their designate shall conduct this programme.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 4.3 — Rights and Responsibilities of Members</h5>
+        <p>Every active member in good standing shall have the right to: participate in all regular gatherings of the Church; receive pastoral care; be eligible for leadership positions for which they are qualified; vote in congregational matters as specified in this Constitution; and have access to pastoral counsel and prayer. Every member is responsible to: maintain regular attendance; tithe and give faithfully; pray for the Church and its leadership; actively serve in at least one ministry area; and uphold the Church Covenant.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 4.4 — Termination of Membership</h5>
+        <p>Membership may be terminated by: (a) voluntary withdrawal upon written notice; (b) transfer to another local church; (c) death; (d) extended absence without communication (12+ months); or (e) church discipline resulting in formal exclusion following the process outlined in Article VIII of this Constitution. Termination by discipline does not preclude restoration upon genuine repentance.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE 5 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">V</div>
+      <div class="art-title">Church Leadership and Governance</div>
+    </div>
+    <div class="art-body">
+      <div class="sub-article">
+        <h5>Section 5.1 — The Senior Pastor</h5>
+        <p>The Senior Pastor is the primary visionary and spiritual leader of the Church, responsible for the doctrinal direction, pastoral vision, and overall spiritual health of the congregation. The Senior Pastor shall be called of God to this specific church, qualified according to 1 Timothy 3:1–7 and Titus 1:6–9, and accountable to the Eldership Council and the apostolic covering of the Church.</p>
+        <p><strong>Responsibilities:</strong> Preaching and teaching the Word; providing vision and strategic direction; overseeing all ministry departments; appointing and releasing ministry leaders; representing the Church externally; and modeling the standards of 1 Timothy 3 in all areas of life.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 5.2 — The Eldership Council</h5>
+        <p>The Church shall be governed by a plurality of elders (Acts 14:23; Titus 1:5), including the Senior Pastor, who together provide oversight, accountability, and wisdom for the Church's direction. The minimum number of elders shall be three (3), including the Senior Pastor. Elders shall meet at minimum monthly and shall collectively oversee: doctrinal fidelity, leadership accountability (including the Senior Pastor), major financial decisions, church discipline, and strategic direction.</p>
+        <p><strong>Qualifications:</strong> All elders must meet the qualifications of 1 Timothy 3:1–7 and Titus 1:6–9, demonstrated over a minimum of [2] years of observable ministry in this Church.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 5.3 — The Deacons</h5>
+        <p>Deacons serve the practical and logistical needs of the Church — managing physical operations, coordinating benevolence, overseeing facilities, and serving in specific ministry departments — freeing the elders for prayer and the ministry of the Word (Acts 6:1–4). Deacons must meet the qualifications of 1 Timothy 3:8–13.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 5.4 — Ministry Team Leaders</h5>
+        <p>Ministry team leaders oversee specific ministry departments (Worship, Children, Youth, Evangelism, Prayer, Mercy, etc.) and report to the Senior Pastor or their designated elder. They are appointed by the Senior Pastor in consultation with the Eldership Council, serve renewable terms of [2] years, and are accountable for the doctrinal soundness, financial integrity, and ministry fruit of their department.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE 6 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">VI</div>
+      <div class="art-title">Financial Administration</div>
+    </div>
+    <div class="art-body">
+      <div class="sub-article">
+        <h5>Section 6.1 — Fiscal Year</h5>
+        <p>The fiscal year of the Church shall run from January 1 through December 31 of each year.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 6.2 — Budget</h5>
+        <p>An annual operating budget shall be prepared by the Finance Committee and approved by the Eldership Council before the commencement of each fiscal year. The budget shall include allocations for: ministry operations, pastoral staff compensation, facilities, missions and evangelism, benevolence, and reserves.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 6.3 — Financial Oversight</h5>
+        <p>A Finance Committee of minimum three (3) persons — none of whom may be the Senior Pastor or a member of the pastoral staff — shall oversee all financial transactions, review monthly financial statements, approve expenditures above [specified amount], maintain all financial records, and present an annual financial report to the congregation. All expenditures above [specified amount] shall require two authorized signatures. The Senior Pastor's salary and benefits package shall be set by the Eldership Council and Finance Committee jointly, without the Senior Pastor's participation in the vote.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 6.4 — Annual Audit</h5>
+        <p>Churches with an annual revenue exceeding [specified amount] shall commission an independent annual financial audit. All churches shall present an annual financial summary to the congregation at a regular gathering.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 6.5 — Dissolution</h5>
+        <p>In the event of dissolution of the Church, all remaining assets after payment of outstanding liabilities shall be distributed to [specified Christian organization(s) or apostolic network] as determined by the Eldership Council, consistent with applicable law.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE 7 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">VII</div>
+      <div class="art-title">Worship, Sacraments, and Ordinances</div>
+    </div>
+    <div class="art-body">
+      <div class="sub-article">
+        <h5>Section 7.1 — Corporate Worship</h5>
+        <p>This Church shall gather regularly — minimally weekly — for corporate worship that includes Scripture reading, Spirit-empowered praise, expository preaching, prayer, and the exercise of spiritual gifts in good order (1 Corinthians 14:26–40).</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 7.2 — Water Baptism</h5>
+        <p>This Church practices believer's baptism by full immersion, following the New Testament pattern. Baptism is administered to those who have made a credible profession of faith in Jesus Christ. It is an outward symbol of the believer's union with Christ in His death, burial, and resurrection (Romans 6:3–5), not the means of salvation.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 7.3 — The Lord's Supper</h5>
+        <p>The Lord's Supper shall be observed regularly as a memorial of Christ's sacrifice, a proclamation of His death until He comes, and an act of covenant renewal (1 Corinthians 11:23–26). It is open to all who have received Jesus Christ as Savior and Lord and have examined themselves as instructed in 1 Corinthians 11:27–29.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE 8 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">VIII</div>
+      <div class="art-title">Church Discipline</div>
+    </div>
+    <div class="art-body">
+      <p>Church discipline is a gracious act of pastoral care aimed at the restoration of the individual, the protection of the community, and the honor of God (Matthew 18:15–17; 1 Corinthians 5:1–13; Galatians 6:1). It shall be exercised with love, patience, consistency, and strict confidentiality. The following process shall be followed for cases of ongoing, unrepented, public sin:</p>
+      <div class="sub-article">
+        <h5>Stage 1 — Private Confrontation (Matthew 18:15)</h5>
+        <p>The offended party or a pastoral leader speaks to the individual privately, in love, with restoration as the explicit goal. Detailed records shall be kept of this meeting. If the person repents, the matter is resolved and not escalated.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Stage 2 — Witnessed Confrontation (Matthew 18:16)</h5>
+        <p>If the person does not respond to private confrontation, one or two elders or pastoral leaders accompany in a second meeting. The conversation is documented in writing, with all parties signing to confirm it occurred.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Stage 3 — Eldership Engagement (Matthew 18:17a)</h5>
+        <p>The matter is brought to the Eldership Council, which makes a formal determination and takes pastoral action — which may include a formal period of restriction from ministry, regular accountability meetings, or required professional counselling.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Stage 4 — Formal Exclusion (Matthew 18:17b)</h5>
+        <p>In the rare case of complete and sustained impenitence, the Eldership Council may, by unanimous vote, formally exclude the individual from church membership. This action shall be communicated to the congregation in the most discreet and least harmful manner possible, without unnecessary detail. The excluded member shall be treated with continued kindness and ongoing prayer for their restoration. Restoration is available upon genuine, demonstrable repentance (2 Corinthians 2:6–8).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE 9 -->
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num">IX</div>
+      <div class="art-title">Amendments to this Constitution</div>
+    </div>
+    <div class="art-body">
+      <div class="sub-article">
+        <h5>Section 9.1 — Proposal</h5>
+        <p>Any amendment to this Constitution may be proposed by the Senior Pastor, any Elder, or by a written petition signed by [10%] of active members in good standing.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 9.2 — Process</h5>
+        <p>Proposed amendments shall be: (a) reviewed by the Eldership Council at a regular meeting; (b) announced to the congregation at least [30] days prior to a vote; (c) approved by a [two-thirds] majority vote of the Eldership Council; and (d) ratified by a [two-thirds] majority of active members present at a called congregational meeting with [30] days notice.</p>
+      </div>
+      <div class="sub-article">
+        <h5>Section 9.3 — Doctrinal Statement</h5>
+        <p>The Doctrinal Statement in Article III of this Constitution may only be amended by unanimous vote of the Eldership Council with the concurrence of the apostolic covering of the Church.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIGNATURES -->
+  <div class="signature-block">
+    <p style="font-family:'Playfair Display',serif;font-size:18px;color:var(--navy);font-weight:700;text-align:center;margin-bottom:12px;">Adoption and Attestation</p>
+    <p style="font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);text-align:center;line-height:1.9;">We, the undersigned, being the founding leadership of [Church Name], do hereby adopt this Constitution and Bylaws as the governing document of this Church, committing ourselves to uphold its provisions faithfully before God and this community, for the glory of Jesus Christ and the advancement of His Kingdom.</p>
+    <div class="sig-grid">
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Senior Pastor</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Elder</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Elder</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Apostolic Covering</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Witness</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Date Adopted</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     DOCUMENT 2 — FULL DOCTRINAL STATEMENT
+══════════════════════════════════════════════ -->
+<div class="doc-cover dc-crimson" id="doctrinal" style="min-height:40vh; margin-top:40px;">
+  <p class="dc-label">Boyon Leadership Academy University — Doctrinal Template</p>
+  <div class="dc-rule"></div>
+  <div class="dc-icon">📋</div>
+  <h1>Complete <em>Doctrinal Statement</em></h1>
+  <p class="dc-sub">A Comprehensive Statement of Faith for a Pentecostal-Charismatic Local Church — Theologically Sound, Historically Rooted, and Pastorally Practical</p>
+</div>
+
+<div class="wrap">
+<div class="doc-section">
+  <p style="font-family:'Crimson Pro',serif;font-size:14px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;">Statement of Faith</p>
+  <div class="doc-title">We Believe —</div>
+  <div class="doc-rule"></div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 1</div>
+    <div class="belief-title">The Holy Scriptures</div>
+    <p class="belief-body">We believe that the Holy Bible — the sixty-six books of the Old and New Testaments — is the verbally inspired, plenarily inerrant, and fully authoritative Word of God. Scripture was written by human authors under the superintendence of the Holy Spirit, such that every word in the original manuscripts is exactly what God intended (2 Timothy 3:16; 2 Peter 1:20–21). The Bible is the supreme and final authority in all matters of faith and practice, sufficient for salvation, godliness, and faithful ministry (2 Peter 1:3). No subsequent revelation can contradict, add to, or supersede its teaching.</p>
+    <div class="belief-ref">2 Timothy 3:16–17 · 2 Peter 1:20–21 · Psalm 119:160 · John 17:17</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 2</div>
+    <div class="belief-title">The One True God</div>
+    <p class="belief-body">We believe in one God — eternally self-existent, infinitely perfect, the Creator and Sustainer of all things. He is omniscient, omnipotent, omnipresent, immutable, holy, loving, righteous, faithful, and merciful. He is the ultimate ground of all existence, the standard of all goodness, and the sovereign Governor of all history. He reveals Himself as the God of Abraham, Isaac, and Jacob — the God and Father of our Lord Jesus Christ.</p>
+    <div class="belief-ref">Deuteronomy 6:4 · Exodus 3:14 · Isaiah 40:28 · Malachi 3:6 · 1 John 4:8</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 3</div>
+    <div class="belief-title">The Holy Trinity</div>
+    <p class="belief-body">We believe that the one God exists eternally in three co-equal, co-eternal, and co-distinct Persons: the Father, the Son, and the Holy Spirit. Each Person is fully and completely God. They are distinguishable from one another but are not separate Gods. The Father is not the Son; the Son is not the Spirit; the Spirit is not the Father. Their eternal communion of love is the ultimate relational reality in existence. We reject all forms of Modalism (Oneness theology), Arianism, and Tritheism as departures from biblical revelation.</p>
+    <div class="belief-ref">Matthew 28:19 · 2 Corinthians 13:14 · John 1:1 · Acts 5:3–4 · John 17:21</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 4</div>
+    <div class="belief-title">The Lord Jesus Christ</div>
+    <p class="belief-body">We believe that Jesus Christ is the eternal Son of God — co-equal and co-eternal with the Father and the Spirit — who, in the fullness of time, took on a complete and genuine human nature through the miraculous conception and virgin birth (Matthew 1:23). In His one undivided Person He possesses two complete natures — fully divine and fully human — without confusion, change, division, or separation (Chalcedon, A.D. 451). He lived a sinless life, died as our substitute bearing God's just judgment against sin, was buried, and rose bodily from the dead on the third day. He ascended to the Father's right hand, where He now reigns as Lord and intercedes for His people. He will return personally, visibly, and bodily to judge the living and the dead and to consummate His Kingdom.</p>
+    <div class="belief-ref">John 1:1, 14 · Philippians 2:5–11 · Isaiah 53:4–6 · 1 Corinthians 15:3–4 · Acts 1:11</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 5</div>
+    <div class="belief-title">The Holy Spirit</div>
+    <p class="belief-body">We believe that the Holy Spirit is the third Person of the Trinity — fully God, possessing all divine attributes, and exercising genuine personality (intellect, will, and emotion). He is the author of Holy Scripture, the agent of regeneration and sanctification, and the power of the Church's witness and ministry. We affirm that the baptism in the Holy Spirit — a definite experience subsequent to and distinct from regeneration — is available to every believer and is evidenced initially by speaking in other tongues as the Spirit gives utterance (Acts 2:4; 10:46; 19:6). We further affirm that all the spiritual gifts described in the New Testament — including prophecy, healing, tongues, interpretation, and other charismata — continue to operate in the Church until the return of Christ (Ephesians 4:13). All spiritual gifts must be exercised in accordance with Scripture and under appropriate pastoral oversight (1 Corinthians 14:26–40).</p>
+    <div class="belief-ref">Acts 5:3–4 · John 16:13 · Acts 1:8 · Acts 2:4 · 1 Corinthians 12:4–11 · Ephesians 4:13</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 6</div>
+    <div class="belief-title">The Creation of Man</div>
+    <p class="belief-body">We believe that God directly created humanity — male and female — in His own image (Genesis 1:26–27), distinct from all other creatures and uniquely endowed with rationality, morality, creativity, and spiritual capacity for relationship with their Creator. Humanity is not the product of an unguided evolutionary process but the crowning act of God's direct creative purpose. Marriage is defined as the covenant union of one biological man and one biological woman, as established by God at creation (Genesis 2:24; Matthew 19:4–6).</p>
+    <div class="belief-ref">Genesis 1:26–27 · Genesis 2:7, 21–24 · Matthew 19:4–6</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 7</div>
+    <div class="belief-title">The Fall and Human Sinfulness</div>
+    <p class="belief-body">We believe that Adam and Eve, the first human beings, disobeyed God in the Garden of Eden and through this act of willful rebellion plunged the entire human race into spiritual death and moral corruption (Romans 5:12). Every person born of Adam inherits this fallen nature, is guilty before God, and is unable to save themselves by their own merit, effort, or moral improvement (Romans 3:10–23). This total depravity does not mean every person is as wicked as possible, but that every dimension of human nature — mind, will, emotions, and body — is affected by sin and inclined away from God.</p>
+    <div class="belief-ref">Genesis 3 · Romans 5:12 · Romans 3:10–23 · Psalm 51:5 · Ephesians 2:1–3</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 8</div>
+    <div class="belief-title">Salvation</div>
+    <p class="belief-body">We believe that salvation from sin and its eternal consequences is provided entirely by God's grace through faith in Jesus Christ alone — not by human works, merit, religious observance, sacraments, or any other means (Ephesians 2:8–9). Genuine salvation involves repentance — turning from sin and self-reliance — and personal faith in Christ's atoning death and bodily resurrection. Salvation produces regeneration (new birth), justification (declaration of righteousness), adoption (entrance into God's family), and progressive sanctification (transformation into Christ's image). We affirm the "Full Gospel" understanding of Christ as Savior, Sanctifier, Spirit-Baptizer, Healer, and Coming King.</p>
+    <div class="belief-ref">Ephesians 2:8–9 · Acts 20:21 · Romans 3:24 · John 3:3 · Romans 8:29–30</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 9</div>
+    <div class="belief-title">The Church</div>
+    <p class="belief-body">We believe in the one, holy, universal, and apostolic Church — the Body of Christ, comprising all genuine believers of all ages and places. The local church is the visible, gathered expression of this universal reality in a specific place — a covenant community of baptized believers gathered for worship, instruction, fellowship, and mission under the leadership of qualified elders. The local church is governed by the fivefold ministry of Ephesians 4:11 — apostles, prophets, evangelists, pastors, and teachers — whose purpose is to equip every member for ministry. The Church is called to proclaim the Gospel to all nations and to demonstrate the Kingdom of God in word, deed, and supernatural power.</p>
+    <div class="belief-ref">Ephesians 4:11–16 · Matthew 16:18 · Acts 2:42–47 · Matthew 28:18–20</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 10</div>
+    <div class="belief-title">Divine Healing</div>
+    <p class="belief-body">We believe that divine healing of physical sickness is provided in the atonement of Christ (Isaiah 53:5; Matthew 8:16–17) and is available to believers through faith and prayer (James 5:14–15). We affirm God's sovereign power to heal miraculously in response to prayer and laying on of hands, while acknowledging that healing is not always immediate and that God's sovereign purposes in suffering are not always fully known this side of eternity. We neither demand healing as a right nor deny its availability as a gift of divine grace.</p>
+    <div class="belief-ref">Isaiah 53:5 · Matthew 8:16–17 · James 5:14–15 · Romans 8:18–25</div>
+  </div>
+
+  <div class="belief-card">
+    <div class="belief-num">Article 11</div>
+    <div class="belief-title">Last Things (Eschatology)</div>
+    <p class="belief-body">We believe in the personal, bodily, visible, and imminent return of Jesus Christ. We believe in the resurrection of the dead — the righteous to eternal life and the unrighteous to eternal conscious punishment (Matthew 25:46; John 5:28–29). We believe in a final judgment in which every person will give account before God. We believe in the ultimate renewal of all creation — a new heaven and new earth in which righteousness dwells and God dwells with His people forever (Revelation 21:1–5). We hold a premillennial, pre-tribulational understanding as our current eschatological framework, recognizing that secondary matters of eschatology permit diversity among believers of good faith.</p>
+    <div class="belief-ref">Acts 1:11 · 1 Thessalonians 4:16–17 · Revelation 20:11–15 · Revelation 21:1–5 · Matthew 25:46</div>
+  </div>
+
+  <div class="signature-block">
+    <p style="font-family:'Playfair Display',serif;font-size:18px;color:var(--navy);font-weight:700;text-align:center;margin-bottom:10px;">Doctrinal Statement Adoption</p>
+    <p style="font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);text-align:center;line-height:1.9;margin-bottom:20px;">We, the undersigned leadership of [Church Name], affirm this Doctrinal Statement as an accurate summary of the principal truths of the Christian faith as we understand them from Holy Scripture, and commit to teach, defend, and live in accordance with these convictions.</p>
+    <div class="sig-grid">
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Senior Pastor</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Elder / Date</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Apostolic Covering</div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     DOCUMENT 3 — GRADUATION PROGRAMME
+══════════════════════════════════════════════ -->
+<div class="grad-cover" id="graduation" style="margin-top:40px;">
+  <div class="grad-seal"></div>
+  <p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-light);position:relative;z-index:1;margin-bottom:14px;">Boyon Leadership Academy University</p>
+  <div style="width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 20px;position:relative;z-index:1;"></div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,50px);color:white;font-weight:900;position:relative;z-index:1;margin-bottom:8px;">Seminary Graduation<br>&amp; <em>Ordination Ceremony</em></h2>
+  <p style="font-family:'Crimson Pro',serif;font-size:17px;color:rgba(255,255,255,.6);position:relative;z-index:1;line-height:1.75;max-width:520px;margin:0 auto 16px;">A Complete Order of Service for the Annual Graduation and Ordination Ceremony of the Fivefold Ministry Seminary</p>
+  <p style="font-family:'Crimson Pro',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,134,11,.7);position:relative;z-index:1;">Location: _____________ · Date: _____________ · Time: _____________</p>
+</div>
+
+<div class="wrap">
+<div class="doc-section">
+
+  <div class="callout">
+    <span class="lbl">Theme Scripture</span>
+    <p>"And He Himself gave some to be apostles, some prophets, some evangelists, and some pastors and teachers, for the equipping of the saints for the work of ministry, for the edifying of the Body of Christ." — Ephesians 4:11–12</p>
+  </div>
+
+  <div class="grad-order">
+    <h3>Complete Order of Service</h3>
+
+    <div class="order-item">
+      <div class="order-num">1</div>
+      <div class="order-content">
+        <h5>Musical Prelude — 30 minutes before service</h5>
+        <p>Live worship music as guests are seated. Atmosphere of reverence and expectation.</p>
+        <p class="instr">Suggested: instrumental worship or acoustic praise songs. Ushers in position. All guests welcomed and programmes distributed.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">2</div>
+      <div class="order-content">
+        <h5>Processional and Entry of Graduates</h5>
+        <p>The graduating class enters in procession to a triumphant processional hymn, followed by the faculty and ordaining council.</p>
+        <p class="instr">Suggested processional: "To God Be the Glory" or "How Great Thou Art" — congregational singing as graduates enter. Graduates dressed in appropriate ministerial robes or formal attire.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">3</div>
+      <div class="order-content">
+        <h5>Welcome and Call to Worship — 5 minutes</h5>
+        <p>The Senior Pastor or ceremony host welcomes all present and calls the congregation to worship with a brief Scripture reading and prayer.</p>
+        <p class="instr">Words: "We have gathered this day in the presence of the living God to celebrate what He has done in these His servants — and to commission them for what He is about to do through them. This is not a human ceremony; it is a sacred act of the Body of Christ."</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">4</div>
+      <div class="order-content">
+        <h5>Extended Worship — 20–30 minutes</h5>
+        <p>Corporate worship setting the atmosphere for the Holy Spirit's sovereign work in the service. Build toward genuine encounter rather than performance.</p>
+        <p class="instr">3–4 worship songs building in intimacy. Include a prophetic song or spontaneous worship moment. Allow the Spirit to set the temperature of the service before the programme proceeds.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">5</div>
+      <div class="order-content">
+        <h5>Welcome of Guests and Special Recognition — 10 minutes</h5>
+        <p>Official welcome to family members, guest ministers, apostolic leaders, and distinguished guests. Brief acknowledgment of the seminary's founding vision and the cohort completing their training.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">6</div>
+      <div class="order-content">
+        <h5>Testimony of a Graduate — 5 minutes</h5>
+        <p>One graduate, selected in advance, shares a brief testimony of their seminary journey — what they believed when they began, what changed, and what they are carrying into their ministry.</p>
+        <p class="instr">This testimony is the most powerful evangelistic and inspirational moment of the ceremony for guests who may be considering ministry training. Select a graduate who communicates well and whose story is particularly compelling.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">7</div>
+      <div class="order-content">
+        <h5>The Charge Sermon — 25–30 minutes</h5>
+        <p>The senior apostolic leader or a specially invited guest minister preaches the charge sermon — addressed directly to the graduating class, calling them to faithful, holy, courageous ministry.</p>
+        <p class="instr">Classic charge texts: 2 Timothy 4:1–5 ("I charge you before God..."); Acts 20:28–31 (Paul's charge to the Ephesian elders); Isaiah 6:1–8 (the prophet's commissioning). The sermon should be weighty with eternity, warm with pastoral love, and urgent with missional vision.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">8</div>
+      <div class="order-content">
+        <h5>Presentation of Graduates — 10 minutes</h5>
+        <p>The Seminary Director presents each graduating class member by name, announcing their ministerial calling and their planned field of ministry.</p>
+        <p class="instr">Format: "We present [Full Name], called to serve as [Office] in [Location/Church/Ministry]. [Name], please come forward to receive your certificate." Each graduate receives their Certificate of Graduation and Ordination from the ordaining apostolic leader.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">9</div>
+      <div class="order-content">
+        <h5>The Minister's Covenant — Class Reading</h5>
+        <p>The entire graduating class stands and reads aloud, in unison, the Minister's Covenant — the solemn ethical and spiritual commitments that will govern their ministry.</p>
+        <p class="instr">The congregation responds after each article: "By God's grace, so be it." This corporate reading is deeply moving when done with genuine solemnity and intention.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">10</div>
+      <div class="order-content">
+        <h5>The Laying on of Hands and Ordination Prayer</h5>
+        <p>All graduates kneel at the front. The ordaining council — apostles, elders, and senior ministers — gather and lay hands on the graduates collectively and then individually for specific prophetic prayer and blessing.</p>
+        <p class="instr">The senior apostolic leader leads the collective ordination prayer. Each ordaining elder then moves through the kneeling graduates, laying hands and speaking brief prophetic blessing over each one. Allow the Spirit to lead fully in this moment — do not rush it. This is the most sacred and spiritually significant part of the service.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">11</div>
+      <div class="order-content">
+        <h5>The Presentation of the Bible — Individual</h5>
+        <p>The ordaining apostle presents each graduate with a Bible (personalized inscription recommended) with the words:</p>
+        <p class="instr">"[Name], receive the Word of God — your supreme authority, your primary tool, and your daily bread. Preach it faithfully. Live it humbly. Guard it with your life. In the name of the Father, the Son, and the Holy Spirit."</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">12</div>
+      <div class="order-content">
+        <h5>Congregational Affirmation and Prayer for Graduates</h5>
+        <p>The lead minister addresses the congregation:</p>
+        <p class="instr">"These men and women have been trained, tested, and commissioned. As members of the Body of Christ, do you commit to pray for them, support them, and stand with them in their calling?" (Congregation: "We do.") Invite the congregation to stretch out hands toward the graduates as the lead minister leads a final corporate prayer of blessing, protection, and empowerment.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">13</div>
+      <div class="order-content">
+        <h5>First Benediction by the Newly Ordained</h5>
+        <p>The most senior graduate or a selected class representative leads the first official benediction over the congregation as newly ordained ministers.</p>
+        <p class="instr">"The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with you all. Amen." (2 Corinthians 13:14) This moment carries great symbolic weight — the first ministerial act of the newly commissioned.</p>
+      </div>
+    </div>
+
+    <div class="order-item">
+      <div class="order-num">14</div>
+      <div class="order-content">
+        <h5>Recessional and Reception</h5>
+        <p>The graduates process out to a triumphant recessional song, followed by the faculty and council. A reception follows for fellowship, photographs, and celebration.</p>
+        <p class="instr">Suggested recessional: "I'll Go Where You Want Me to Go" or "Here I Am, Lord" — something that captures the sending nature of the moment. The reception that follows should be a genuine celebration of what God has done and a commissioning send-off worthy of the weight of the calling.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROGRAMME NOTES -->
+  <h3>Practical Notes for the Ceremony</h3>
+
+  <div class="prog-block">
+    <div class="prog-header"><div class="prog-title">For the Ceremony Host</div><div class="prog-time">Preparation</div></div>
+    <div class="prog-body">
+      <p>Rehearse the ceremony with all participants at least one week before. Confirm: the order of names, the pronunciation of each graduate's name and their calling, the sound and visual arrangements, the seating plan for the ordaining council, and the availability of all certificates and Bibles.</p>
+      <p>Assign one dedicated coordinator to manage logistics so the Senior Pastor can be fully present spiritually rather than managing details. Ensure that family photographers have a designated area and that the official photographer captures all key moments — especially the laying on of hands.</p>
+    </div>
+  </div>
+
+  <div class="prog-block">
+    <div class="prog-header"><div class="prog-title">For the Graduates</div><div class="prog-time">Before the Ceremony</div></div>
+    <div class="prog-body">
+      <p>Spend the day of the ceremony in prayer and fasting if possible. Arrive early enough to be fully settled and spiritually prepared before guests arrive. Write a personal letter to God — expressing your covenant commitments, your sense of calling, and your dependence on His grace — to be sealed and opened on your fifth anniversary in ministry.</p>
+      <p>Invite your family, spiritual fathers and mothers, and key mentors. Their presence matters. This day belongs to you and to them — but above all to the One who called you and is faithful to complete what He has begun in you (Philippians 1:6).</p>
+    </div>
+  </div>
+
+  <div class="prog-block">
+    <div class="prog-header"><div class="prog-title">For the Families</div><div class="prog-time">A Word of Honour</div></div>
+    <div class="prog-body">
+      <p>Behind every ordained minister stands a family who bore the cost of their training — the absent evenings, the financial sacrifice, the patient waiting, the prayers interceded on their behalf. This ceremony honours the graduate; it is right to honour the family alongside them. Consider a specific moment in the ceremony where the minister publicly thanks their spouse and family, and where the congregation affirms the family's sacrifice and commitment.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     DOCUMENT 4 — MEMBER COVENANT TEMPLATE
+══════════════════════════════════════════════ -->
+<div class="doc-cover dc-gold" id="covenant" style="min-height:30vh; margin-top:40px;">
+  <p class="dc-label">Church Membership Template</p>
+  <div class="dc-rule"></div>
+  <div class="dc-icon">🤝</div>
+  <h1>Church <em>Membership Covenant</em></h1>
+  <p class="dc-sub">A Bilingual (English/French) Membership Covenant for New and Renewing Members</p>
+</div>
+
+<div class="wrap">
+<div class="doc-section">
+  <div class="doc-title">CHURCH MEMBERSHIP COVENANT</div>
+  <div class="doc-rule"></div>
+  <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:16px;color:var(--mid);margin-bottom:24px;">Having received the Lord Jesus Christ as my personal Savior and Lord, and having been baptized in water as a public declaration of my faith, I now unite with this church family in joyful covenant. I commit myself to God and to these brothers and sisters in Christ to:</p>
+
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num" style="background:var(--crimson);">1</div>
+      <div class="art-title">Walk in Relationship with God</div>
+    </div>
+    <div class="art-body">
+      <p>I will maintain a personal walk with God through regular prayer, Bible reading, fasting, and seeking the fullness of the Holy Spirit. I will pursue holiness in every area of my life — in my body, my mind, my relationships, and my speech. I will not allow any substance, habit, or relationship to control me that is contrary to the Spirit of God.</p>
+      <p style="font-family:'Crimson Pro',serif;font-style:italic;font-size:15.5px;color:var(--mid);">FR: Je maintiendrai une relation personnelle avec Dieu par la prière régulière, la lecture de la Bible, le jeûne et la recherche de la plénitude du Saint-Esprit...</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num" style="background:var(--crimson);">2</div>
+      <div class="art-title">Worship and Gather Faithfully</div>
+    </div>
+    <div class="art-body">
+      <p>I will attend the regular gatherings of this church with consistency and commitment — not treating church attendance as optional or supplementary, but as a primary expression of my covenant with this Body. I understand that "forsaking the assembling" weakens both me and the community (Hebrews 10:25).</p>
+      <p style="font-family:'Crimson Pro',serif;font-style:italic;font-size:15.5px;color:var(--mid);">FR: J'assisterai aux assemblées régulières de cette Église avec constance et engagement...</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num" style="background:var(--crimson);">3</div>
+      <div class="art-title">Give Generously</div>
+    </div>
+    <div class="art-body">
+      <p>I will honor God with my finances through faithful tithing — returning a minimum of ten percent of my income to God through this local church — and through additional generous giving as God leads. I understand that financial giving is an act of worship and trust, not merely an obligation.</p>
+      <p style="font-family:'Crimson Pro',serif;font-style:italic;font-size:15.5px;color:var(--mid);">FR: J'honorerai Dieu avec mes finances par la dîme fidèle — rendant au minimum dix pour cent de mes revenus à Dieu par cette Église locale...</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num" style="background:var(--crimson);">4</div>
+      <div class="art-title">Serve Actively</div>
+    </div>
+    <div class="art-body">
+      <p>I will discover, develop, and deploy my spiritual gifts in active service to this Body. I will serve in at least one ministry area of this church and will be a willing and available servant whenever and wherever the community needs me. I will not be a spectator but a participant in the ministry of this church.</p>
+      <p style="font-family:'Crimson Pro',serif;font-style:italic;font-size:15.5px;color:var(--mid);">FR: Je découvrirai, développerai et déploierai mes dons spirituels dans un service actif pour ce Corps...</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num" style="background:var(--crimson);">5</div>
+      <div class="art-title">Love and Honour Fellow Members</div>
+    </div>
+    <div class="art-body">
+      <p>I will pursue genuine community with my fellow members — not merely attending services together but sharing life, bearing burdens, celebrating victories, and walking through trials together. I will speak well of this church and its leadership, address conflicts directly with those involved (Matthew 18:15), and refuse to participate in gossip, slander, or divisive speech about any member of this Body.</p>
+      <p style="font-family:'Crimson Pro',serif;font-style:italic;font-size:15.5px;color:var(--mid);">FR: Je poursuivrai une vraie communauté avec mes frères et sœurs — pas seulement en assistant aux services ensemble, mais en partageant la vie...</p>
+    </div>
+  </div>
+
+  <div class="article">
+    <div class="art-header">
+      <div class="art-num" style="background:var(--crimson);">6</div>
+      <div class="art-title">Submit to Pastoral Leadership and Accountability</div>
+    </div>
+    <div class="art-body">
+      <p>I will honor and support the pastoral leadership of this church (Hebrews 13:17), receiving their spiritual oversight with a willing and humble heart. I will be accountable in my personal life — welcoming care, correction, and counsel from leaders and fellow members as expressions of God's grace, not intrusions into my autonomy.</p>
+      <p style="font-family:'Crimson Pro',serif;font-style:italic;font-size:15.5px;color:var(--mid);">FR: J'honorerai et soutiendrai le leadership pastoral de cette Église (Hébreux 13:17)...</p>
+    </div>
+  </div>
+
+  <div class="signature-block">
+    <p style="font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;text-align:center;margin-bottom:10px;">Covenant Signature</p>
+    <p style="font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);text-align:center;line-height:1.9;max-width:600px;margin:0 auto 22px;">Having read and understood this covenant, I joyfully commit myself to these obligations before God and this community, trusting in His grace to enable me to fulfill them.</p>
+    <div class="sig-grid">
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Member's Signature / Signature du Membre</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Date</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Pastor / Pasteur</div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     DOCUMENT 5 — FINAL SELF-ASSESSMENT
+══════════════════════════════════════════════ -->
+<div class="doc-cover dc-navy" id="assessment" style="min-height:30vh; margin-top:40px;">
+  <p class="dc-label">Personal Ministry Assessment</p>
+  <div class="dc-rule"></div>
+  <div class="dc-icon">📊</div>
+  <h1>Ministry Health<br><em>Self-Assessment Tool</em></h1>
+  <p class="dc-sub">A Comprehensive Annual Assessment for the Ordained Minister — Covering All Dimensions of Personal and Ministerial Health</p>
+</div>
+
+<div class="wrap">
+<div class="doc-section">
+  <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:16px;color:var(--mid);margin-bottom:24px;">Complete this assessment honestly once per year, in a season of extended prayer and retreat. Rate yourself 1–5 in each area (1=needs urgent attention, 3=adequate, 5=flourishing), then write a brief honest comment. Share the results with your accountability partner or spiritual covering.</p>
+
+  <table>
+    <thead>
+      <tr><th>Dimension</th><th>Specific Indicator</th><th>Rating (1–5)</th><th>Honest Comment</th></tr>
+    </thead>
+    <tbody>
+      <tr><td rowspan="4"><strong>Spiritual Life</strong></td><td>Consistency of daily prayer and Scripture</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Depth of intimacy with God — not just activity</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Operation in the gifts of the Spirit</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Evidence of the fruit of the Spirit in daily life</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td rowspan="4"><strong>Personal Character</strong></td><td>Sexual integrity and fidelity</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Financial transparency and integrity</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Truthfulness in all speech and commitments</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Humility — genuine openness to correction</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td rowspan="3"><strong>Marriage & Family</strong></td><td>Marriage health — intimacy, communication, unity</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Investment in children — genuine presence</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Family's spiritual health and ownership of faith</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td rowspan="4"><strong>Preaching & Teaching</strong></td><td>Faithfulness to the text in exegetical method</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Clarity and specificity of application</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Evidence of anointing and Spirit's movement</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Ongoing theological study and growth</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td rowspan="4"><strong>Pastoral Care</strong></td><td>Genuine knowledge of congregation members</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Responsiveness in crisis situations</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Quality of counselling and referral practices</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Congregation's emotional and spiritual health</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td rowspan="3"><strong>Leadership & Governance</strong></td><td>Accountability structures in place and functional</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Financial oversight and transparency</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Team health — trust, communication, shared vision</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td rowspan="3"><strong>Leader Development</strong></td><td>Active investment in identified leaders</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Leaders being released into greater responsibility</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Succession plan in place</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td rowspan="3"><strong>Mission & Evangelism</strong></td><td>Regular conversion of new believers</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Congregation equipped for personal witness</td><td style="text-align:center;">__</td><td></td></tr>
+      <tr><td>Investment in cross-cultural and global missions</td><td style="text-align:center;">__</td><td></td></tr>
+    </tbody>
+  </table>
+
+  <div class="signature-block" style="margin-top:28px;">
+    <p style="font-family:'Playfair Display',serif;font-size:17px;color:var(--navy);font-weight:700;margin-bottom:14px;">My Three Priority Growth Areas This Year</p>
+    <p style="font-family:'Crimson Pro',serif;font-size:16px;color:var(--ink);margin-bottom:18px;">Based on this assessment, the three areas requiring the most urgent and intentional investment:</p>
+    <div style="margin-bottom:14px;"><p style="font-family:'Crimson Pro',serif;font-size:15px;color:var(--mid);margin-bottom:5px;font-style:italic;">Priority 1:</p><div style="border-bottom:1px solid #D4C4A0;min-height:36px;"></div></div>
+    <div style="margin-bottom:14px;"><p style="font-family:'Crimson Pro',serif;font-size:15px;color:var(--mid);margin-bottom:5px;font-style:italic;">Priority 2:</p><div style="border-bottom:1px solid #D4C4A0;min-height:36px;"></div></div>
+    <div style="margin-bottom:20px;"><p style="font-family:'Crimson Pro',serif;font-size:15px;color:var(--mid);margin-bottom:5px;font-style:italic;">Priority 3:</p><div style="border-bottom:1px solid #D4C4A0;min-height:36px;"></div></div>
+    <div class="sig-grid">
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Minister's Signature</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Date of Assessment</div></div>
+      <div class="sig-item"><div class="sig-line"></div><div class="sig-label">Accountability Partner Witness</div></div>
+    </div>
+  </div>
+
+  <div class="callout" style="margin-top:36px;">
+    <span class="lbl">The Completion of the Complete Seminary System</span>
+    <p>You now hold in your hands — or on your screen — the most comprehensive ministerial training system ever produced for the Fivefold Ministry Seminary of Boyon Leadership Academy University and Église CIEL Sénégal. Fifteen documents. Ten courses. Fifty units. One hundred lectures. Complete workbooks for every unit. A Master Index. A Minister's Complete Handbook with Ordination Liturgy and Formation Journal. A French Volume covering all ten courses. A Church Constitution Template. A Doctrinal Statement. A Graduation Programme. A Member Covenant. And a Ministry Health Self-Assessment. Go now and use it — for the glory of Jesus Christ, for the equipping of His ministers, and for the completion of the Great Commission. He who calls you is faithful. He will surely do it.</p>
+  </div>
+
+</div>
+</div>
+
+</div><!-- end wrap -->
+
+<div class="site-footer">
+  <div class="sf-title">Boyon Leadership Academy University · Complete Seminary System</div>
+  <p class="sf-verse">"He who calls you is faithful — He will surely do it."</p>
+  <div class="sf-rule"></div>
+  <p class="sf-meta">Église CIEL Sénégal · Red Carpet Emissions · Dakar, Sénégal · Fivefold Ministry Seminary</p>
+  <p style="font-family:'Crimson Pro',serif;font-size:13px;color:rgba(255,255,255,.35);margin-top:10px;font-style:italic;">1 Thessalonians 5:24 · Ephesians 4:11–13 · Matthew 28:18–20 · 2 Timothy 2:2</p>
+</div>
+
+</body>
+</html>
